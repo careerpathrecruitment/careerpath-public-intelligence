@@ -24,8 +24,8 @@
     "grant",
     "mixed"
   ],
-  "generatedAt": "2026-12-04T06:01:11.939Z",
-  "latestEvidenceDate": "2026-12-04T05:56:47.815Z",
+  "generatedAt": "2026-12-07T17:03:03.375Z",
+  "latestEvidenceDate": "2026-12-07T16:58:38.124Z",
   "overview": {
     "fundingHeadline": null,
     "metrics": [
@@ -43,7 +43,7 @@
           "endDate": "2026-06-30T23:59:59.000Z",
           "maximumEndDate": null
         },
-        "latestEvidenceDate": "2026-12-04T05:56:45.714Z",
+        "latestEvidenceDate": "2026-12-07T16:58:35.995Z",
         "sourceIds": [
           "dwp-programme-funding"
         ]
@@ -62,7 +62,7 @@
           "endDate": "2026-06-30T23:59:59.000Z",
           "maximumEndDate": null
         },
-        "latestEvidenceDate": "2026-12-04T05:56:45.714Z",
+        "latestEvidenceDate": "2026-12-07T16:58:35.995Z",
         "sourceIds": [
           "dwp-programme-funding"
         ]
@@ -81,7 +81,7 @@
           "endDate": "2026-06-30T23:59:59.000Z",
           "maximumEndDate": null
         },
-        "latestEvidenceDate": "2026-12-04T05:56:45.714Z",
+        "latestEvidenceDate": "2026-12-07T16:58:35.995Z",
         "sourceIds": [
           "dwp-programme-funding"
         ]
@@ -100,7 +100,7 @@
           "endDate": "2026-06-30T23:59:59.000Z",
           "maximumEndDate": null
         },
-        "latestEvidenceDate": "2026-12-04T05:56:45.714Z",
+        "latestEvidenceDate": "2026-12-07T16:58:35.995Z",
         "sourceIds": [
           "dwp-programme-funding"
         ]
@@ -119,7 +119,7 @@
           "endDate": "2026-06-30T23:59:59.000Z",
           "maximumEndDate": null
         },
-        "latestEvidenceDate": "2026-12-04T05:56:45.714Z",
+        "latestEvidenceDate": "2026-12-07T16:58:35.995Z",
         "sourceIds": [
           "dwp-programme-funding"
         ]
@@ -138,7 +138,7 @@
           "endDate": "2026-06-30T23:59:59.000Z",
           "maximumEndDate": null
         },
-        "latestEvidenceDate": "2026-12-04T05:56:45.714Z",
+        "latestEvidenceDate": "2026-12-07T16:58:35.995Z",
         "sourceIds": [
           "dwp-programme-funding"
         ]
@@ -157,7 +157,7 @@
           "endDate": "2026-06-30T23:59:59.000Z",
           "maximumEndDate": null
         },
-        "latestEvidenceDate": "2026-12-04T05:56:45.714Z",
+        "latestEvidenceDate": "2026-12-07T16:58:35.995Z",
         "sourceIds": [
           "dwp-programme-funding"
         ]
@@ -176,7 +176,7 @@
           "endDate": "2026-06-30T23:59:59.000Z",
           "maximumEndDate": null
         },
-        "latestEvidenceDate": "2026-12-04T05:56:45.714Z",
+        "latestEvidenceDate": "2026-12-07T16:58:35.995Z",
         "sourceIds": [
           "dwp-programme-funding"
         ]
@@ -195,7 +195,7 @@
           "endDate": "2026-06-30T23:59:59.000Z",
           "maximumEndDate": null
         },
-        "latestEvidenceDate": "2026-12-04T05:56:45.714Z",
+        "latestEvidenceDate": "2026-12-07T16:58:35.995Z",
         "sourceIds": [
           "dwp-programme-funding"
         ]
@@ -214,7 +214,7 @@
           "endDate": "2026-06-30T23:59:59.000Z",
           "maximumEndDate": null
         },
-        "latestEvidenceDate": "2026-12-04T05:56:45.714Z",
+        "latestEvidenceDate": "2026-12-07T16:58:35.995Z",
         "sourceIds": [
           "dwp-programme-funding"
         ]
@@ -225,7 +225,7 @@
     "deliveryAreaCount": 35,
     "deliveryAreaType": "delivery area",
     "procurementCount": 20,
-    "latestReportingPeriod": "2026-12-04T05:56:45.714Z"
+    "latestReportingPeriod": "2026-12-07T16:58:35.995Z"
   },
   "funding": [
     {
@@ -257,42 +257,7 @@
         "Suffolk County Council"
       ],
       "fundingMechanism": "DWP grant funding agreement",
-      "latestEvidenceDate": "2026-12-04T05:56:45.713Z",
-      "sourceIds": [
-        "dwp-programme-funding"
-      ],
-      "aggregation": null
-    },
-    {
-      "id": "cp-fund-0db28cd689431076fb3b",
-      "title": "Connect to Work grant - Gloucestershire",
-      "description": "Official DWP Connect to Work grant allocation for Gloucestershire. The published total includes 2,900 programme starts.",
-      "fundingType": "local-allocation",
-      "status": "allocated",
-      "funder": "Department for Work and Pensions",
-      "recipients": [
-        "Gloucestershire County Council"
-      ],
-      "programmeRefs": [
-        "cp-prog-ee7e90ed917f45d5c68f"
-      ],
-      "values": [
-        {
-          "amount": 11300000,
-          "currency": "GBP",
-          "valueType": "funding-allocation"
-        }
-      ],
-      "period": {
-        "startDate": null,
-        "endDate": "2030-03-31T23:59:59.000Z",
-        "maximumEndDate": null
-      },
-      "geographies": [
-        "Gloucestershire"
-      ],
-      "fundingMechanism": "DWP grant funding agreement",
-      "latestEvidenceDate": "2026-12-04T05:56:45.713Z",
+      "latestEvidenceDate": "2026-12-07T16:58:35.994Z",
       "sourceIds": [
         "dwp-programme-funding"
       ],
@@ -327,7 +292,7 @@
         "Surrey"
       ],
       "fundingMechanism": "DWP grant funding agreement",
-      "latestEvidenceDate": "2026-12-04T05:56:45.713Z",
+      "latestEvidenceDate": "2026-12-07T16:58:35.994Z",
       "sourceIds": [
         "dwp-programme-funding"
       ],
@@ -362,42 +327,7 @@
         "Warwickshire"
       ],
       "fundingMechanism": "DWP grant funding agreement",
-      "latestEvidenceDate": "2026-12-04T05:56:45.713Z",
-      "sourceIds": [
-        "dwp-programme-funding"
-      ],
-      "aggregation": null
-    },
-    {
-      "id": "cp-fund-1f5251b40961b566ca56",
-      "title": "Connect to Work grant - Greater Lincolnshire",
-      "description": "Official DWP Connect to Work grant allocation for Greater Lincolnshire. The published total includes 6,000 programme starts.",
-      "fundingType": "local-allocation",
-      "status": "allocated",
-      "funder": "Department for Work and Pensions",
-      "recipients": [
-        "Lincolnshire County Council"
-      ],
-      "programmeRefs": [
-        "cp-prog-ee7e90ed917f45d5c68f"
-      ],
-      "values": [
-        {
-          "amount": 23400000,
-          "currency": "GBP",
-          "valueType": "funding-allocation"
-        }
-      ],
-      "period": {
-        "startDate": null,
-        "endDate": "2030-03-31T23:59:59.000Z",
-        "maximumEndDate": null
-      },
-      "geographies": [
-        "Greater Lincolnshire"
-      ],
-      "fundingMechanism": "DWP grant funding agreement",
-      "latestEvidenceDate": "2026-12-04T05:56:45.713Z",
+      "latestEvidenceDate": "2026-12-07T16:58:35.994Z",
       "sourceIds": [
         "dwp-programme-funding"
       ],
@@ -432,7 +362,7 @@
         "York and North Yorkshire"
       ],
       "fundingMechanism": "DWP grant funding agreement",
-      "latestEvidenceDate": "2026-12-04T05:56:45.713Z",
+      "latestEvidenceDate": "2026-12-07T16:58:35.994Z",
       "sourceIds": [
         "dwp-programme-funding"
       ],
@@ -467,7 +397,7 @@
         "Worcestershire"
       ],
       "fundingMechanism": "DWP grant funding agreement",
-      "latestEvidenceDate": "2026-12-04T05:56:45.713Z",
+      "latestEvidenceDate": "2026-12-07T16:58:35.994Z",
       "sourceIds": [
         "dwp-programme-funding"
       ],
@@ -502,42 +432,7 @@
         "The Marches"
       ],
       "fundingMechanism": "DWP grant funding agreement",
-      "latestEvidenceDate": "2026-12-04T05:56:45.713Z",
-      "sourceIds": [
-        "dwp-programme-funding"
-      ],
-      "aggregation": null
-    },
-    {
-      "id": "cp-fund-3a01ac8b8ed081d3288a",
-      "title": "Connect to Work grant - Staffordshire and Stoke-on-Trent",
-      "description": "Official DWP Connect to Work grant allocation for Staffordshire and Stoke-on-Trent. The published total includes 5,300 programme starts.",
-      "fundingType": "local-allocation",
-      "status": "allocated",
-      "funder": "Department for Work and Pensions",
-      "recipients": [
-        "Staffordshire County Council"
-      ],
-      "programmeRefs": [
-        "cp-prog-ee7e90ed917f45d5c68f"
-      ],
-      "values": [
-        {
-          "amount": 19000000,
-          "currency": "GBP",
-          "valueType": "funding-allocation"
-        }
-      ],
-      "period": {
-        "startDate": null,
-        "endDate": "2030-03-31T23:59:59.000Z",
-        "maximumEndDate": null
-      },
-      "geographies": [
-        "Staffordshire and Stoke-on-Trent"
-      ],
-      "fundingMechanism": "DWP grant funding agreement",
-      "latestEvidenceDate": "2026-12-04T05:56:45.713Z",
+      "latestEvidenceDate": "2026-12-07T16:58:35.994Z",
       "sourceIds": [
         "dwp-programme-funding"
       ],
@@ -572,147 +467,7 @@
         "West Sussex and Brighton"
       ],
       "fundingMechanism": "DWP grant funding agreement",
-      "latestEvidenceDate": "2026-12-04T05:56:45.713Z",
-      "sourceIds": [
-        "dwp-programme-funding"
-      ],
-      "aggregation": null
-    },
-    {
-      "id": "cp-fund-4a006806282ee4075e34",
-      "title": "Connect to Work grant - Greater Lancashire",
-      "description": "Official DWP Connect to Work grant allocation for Greater Lancashire. The published total includes 11,000 programme starts.",
-      "fundingType": "local-allocation",
-      "status": "allocated",
-      "funder": "Department for Work and Pensions",
-      "recipients": [
-        "Lancashire County Council"
-      ],
-      "programmeRefs": [
-        "cp-prog-ee7e90ed917f45d5c68f"
-      ],
-      "values": [
-        {
-          "amount": 38800000,
-          "currency": "GBP",
-          "valueType": "funding-allocation"
-        }
-      ],
-      "period": {
-        "startDate": null,
-        "endDate": "2030-03-31T23:59:59.000Z",
-        "maximumEndDate": null
-      },
-      "geographies": [
-        "Greater Lancashire"
-      ],
-      "fundingMechanism": "DWP grant funding agreement",
-      "latestEvidenceDate": "2026-12-04T05:56:45.713Z",
-      "sourceIds": [
-        "dwp-programme-funding"
-      ],
-      "aggregation": null
-    },
-    {
-      "id": "cp-fund-62a18844f0dbd04021b6",
-      "title": "Connect to Work grant - Norfolk County Council",
-      "description": "Official DWP Connect to Work grant allocation for Norfolk County Council. The published total includes 4,200 programme starts.",
-      "fundingType": "local-allocation",
-      "status": "allocated",
-      "funder": "Department for Work and Pensions",
-      "recipients": [
-        "Norfolk County Council"
-      ],
-      "programmeRefs": [
-        "cp-prog-ee7e90ed917f45d5c68f"
-      ],
-      "values": [
-        {
-          "amount": 17000000,
-          "currency": "GBP",
-          "valueType": "funding-allocation"
-        }
-      ],
-      "period": {
-        "startDate": null,
-        "endDate": "2030-03-31T23:59:59.000Z",
-        "maximumEndDate": null
-      },
-      "geographies": [
-        "Norfolk County Council"
-      ],
-      "fundingMechanism": "DWP grant funding agreement",
-      "latestEvidenceDate": "2026-12-04T05:56:45.713Z",
-      "sourceIds": [
-        "dwp-programme-funding"
-      ],
-      "aggregation": null
-    },
-    {
-      "id": "cp-fund-6a73fbe12c584c42626d",
-      "title": "Connect to Work grant - Solent",
-      "description": "Official DWP Connect to Work grant allocation for Solent. The published total includes 3,700 programme starts.",
-      "fundingType": "local-allocation",
-      "status": "allocated",
-      "funder": "Department for Work and Pensions",
-      "recipients": [
-        "Portsmouth City Council"
-      ],
-      "programmeRefs": [
-        "cp-prog-ee7e90ed917f45d5c68f"
-      ],
-      "values": [
-        {
-          "amount": 12600000,
-          "currency": "GBP",
-          "valueType": "funding-allocation"
-        }
-      ],
-      "period": {
-        "startDate": null,
-        "endDate": "2030-03-31T23:59:59.000Z",
-        "maximumEndDate": null
-      },
-      "geographies": [
-        "Solent"
-      ],
-      "fundingMechanism": "DWP grant funding agreement",
-      "latestEvidenceDate": "2026-12-04T05:56:45.713Z",
-      "sourceIds": [
-        "dwp-programme-funding"
-      ],
-      "aggregation": null
-    },
-    {
-      "id": "cp-fund-6be83451903708d8ba9f",
-      "title": "Connect to Work grant - Hull and East Yorkshire",
-      "description": "Official DWP Connect to Work grant allocation for Hull and East Yorkshire. The published total includes 3,400 programme starts.",
-      "fundingType": "local-allocation",
-      "status": "allocated",
-      "funder": "Department for Work and Pensions",
-      "recipients": [
-        "Hull and East Yorkshire Combined Authority"
-      ],
-      "programmeRefs": [
-        "cp-prog-ee7e90ed917f45d5c68f"
-      ],
-      "values": [
-        {
-          "amount": 11700000,
-          "currency": "GBP",
-          "valueType": "funding-allocation"
-        }
-      ],
-      "period": {
-        "startDate": null,
-        "endDate": "2030-03-31T23:59:59.000Z",
-        "maximumEndDate": null
-      },
-      "geographies": [
-        "Hull and East Yorkshire"
-      ],
-      "fundingMechanism": "DWP grant funding agreement",
-      "latestEvidenceDate": "2026-12-04T05:56:45.713Z",
+      "latestEvidenceDate": "2026-12-07T16:58:35.994Z",
       "sourceIds": [
         "dwp-programme-funding"
       ],
@@ -747,7 +502,7 @@
         "Tees Valley Combined Authority"
       ],
       "fundingMechanism": "DWP grant funding agreement",
-      "latestEvidenceDate": "2026-12-04T05:56:45.713Z",
+      "latestEvidenceDate": "2026-12-07T16:58:35.994Z",
       "sourceIds": [
         "dwp-programme-funding"
       ],
@@ -782,287 +537,7 @@
         "West of England (including North Somerset)"
       ],
       "fundingMechanism": "DWP grant funding agreement",
-      "latestEvidenceDate": "2026-12-04T05:56:45.713Z",
-      "sourceIds": [
-        "dwp-programme-funding"
-      ],
-      "aggregation": null
-    },
-    {
-      "id": "cp-fund-7dd8035dac8ccf57f506",
-      "title": "Connect to Work grant - Hertfordshire",
-      "description": "Official DWP Connect to Work grant allocation for Hertfordshire. The published total includes 5,100 programme starts.",
-      "fundingType": "local-allocation",
-      "status": "allocated",
-      "funder": "Department for Work and Pensions",
-      "recipients": [
-        "Hertfordshire County Council"
-      ],
-      "programmeRefs": [
-        "cp-prog-ee7e90ed917f45d5c68f"
-      ],
-      "values": [
-        {
-          "amount": 19900000,
-          "currency": "GBP",
-          "valueType": "funding-allocation"
-        }
-      ],
-      "period": {
-        "startDate": null,
-        "endDate": "2030-03-31T23:59:59.000Z",
-        "maximumEndDate": null
-      },
-      "geographies": [
-        "Hertfordshire"
-      ],
-      "fundingMechanism": "DWP grant funding agreement",
-      "latestEvidenceDate": "2026-12-04T05:56:45.713Z",
-      "sourceIds": [
-        "dwp-programme-funding"
-      ],
-      "aggregation": null
-    },
-    {
-      "id": "cp-fund-7ed75f9459ed35453929",
-      "title": "Connect to Work grant - Leicester, Leicestershire, and Rutland",
-      "description": "Official DWP Connect to Work grant allocation for Leicester, Leicestershire, and Rutland. The published total includes 4,650 programme starts.",
-      "fundingType": "local-allocation",
-      "status": "allocated",
-      "funder": "Department for Work and Pensions",
-      "recipients": [
-        "Leicester City Council"
-      ],
-      "programmeRefs": [
-        "cp-prog-ee7e90ed917f45d5c68f"
-      ],
-      "values": [
-        {
-          "amount": 17200000,
-          "currency": "GBP",
-          "valueType": "funding-allocation"
-        }
-      ],
-      "period": {
-        "startDate": null,
-        "endDate": "2030-03-31T23:59:59.000Z",
-        "maximumEndDate": null
-      },
-      "geographies": [
-        "Leicester, Leicestershire, and Rutland"
-      ],
-      "fundingMechanism": "DWP grant funding agreement",
-      "latestEvidenceDate": "2026-12-04T05:56:45.713Z",
-      "sourceIds": [
-        "dwp-programme-funding"
-      ],
-      "aggregation": null
-    },
-    {
-      "id": "cp-fund-801207d03f534e0c1213",
-      "title": "Connect to Work grant - Hampshire",
-      "description": "Official DWP Connect to Work grant allocation for Hampshire. The published total includes 4,800 programme starts.",
-      "fundingType": "local-allocation",
-      "status": "allocated",
-      "funder": "Department for Work and Pensions",
-      "recipients": [
-        "Hampshire County Council"
-      ],
-      "programmeRefs": [
-        "cp-prog-ee7e90ed917f45d5c68f"
-      ],
-      "values": [
-        {
-          "amount": 18700000,
-          "currency": "GBP",
-          "valueType": "funding-allocation"
-        }
-      ],
-      "period": {
-        "startDate": null,
-        "endDate": "2030-03-31T23:59:59.000Z",
-        "maximumEndDate": null
-      },
-      "geographies": [
-        "Hampshire"
-      ],
-      "fundingMechanism": "DWP grant funding agreement",
-      "latestEvidenceDate": "2026-12-04T05:56:45.713Z",
-      "sourceIds": [
-        "dwp-programme-funding"
-      ],
-      "aggregation": null
-    },
-    {
-      "id": "cp-fund-865eab6cbb3b5971d23f",
-      "title": "Connect to Work grant - Somerset",
-      "description": "Official DWP Connect to Work grant allocation for Somerset. The published total includes 2,100 programme starts.",
-      "fundingType": "local-allocation",
-      "status": "allocated",
-      "funder": "Department for Work and Pensions",
-      "recipients": [
-        "Somerset Council"
-      ],
-      "programmeRefs": [
-        "cp-prog-ee7e90ed917f45d5c68f"
-      ],
-      "values": [
-        {
-          "amount": 8199999.999999999,
-          "currency": "GBP",
-          "valueType": "funding-allocation"
-        }
-      ],
-      "period": {
-        "startDate": null,
-        "endDate": "2030-03-31T23:59:59.000Z",
-        "maximumEndDate": null
-      },
-      "geographies": [
-        "Somerset"
-      ],
-      "fundingMechanism": "DWP grant funding agreement",
-      "latestEvidenceDate": "2026-12-04T05:56:45.713Z",
-      "sourceIds": [
-        "dwp-programme-funding"
-      ],
-      "aggregation": null
-    },
-    {
-      "id": "cp-fund-97ec19cb98edd02d4ab2",
-      "title": "Connect to Work grant - Greater Essex",
-      "description": "Official DWP Connect to Work grant allocation for Greater Essex. The published total includes 7,800 programme starts.",
-      "fundingType": "local-allocation",
-      "status": "allocated",
-      "funder": "Department for Work and Pensions",
-      "recipients": [
-        "Essex County Council"
-      ],
-      "programmeRefs": [
-        "cp-prog-ee7e90ed917f45d5c68f"
-      ],
-      "values": [
-        {
-          "amount": 30700000,
-          "currency": "GBP",
-          "valueType": "funding-allocation"
-        }
-      ],
-      "period": {
-        "startDate": null,
-        "endDate": "2030-03-31T23:59:59.000Z",
-        "maximumEndDate": null
-      },
-      "geographies": [
-        "Greater Essex"
-      ],
-      "fundingMechanism": "DWP grant funding agreement",
-      "latestEvidenceDate": "2026-12-04T05:56:45.713Z",
-      "sourceIds": [
-        "dwp-programme-funding"
-      ],
-      "aggregation": null
-    },
-    {
-      "id": "cp-fund-ca26f4138a1fc19e3985",
-      "title": "Connect to Work grant - South Midlands",
-      "description": "Official DWP Connect to Work grant allocation for South Midlands. The published total includes 8,050 programme starts.",
-      "fundingType": "local-allocation",
-      "status": "allocated",
-      "funder": "Department for Work and Pensions",
-      "recipients": [
-        "West Northamptonshire Council"
-      ],
-      "programmeRefs": [
-        "cp-prog-ee7e90ed917f45d5c68f"
-      ],
-      "values": [
-        {
-          "amount": 32000000,
-          "currency": "GBP",
-          "valueType": "funding-allocation"
-        }
-      ],
-      "period": {
-        "startDate": null,
-        "endDate": "2030-03-31T23:59:59.000Z",
-        "maximumEndDate": null
-      },
-      "geographies": [
-        "South Midlands"
-      ],
-      "fundingMechanism": "DWP grant funding agreement",
-      "latestEvidenceDate": "2026-12-04T05:56:45.713Z",
-      "sourceIds": [
-        "dwp-programme-funding"
-      ],
-      "aggregation": null
-    },
-    {
-      "id": "cp-fund-d20c61a58a05bb7effd1",
-      "title": "Connect to Work grant - Kent and Medway",
-      "description": "Official DWP Connect to Work grant allocation for Kent and Medway. The published total includes 9,250 programme starts.",
-      "fundingType": "local-allocation",
-      "status": "allocated",
-      "funder": "Department for Work and Pensions",
-      "recipients": [
-        "Kent County Council"
-      ],
-      "programmeRefs": [
-        "cp-prog-ee7e90ed917f45d5c68f"
-      ],
-      "values": [
-        {
-          "amount": 34400000,
-          "currency": "GBP",
-          "valueType": "funding-allocation"
-        }
-      ],
-      "period": {
-        "startDate": null,
-        "endDate": "2030-03-31T23:59:59.000Z",
-        "maximumEndDate": null
-      },
-      "geographies": [
-        "Kent and Medway"
-      ],
-      "fundingMechanism": "DWP grant funding agreement",
-      "latestEvidenceDate": "2026-12-04T05:56:45.713Z",
-      "sourceIds": [
-        "dwp-programme-funding"
-      ],
-      "aggregation": null
-    },
-    {
-      "id": "cp-fund-d6eefe67af00e7077642",
-      "title": "Connect to Work grant - Oxfordshire",
-      "description": "Official DWP Connect to Work grant allocation for Oxfordshire. The published total includes 2,000 programme starts.",
-      "fundingType": "local-allocation",
-      "status": "allocated",
-      "funder": "Department for Work and Pensions",
-      "recipients": [
-        "Oxfordshire County Council"
-      ],
-      "programmeRefs": [
-        "cp-prog-ee7e90ed917f45d5c68f"
-      ],
-      "values": [
-        {
-          "amount": 8400000,
-          "currency": "GBP",
-          "valueType": "funding-allocation"
-        }
-      ],
-      "period": {
-        "startDate": null,
-        "endDate": "2030-03-31T23:59:59.000Z",
-        "maximumEndDate": null
-      },
-      "geographies": [
-        "Oxfordshire"
-      ],
-      "fundingMechanism": "DWP grant funding agreement",
-      "latestEvidenceDate": "2026-12-04T05:56:45.713Z",
+      "latestEvidenceDate": "2026-12-07T16:58:35.994Z",
       "sourceIds": [
         "dwp-programme-funding"
       ],
@@ -1097,7 +572,532 @@
         "Swindon and Wiltshire"
       ],
       "fundingMechanism": "DWP grant funding agreement",
-      "latestEvidenceDate": "2026-12-04T05:56:45.713Z",
+      "latestEvidenceDate": "2026-12-07T16:58:35.994Z",
+      "sourceIds": [
+        "dwp-programme-funding"
+      ],
+      "aggregation": null
+    },
+    {
+      "id": "cp-fund-0db28cd689431076fb3b",
+      "title": "Connect to Work grant - Gloucestershire",
+      "description": "Official DWP Connect to Work grant allocation for Gloucestershire. The published total includes 2,900 programme starts.",
+      "fundingType": "local-allocation",
+      "status": "allocated",
+      "funder": "Department for Work and Pensions",
+      "recipients": [
+        "Gloucestershire County Council"
+      ],
+      "programmeRefs": [
+        "cp-prog-ee7e90ed917f45d5c68f"
+      ],
+      "values": [
+        {
+          "amount": 11300000,
+          "currency": "GBP",
+          "valueType": "funding-allocation"
+        }
+      ],
+      "period": {
+        "startDate": null,
+        "endDate": "2030-03-31T23:59:59.000Z",
+        "maximumEndDate": null
+      },
+      "geographies": [
+        "Gloucestershire"
+      ],
+      "fundingMechanism": "DWP grant funding agreement",
+      "latestEvidenceDate": "2026-12-07T16:58:35.993Z",
+      "sourceIds": [
+        "dwp-programme-funding"
+      ],
+      "aggregation": null
+    },
+    {
+      "id": "cp-fund-1f5251b40961b566ca56",
+      "title": "Connect to Work grant - Greater Lincolnshire",
+      "description": "Official DWP Connect to Work grant allocation for Greater Lincolnshire. The published total includes 6,000 programme starts.",
+      "fundingType": "local-allocation",
+      "status": "allocated",
+      "funder": "Department for Work and Pensions",
+      "recipients": [
+        "Lincolnshire County Council"
+      ],
+      "programmeRefs": [
+        "cp-prog-ee7e90ed917f45d5c68f"
+      ],
+      "values": [
+        {
+          "amount": 23400000,
+          "currency": "GBP",
+          "valueType": "funding-allocation"
+        }
+      ],
+      "period": {
+        "startDate": null,
+        "endDate": "2030-03-31T23:59:59.000Z",
+        "maximumEndDate": null
+      },
+      "geographies": [
+        "Greater Lincolnshire"
+      ],
+      "fundingMechanism": "DWP grant funding agreement",
+      "latestEvidenceDate": "2026-12-07T16:58:35.993Z",
+      "sourceIds": [
+        "dwp-programme-funding"
+      ],
+      "aggregation": null
+    },
+    {
+      "id": "cp-fund-3a01ac8b8ed081d3288a",
+      "title": "Connect to Work grant - Staffordshire and Stoke-on-Trent",
+      "description": "Official DWP Connect to Work grant allocation for Staffordshire and Stoke-on-Trent. The published total includes 5,300 programme starts.",
+      "fundingType": "local-allocation",
+      "status": "allocated",
+      "funder": "Department for Work and Pensions",
+      "recipients": [
+        "Staffordshire County Council"
+      ],
+      "programmeRefs": [
+        "cp-prog-ee7e90ed917f45d5c68f"
+      ],
+      "values": [
+        {
+          "amount": 19000000,
+          "currency": "GBP",
+          "valueType": "funding-allocation"
+        }
+      ],
+      "period": {
+        "startDate": null,
+        "endDate": "2030-03-31T23:59:59.000Z",
+        "maximumEndDate": null
+      },
+      "geographies": [
+        "Staffordshire and Stoke-on-Trent"
+      ],
+      "fundingMechanism": "DWP grant funding agreement",
+      "latestEvidenceDate": "2026-12-07T16:58:35.993Z",
+      "sourceIds": [
+        "dwp-programme-funding"
+      ],
+      "aggregation": null
+    },
+    {
+      "id": "cp-fund-4a006806282ee4075e34",
+      "title": "Connect to Work grant - Greater Lancashire",
+      "description": "Official DWP Connect to Work grant allocation for Greater Lancashire. The published total includes 11,000 programme starts.",
+      "fundingType": "local-allocation",
+      "status": "allocated",
+      "funder": "Department for Work and Pensions",
+      "recipients": [
+        "Lancashire County Council"
+      ],
+      "programmeRefs": [
+        "cp-prog-ee7e90ed917f45d5c68f"
+      ],
+      "values": [
+        {
+          "amount": 38800000,
+          "currency": "GBP",
+          "valueType": "funding-allocation"
+        }
+      ],
+      "period": {
+        "startDate": null,
+        "endDate": "2030-03-31T23:59:59.000Z",
+        "maximumEndDate": null
+      },
+      "geographies": [
+        "Greater Lancashire"
+      ],
+      "fundingMechanism": "DWP grant funding agreement",
+      "latestEvidenceDate": "2026-12-07T16:58:35.993Z",
+      "sourceIds": [
+        "dwp-programme-funding"
+      ],
+      "aggregation": null
+    },
+    {
+      "id": "cp-fund-62a18844f0dbd04021b6",
+      "title": "Connect to Work grant - Norfolk County Council",
+      "description": "Official DWP Connect to Work grant allocation for Norfolk County Council. The published total includes 4,200 programme starts.",
+      "fundingType": "local-allocation",
+      "status": "allocated",
+      "funder": "Department for Work and Pensions",
+      "recipients": [
+        "Norfolk County Council"
+      ],
+      "programmeRefs": [
+        "cp-prog-ee7e90ed917f45d5c68f"
+      ],
+      "values": [
+        {
+          "amount": 17000000,
+          "currency": "GBP",
+          "valueType": "funding-allocation"
+        }
+      ],
+      "period": {
+        "startDate": null,
+        "endDate": "2030-03-31T23:59:59.000Z",
+        "maximumEndDate": null
+      },
+      "geographies": [
+        "Norfolk County Council"
+      ],
+      "fundingMechanism": "DWP grant funding agreement",
+      "latestEvidenceDate": "2026-12-07T16:58:35.993Z",
+      "sourceIds": [
+        "dwp-programme-funding"
+      ],
+      "aggregation": null
+    },
+    {
+      "id": "cp-fund-6a73fbe12c584c42626d",
+      "title": "Connect to Work grant - Solent",
+      "description": "Official DWP Connect to Work grant allocation for Solent. The published total includes 3,700 programme starts.",
+      "fundingType": "local-allocation",
+      "status": "allocated",
+      "funder": "Department for Work and Pensions",
+      "recipients": [
+        "Portsmouth City Council"
+      ],
+      "programmeRefs": [
+        "cp-prog-ee7e90ed917f45d5c68f"
+      ],
+      "values": [
+        {
+          "amount": 12600000,
+          "currency": "GBP",
+          "valueType": "funding-allocation"
+        }
+      ],
+      "period": {
+        "startDate": null,
+        "endDate": "2030-03-31T23:59:59.000Z",
+        "maximumEndDate": null
+      },
+      "geographies": [
+        "Solent"
+      ],
+      "fundingMechanism": "DWP grant funding agreement",
+      "latestEvidenceDate": "2026-12-07T16:58:35.993Z",
+      "sourceIds": [
+        "dwp-programme-funding"
+      ],
+      "aggregation": null
+    },
+    {
+      "id": "cp-fund-6be83451903708d8ba9f",
+      "title": "Connect to Work grant - Hull and East Yorkshire",
+      "description": "Official DWP Connect to Work grant allocation for Hull and East Yorkshire. The published total includes 3,400 programme starts.",
+      "fundingType": "local-allocation",
+      "status": "allocated",
+      "funder": "Department for Work and Pensions",
+      "recipients": [
+        "Hull and East Yorkshire Combined Authority"
+      ],
+      "programmeRefs": [
+        "cp-prog-ee7e90ed917f45d5c68f"
+      ],
+      "values": [
+        {
+          "amount": 11700000,
+          "currency": "GBP",
+          "valueType": "funding-allocation"
+        }
+      ],
+      "period": {
+        "startDate": null,
+        "endDate": "2030-03-31T23:59:59.000Z",
+        "maximumEndDate": null
+      },
+      "geographies": [
+        "Hull and East Yorkshire"
+      ],
+      "fundingMechanism": "DWP grant funding agreement",
+      "latestEvidenceDate": "2026-12-07T16:58:35.993Z",
+      "sourceIds": [
+        "dwp-programme-funding"
+      ],
+      "aggregation": null
+    },
+    {
+      "id": "cp-fund-7dd8035dac8ccf57f506",
+      "title": "Connect to Work grant - Hertfordshire",
+      "description": "Official DWP Connect to Work grant allocation for Hertfordshire. The published total includes 5,100 programme starts.",
+      "fundingType": "local-allocation",
+      "status": "allocated",
+      "funder": "Department for Work and Pensions",
+      "recipients": [
+        "Hertfordshire County Council"
+      ],
+      "programmeRefs": [
+        "cp-prog-ee7e90ed917f45d5c68f"
+      ],
+      "values": [
+        {
+          "amount": 19900000,
+          "currency": "GBP",
+          "valueType": "funding-allocation"
+        }
+      ],
+      "period": {
+        "startDate": null,
+        "endDate": "2030-03-31T23:59:59.000Z",
+        "maximumEndDate": null
+      },
+      "geographies": [
+        "Hertfordshire"
+      ],
+      "fundingMechanism": "DWP grant funding agreement",
+      "latestEvidenceDate": "2026-12-07T16:58:35.993Z",
+      "sourceIds": [
+        "dwp-programme-funding"
+      ],
+      "aggregation": null
+    },
+    {
+      "id": "cp-fund-7ed75f9459ed35453929",
+      "title": "Connect to Work grant - Leicester, Leicestershire, and Rutland",
+      "description": "Official DWP Connect to Work grant allocation for Leicester, Leicestershire, and Rutland. The published total includes 4,650 programme starts.",
+      "fundingType": "local-allocation",
+      "status": "allocated",
+      "funder": "Department for Work and Pensions",
+      "recipients": [
+        "Leicester City Council"
+      ],
+      "programmeRefs": [
+        "cp-prog-ee7e90ed917f45d5c68f"
+      ],
+      "values": [
+        {
+          "amount": 17200000,
+          "currency": "GBP",
+          "valueType": "funding-allocation"
+        }
+      ],
+      "period": {
+        "startDate": null,
+        "endDate": "2030-03-31T23:59:59.000Z",
+        "maximumEndDate": null
+      },
+      "geographies": [
+        "Leicester, Leicestershire, and Rutland"
+      ],
+      "fundingMechanism": "DWP grant funding agreement",
+      "latestEvidenceDate": "2026-12-07T16:58:35.993Z",
+      "sourceIds": [
+        "dwp-programme-funding"
+      ],
+      "aggregation": null
+    },
+    {
+      "id": "cp-fund-801207d03f534e0c1213",
+      "title": "Connect to Work grant - Hampshire",
+      "description": "Official DWP Connect to Work grant allocation for Hampshire. The published total includes 4,800 programme starts.",
+      "fundingType": "local-allocation",
+      "status": "allocated",
+      "funder": "Department for Work and Pensions",
+      "recipients": [
+        "Hampshire County Council"
+      ],
+      "programmeRefs": [
+        "cp-prog-ee7e90ed917f45d5c68f"
+      ],
+      "values": [
+        {
+          "amount": 18700000,
+          "currency": "GBP",
+          "valueType": "funding-allocation"
+        }
+      ],
+      "period": {
+        "startDate": null,
+        "endDate": "2030-03-31T23:59:59.000Z",
+        "maximumEndDate": null
+      },
+      "geographies": [
+        "Hampshire"
+      ],
+      "fundingMechanism": "DWP grant funding agreement",
+      "latestEvidenceDate": "2026-12-07T16:58:35.993Z",
+      "sourceIds": [
+        "dwp-programme-funding"
+      ],
+      "aggregation": null
+    },
+    {
+      "id": "cp-fund-865eab6cbb3b5971d23f",
+      "title": "Connect to Work grant - Somerset",
+      "description": "Official DWP Connect to Work grant allocation for Somerset. The published total includes 2,100 programme starts.",
+      "fundingType": "local-allocation",
+      "status": "allocated",
+      "funder": "Department for Work and Pensions",
+      "recipients": [
+        "Somerset Council"
+      ],
+      "programmeRefs": [
+        "cp-prog-ee7e90ed917f45d5c68f"
+      ],
+      "values": [
+        {
+          "amount": 8199999.999999999,
+          "currency": "GBP",
+          "valueType": "funding-allocation"
+        }
+      ],
+      "period": {
+        "startDate": null,
+        "endDate": "2030-03-31T23:59:59.000Z",
+        "maximumEndDate": null
+      },
+      "geographies": [
+        "Somerset"
+      ],
+      "fundingMechanism": "DWP grant funding agreement",
+      "latestEvidenceDate": "2026-12-07T16:58:35.993Z",
+      "sourceIds": [
+        "dwp-programme-funding"
+      ],
+      "aggregation": null
+    },
+    {
+      "id": "cp-fund-97ec19cb98edd02d4ab2",
+      "title": "Connect to Work grant - Greater Essex",
+      "description": "Official DWP Connect to Work grant allocation for Greater Essex. The published total includes 7,800 programme starts.",
+      "fundingType": "local-allocation",
+      "status": "allocated",
+      "funder": "Department for Work and Pensions",
+      "recipients": [
+        "Essex County Council"
+      ],
+      "programmeRefs": [
+        "cp-prog-ee7e90ed917f45d5c68f"
+      ],
+      "values": [
+        {
+          "amount": 30700000,
+          "currency": "GBP",
+          "valueType": "funding-allocation"
+        }
+      ],
+      "period": {
+        "startDate": null,
+        "endDate": "2030-03-31T23:59:59.000Z",
+        "maximumEndDate": null
+      },
+      "geographies": [
+        "Greater Essex"
+      ],
+      "fundingMechanism": "DWP grant funding agreement",
+      "latestEvidenceDate": "2026-12-07T16:58:35.993Z",
+      "sourceIds": [
+        "dwp-programme-funding"
+      ],
+      "aggregation": null
+    },
+    {
+      "id": "cp-fund-ca26f4138a1fc19e3985",
+      "title": "Connect to Work grant - South Midlands",
+      "description": "Official DWP Connect to Work grant allocation for South Midlands. The published total includes 8,050 programme starts.",
+      "fundingType": "local-allocation",
+      "status": "allocated",
+      "funder": "Department for Work and Pensions",
+      "recipients": [
+        "West Northamptonshire Council"
+      ],
+      "programmeRefs": [
+        "cp-prog-ee7e90ed917f45d5c68f"
+      ],
+      "values": [
+        {
+          "amount": 32000000,
+          "currency": "GBP",
+          "valueType": "funding-allocation"
+        }
+      ],
+      "period": {
+        "startDate": null,
+        "endDate": "2030-03-31T23:59:59.000Z",
+        "maximumEndDate": null
+      },
+      "geographies": [
+        "South Midlands"
+      ],
+      "fundingMechanism": "DWP grant funding agreement",
+      "latestEvidenceDate": "2026-12-07T16:58:35.993Z",
+      "sourceIds": [
+        "dwp-programme-funding"
+      ],
+      "aggregation": null
+    },
+    {
+      "id": "cp-fund-d20c61a58a05bb7effd1",
+      "title": "Connect to Work grant - Kent and Medway",
+      "description": "Official DWP Connect to Work grant allocation for Kent and Medway. The published total includes 9,250 programme starts.",
+      "fundingType": "local-allocation",
+      "status": "allocated",
+      "funder": "Department for Work and Pensions",
+      "recipients": [
+        "Kent County Council"
+      ],
+      "programmeRefs": [
+        "cp-prog-ee7e90ed917f45d5c68f"
+      ],
+      "values": [
+        {
+          "amount": 34400000,
+          "currency": "GBP",
+          "valueType": "funding-allocation"
+        }
+      ],
+      "period": {
+        "startDate": null,
+        "endDate": "2030-03-31T23:59:59.000Z",
+        "maximumEndDate": null
+      },
+      "geographies": [
+        "Kent and Medway"
+      ],
+      "fundingMechanism": "DWP grant funding agreement",
+      "latestEvidenceDate": "2026-12-07T16:58:35.993Z",
+      "sourceIds": [
+        "dwp-programme-funding"
+      ],
+      "aggregation": null
+    },
+    {
+      "id": "cp-fund-d6eefe67af00e7077642",
+      "title": "Connect to Work grant - Oxfordshire",
+      "description": "Official DWP Connect to Work grant allocation for Oxfordshire. The published total includes 2,000 programme starts.",
+      "fundingType": "local-allocation",
+      "status": "allocated",
+      "funder": "Department for Work and Pensions",
+      "recipients": [
+        "Oxfordshire County Council"
+      ],
+      "programmeRefs": [
+        "cp-prog-ee7e90ed917f45d5c68f"
+      ],
+      "values": [
+        {
+          "amount": 8400000,
+          "currency": "GBP",
+          "valueType": "funding-allocation"
+        }
+      ],
+      "period": {
+        "startDate": null,
+        "endDate": "2030-03-31T23:59:59.000Z",
+        "maximumEndDate": null
+      },
+      "geographies": [
+        "Oxfordshire"
+      ],
+      "fundingMechanism": "DWP grant funding agreement",
+      "latestEvidenceDate": "2026-12-07T16:58:35.993Z",
       "sourceIds": [
         "dwp-programme-funding"
       ],
@@ -1132,42 +1132,7 @@
         "Cambridgeshire and Peterborough Combined Authority"
       ],
       "fundingMechanism": "DWP grant funding agreement",
-      "latestEvidenceDate": "2026-12-04T05:56:45.712Z",
-      "sourceIds": [
-        "dwp-programme-funding"
-      ],
-      "aggregation": null
-    },
-    {
-      "id": "cp-fund-3054e0c9ca3fac255dae",
-      "title": "Connect to Work grant - Buckinghamshire not Milton Keynes",
-      "description": "Official DWP Connect to Work grant allocation for Buckinghamshire not Milton Keynes. The published total includes 1,650 programme starts.",
-      "fundingType": "local-allocation",
-      "status": "allocated",
-      "funder": "Department for Work and Pensions",
-      "recipients": [
-        "Buckinghamshire Council"
-      ],
-      "programmeRefs": [
-        "cp-prog-ee7e90ed917f45d5c68f"
-      ],
-      "values": [
-        {
-          "amount": 6900000,
-          "currency": "GBP",
-          "valueType": "funding-allocation"
-        }
-      ],
-      "period": {
-        "startDate": null,
-        "endDate": "2030-03-31T23:59:59.000Z",
-        "maximumEndDate": null
-      },
-      "geographies": [
-        "Buckinghamshire not Milton Keynes"
-      ],
-      "fundingMechanism": "DWP grant funding agreement",
-      "latestEvidenceDate": "2026-12-04T05:56:45.712Z",
+      "latestEvidenceDate": "2026-12-07T16:58:35.992Z",
       "sourceIds": [
         "dwp-programme-funding"
       ],
@@ -1202,7 +1167,7 @@
         "Devon, Plymouth, Torbay"
       ],
       "fundingMechanism": "DWP grant funding agreement",
-      "latestEvidenceDate": "2026-12-04T05:56:45.712Z",
+      "latestEvidenceDate": "2026-12-07T16:58:35.992Z",
       "sourceIds": [
         "dwp-programme-funding"
       ],
@@ -1237,7 +1202,7 @@
         "Cornwall and Isles of Scilly"
       ],
       "fundingMechanism": "DWP grant funding agreement",
-      "latestEvidenceDate": "2026-12-04T05:56:45.712Z",
+      "latestEvidenceDate": "2026-12-07T16:58:35.992Z",
       "sourceIds": [
         "dwp-programme-funding"
       ],
@@ -1272,7 +1237,7 @@
         "Cheshire and Warrington"
       ],
       "fundingMechanism": "DWP grant funding agreement",
-      "latestEvidenceDate": "2026-12-04T05:56:45.712Z",
+      "latestEvidenceDate": "2026-12-07T16:58:35.992Z",
       "sourceIds": [
         "dwp-programme-funding"
       ],
@@ -1307,7 +1272,7 @@
         "East Sussex"
       ],
       "fundingMechanism": "DWP grant funding agreement",
-      "latestEvidenceDate": "2026-12-04T05:56:45.712Z",
+      "latestEvidenceDate": "2026-12-07T16:58:35.992Z",
       "sourceIds": [
         "dwp-programme-funding"
       ],
@@ -1342,7 +1307,7 @@
         "Dorset and Bournemouth, Christchurch and Poole"
       ],
       "fundingMechanism": "DWP grant funding agreement",
-      "latestEvidenceDate": "2026-12-04T05:56:45.712Z",
+      "latestEvidenceDate": "2026-12-07T16:58:35.992Z",
       "sourceIds": [
         "dwp-programme-funding"
       ],
@@ -1377,7 +1342,7 @@
         "East Midlands"
       ],
       "fundingMechanism": "DWP grant funding agreement",
-      "latestEvidenceDate": "2026-12-04T05:56:45.712Z",
+      "latestEvidenceDate": "2026-12-07T16:58:35.992Z",
       "sourceIds": [
         "dwp-programme-funding"
       ],
@@ -1412,7 +1377,42 @@
         "Cumbria"
       ],
       "fundingMechanism": "DWP grant funding agreement",
-      "latestEvidenceDate": "2026-12-04T05:56:45.712Z",
+      "latestEvidenceDate": "2026-12-07T16:58:35.992Z",
+      "sourceIds": [
+        "dwp-programme-funding"
+      ],
+      "aggregation": null
+    },
+    {
+      "id": "cp-fund-3054e0c9ca3fac255dae",
+      "title": "Connect to Work grant - Buckinghamshire not Milton Keynes",
+      "description": "Official DWP Connect to Work grant allocation for Buckinghamshire not Milton Keynes. The published total includes 1,650 programme starts.",
+      "fundingType": "local-allocation",
+      "status": "allocated",
+      "funder": "Department for Work and Pensions",
+      "recipients": [
+        "Buckinghamshire Council"
+      ],
+      "programmeRefs": [
+        "cp-prog-ee7e90ed917f45d5c68f"
+      ],
+      "values": [
+        {
+          "amount": 6900000,
+          "currency": "GBP",
+          "valueType": "funding-allocation"
+        }
+      ],
+      "period": {
+        "startDate": null,
+        "endDate": "2030-03-31T23:59:59.000Z",
+        "maximumEndDate": null
+      },
+      "geographies": [
+        "Buckinghamshire not Milton Keynes"
+      ],
+      "fundingMechanism": "DWP grant funding agreement",
+      "latestEvidenceDate": "2026-12-07T16:58:35.991Z",
       "sourceIds": [
         "dwp-programme-funding"
       ],
@@ -1447,7 +1447,7 @@
         "Berkshire"
       ],
       "fundingMechanism": "DWP grant funding agreement",
-      "latestEvidenceDate": "2026-12-04T05:56:45.683Z",
+      "latestEvidenceDate": "2026-12-07T16:58:35.969Z",
       "sourceIds": [
         "dwp-programme-funding"
       ],
@@ -1476,27 +1476,7 @@
           "endDate": "2030-03-31T23:59:59.000Z",
           "maximumEndDate": null
         },
-        "latestEvidenceDate": "2026-12-04T05:56:45.713Z"
-      },
-      {
-        "id": "cp-fund-0db28cd689431076fb3b",
-        "title": "Connect to Work grant - Gloucestershire",
-        "amount": 11300000,
-        "currency": "GBP",
-        "valueType": "funding-allocation",
-        "status": "allocated",
-        "recipients": [
-          "Gloucestershire County Council"
-        ],
-        "geographies": [
-          "Gloucestershire"
-        ],
-        "period": {
-          "startDate": null,
-          "endDate": "2030-03-31T23:59:59.000Z",
-          "maximumEndDate": null
-        },
-        "latestEvidenceDate": "2026-12-04T05:56:45.713Z"
+        "latestEvidenceDate": "2026-12-07T16:58:35.994Z"
       },
       {
         "id": "cp-fund-13acf921a767409052bc",
@@ -1516,7 +1496,7 @@
           "endDate": "2030-03-31T23:59:59.000Z",
           "maximumEndDate": null
         },
-        "latestEvidenceDate": "2026-12-04T05:56:45.713Z"
+        "latestEvidenceDate": "2026-12-07T16:58:35.994Z"
       },
       {
         "id": "cp-fund-1d95ac65aa62f47a2042",
@@ -1536,27 +1516,7 @@
           "endDate": "2030-03-31T23:59:59.000Z",
           "maximumEndDate": null
         },
-        "latestEvidenceDate": "2026-12-04T05:56:45.713Z"
-      },
-      {
-        "id": "cp-fund-1f5251b40961b566ca56",
-        "title": "Connect to Work grant - Greater Lincolnshire",
-        "amount": 23400000,
-        "currency": "GBP",
-        "valueType": "funding-allocation",
-        "status": "allocated",
-        "recipients": [
-          "Lincolnshire County Council"
-        ],
-        "geographies": [
-          "Greater Lincolnshire"
-        ],
-        "period": {
-          "startDate": null,
-          "endDate": "2030-03-31T23:59:59.000Z",
-          "maximumEndDate": null
-        },
-        "latestEvidenceDate": "2026-12-04T05:56:45.713Z"
+        "latestEvidenceDate": "2026-12-07T16:58:35.994Z"
       },
       {
         "id": "cp-fund-306c8e16590f1b3ec843",
@@ -1576,7 +1536,7 @@
           "endDate": "2030-03-31T23:59:59.000Z",
           "maximumEndDate": null
         },
-        "latestEvidenceDate": "2026-12-04T05:56:45.713Z"
+        "latestEvidenceDate": "2026-12-07T16:58:35.994Z"
       },
       {
         "id": "cp-fund-3289c7989f923ac3c93e",
@@ -1596,7 +1556,7 @@
           "endDate": "2030-03-31T23:59:59.000Z",
           "maximumEndDate": null
         },
-        "latestEvidenceDate": "2026-12-04T05:56:45.713Z"
+        "latestEvidenceDate": "2026-12-07T16:58:35.994Z"
       },
       {
         "id": "cp-fund-35a9478d9753c7cd517e",
@@ -1616,27 +1576,7 @@
           "endDate": "2030-03-31T23:59:59.000Z",
           "maximumEndDate": null
         },
-        "latestEvidenceDate": "2026-12-04T05:56:45.713Z"
-      },
-      {
-        "id": "cp-fund-3a01ac8b8ed081d3288a",
-        "title": "Connect to Work grant - Staffordshire and Stoke-on-Trent",
-        "amount": 19000000,
-        "currency": "GBP",
-        "valueType": "funding-allocation",
-        "status": "allocated",
-        "recipients": [
-          "Staffordshire County Council"
-        ],
-        "geographies": [
-          "Staffordshire and Stoke-on-Trent"
-        ],
-        "period": {
-          "startDate": null,
-          "endDate": "2030-03-31T23:59:59.000Z",
-          "maximumEndDate": null
-        },
-        "latestEvidenceDate": "2026-12-04T05:56:45.713Z"
+        "latestEvidenceDate": "2026-12-07T16:58:35.994Z"
       },
       {
         "id": "cp-fund-4500ab321351417009fd",
@@ -1656,87 +1596,7 @@
           "endDate": "2030-03-31T23:59:59.000Z",
           "maximumEndDate": null
         },
-        "latestEvidenceDate": "2026-12-04T05:56:45.713Z"
-      },
-      {
-        "id": "cp-fund-4a006806282ee4075e34",
-        "title": "Connect to Work grant - Greater Lancashire",
-        "amount": 38800000,
-        "currency": "GBP",
-        "valueType": "funding-allocation",
-        "status": "allocated",
-        "recipients": [
-          "Lancashire County Council"
-        ],
-        "geographies": [
-          "Greater Lancashire"
-        ],
-        "period": {
-          "startDate": null,
-          "endDate": "2030-03-31T23:59:59.000Z",
-          "maximumEndDate": null
-        },
-        "latestEvidenceDate": "2026-12-04T05:56:45.713Z"
-      },
-      {
-        "id": "cp-fund-62a18844f0dbd04021b6",
-        "title": "Connect to Work grant - Norfolk County Council",
-        "amount": 17000000,
-        "currency": "GBP",
-        "valueType": "funding-allocation",
-        "status": "allocated",
-        "recipients": [
-          "Norfolk County Council"
-        ],
-        "geographies": [
-          "Norfolk County Council"
-        ],
-        "period": {
-          "startDate": null,
-          "endDate": "2030-03-31T23:59:59.000Z",
-          "maximumEndDate": null
-        },
-        "latestEvidenceDate": "2026-12-04T05:56:45.713Z"
-      },
-      {
-        "id": "cp-fund-6a73fbe12c584c42626d",
-        "title": "Connect to Work grant - Solent",
-        "amount": 12600000,
-        "currency": "GBP",
-        "valueType": "funding-allocation",
-        "status": "allocated",
-        "recipients": [
-          "Portsmouth City Council"
-        ],
-        "geographies": [
-          "Solent"
-        ],
-        "period": {
-          "startDate": null,
-          "endDate": "2030-03-31T23:59:59.000Z",
-          "maximumEndDate": null
-        },
-        "latestEvidenceDate": "2026-12-04T05:56:45.713Z"
-      },
-      {
-        "id": "cp-fund-6be83451903708d8ba9f",
-        "title": "Connect to Work grant - Hull and East Yorkshire",
-        "amount": 11700000,
-        "currency": "GBP",
-        "valueType": "funding-allocation",
-        "status": "allocated",
-        "recipients": [
-          "Hull and East Yorkshire Combined Authority"
-        ],
-        "geographies": [
-          "Hull and East Yorkshire"
-        ],
-        "period": {
-          "startDate": null,
-          "endDate": "2030-03-31T23:59:59.000Z",
-          "maximumEndDate": null
-        },
-        "latestEvidenceDate": "2026-12-04T05:56:45.713Z"
+        "latestEvidenceDate": "2026-12-07T16:58:35.994Z"
       },
       {
         "id": "cp-fund-6e1b2ceb87a8a35c635a",
@@ -1756,7 +1616,7 @@
           "endDate": "2030-03-31T23:59:59.000Z",
           "maximumEndDate": null
         },
-        "latestEvidenceDate": "2026-12-04T05:56:45.713Z"
+        "latestEvidenceDate": "2026-12-07T16:58:35.994Z"
       },
       {
         "id": "cp-fund-74b02cd9d96a40a86d04",
@@ -1776,167 +1636,7 @@
           "endDate": "2030-03-31T23:59:59.000Z",
           "maximumEndDate": null
         },
-        "latestEvidenceDate": "2026-12-04T05:56:45.713Z"
-      },
-      {
-        "id": "cp-fund-7dd8035dac8ccf57f506",
-        "title": "Connect to Work grant - Hertfordshire",
-        "amount": 19900000,
-        "currency": "GBP",
-        "valueType": "funding-allocation",
-        "status": "allocated",
-        "recipients": [
-          "Hertfordshire County Council"
-        ],
-        "geographies": [
-          "Hertfordshire"
-        ],
-        "period": {
-          "startDate": null,
-          "endDate": "2030-03-31T23:59:59.000Z",
-          "maximumEndDate": null
-        },
-        "latestEvidenceDate": "2026-12-04T05:56:45.713Z"
-      },
-      {
-        "id": "cp-fund-7ed75f9459ed35453929",
-        "title": "Connect to Work grant - Leicester, Leicestershire, and Rutland",
-        "amount": 17200000,
-        "currency": "GBP",
-        "valueType": "funding-allocation",
-        "status": "allocated",
-        "recipients": [
-          "Leicester City Council"
-        ],
-        "geographies": [
-          "Leicester, Leicestershire, and Rutland"
-        ],
-        "period": {
-          "startDate": null,
-          "endDate": "2030-03-31T23:59:59.000Z",
-          "maximumEndDate": null
-        },
-        "latestEvidenceDate": "2026-12-04T05:56:45.713Z"
-      },
-      {
-        "id": "cp-fund-801207d03f534e0c1213",
-        "title": "Connect to Work grant - Hampshire",
-        "amount": 18700000,
-        "currency": "GBP",
-        "valueType": "funding-allocation",
-        "status": "allocated",
-        "recipients": [
-          "Hampshire County Council"
-        ],
-        "geographies": [
-          "Hampshire"
-        ],
-        "period": {
-          "startDate": null,
-          "endDate": "2030-03-31T23:59:59.000Z",
-          "maximumEndDate": null
-        },
-        "latestEvidenceDate": "2026-12-04T05:56:45.713Z"
-      },
-      {
-        "id": "cp-fund-865eab6cbb3b5971d23f",
-        "title": "Connect to Work grant - Somerset",
-        "amount": 8199999.999999999,
-        "currency": "GBP",
-        "valueType": "funding-allocation",
-        "status": "allocated",
-        "recipients": [
-          "Somerset Council"
-        ],
-        "geographies": [
-          "Somerset"
-        ],
-        "period": {
-          "startDate": null,
-          "endDate": "2030-03-31T23:59:59.000Z",
-          "maximumEndDate": null
-        },
-        "latestEvidenceDate": "2026-12-04T05:56:45.713Z"
-      },
-      {
-        "id": "cp-fund-97ec19cb98edd02d4ab2",
-        "title": "Connect to Work grant - Greater Essex",
-        "amount": 30700000,
-        "currency": "GBP",
-        "valueType": "funding-allocation",
-        "status": "allocated",
-        "recipients": [
-          "Essex County Council"
-        ],
-        "geographies": [
-          "Greater Essex"
-        ],
-        "period": {
-          "startDate": null,
-          "endDate": "2030-03-31T23:59:59.000Z",
-          "maximumEndDate": null
-        },
-        "latestEvidenceDate": "2026-12-04T05:56:45.713Z"
-      },
-      {
-        "id": "cp-fund-ca26f4138a1fc19e3985",
-        "title": "Connect to Work grant - South Midlands",
-        "amount": 32000000,
-        "currency": "GBP",
-        "valueType": "funding-allocation",
-        "status": "allocated",
-        "recipients": [
-          "West Northamptonshire Council"
-        ],
-        "geographies": [
-          "South Midlands"
-        ],
-        "period": {
-          "startDate": null,
-          "endDate": "2030-03-31T23:59:59.000Z",
-          "maximumEndDate": null
-        },
-        "latestEvidenceDate": "2026-12-04T05:56:45.713Z"
-      },
-      {
-        "id": "cp-fund-d20c61a58a05bb7effd1",
-        "title": "Connect to Work grant - Kent and Medway",
-        "amount": 34400000,
-        "currency": "GBP",
-        "valueType": "funding-allocation",
-        "status": "allocated",
-        "recipients": [
-          "Kent County Council"
-        ],
-        "geographies": [
-          "Kent and Medway"
-        ],
-        "period": {
-          "startDate": null,
-          "endDate": "2030-03-31T23:59:59.000Z",
-          "maximumEndDate": null
-        },
-        "latestEvidenceDate": "2026-12-04T05:56:45.713Z"
-      },
-      {
-        "id": "cp-fund-d6eefe67af00e7077642",
-        "title": "Connect to Work grant - Oxfordshire",
-        "amount": 8400000,
-        "currency": "GBP",
-        "valueType": "funding-allocation",
-        "status": "allocated",
-        "recipients": [
-          "Oxfordshire County Council"
-        ],
-        "geographies": [
-          "Oxfordshire"
-        ],
-        "period": {
-          "startDate": null,
-          "endDate": "2030-03-31T23:59:59.000Z",
-          "maximumEndDate": null
-        },
-        "latestEvidenceDate": "2026-12-04T05:56:45.713Z"
+        "latestEvidenceDate": "2026-12-07T16:58:35.994Z"
       },
       {
         "id": "cp-fund-d7bc57f8e6e9c2cda728",
@@ -1956,7 +1656,307 @@
           "endDate": "2030-03-31T23:59:59.000Z",
           "maximumEndDate": null
         },
-        "latestEvidenceDate": "2026-12-04T05:56:45.713Z"
+        "latestEvidenceDate": "2026-12-07T16:58:35.994Z"
+      },
+      {
+        "id": "cp-fund-0db28cd689431076fb3b",
+        "title": "Connect to Work grant - Gloucestershire",
+        "amount": 11300000,
+        "currency": "GBP",
+        "valueType": "funding-allocation",
+        "status": "allocated",
+        "recipients": [
+          "Gloucestershire County Council"
+        ],
+        "geographies": [
+          "Gloucestershire"
+        ],
+        "period": {
+          "startDate": null,
+          "endDate": "2030-03-31T23:59:59.000Z",
+          "maximumEndDate": null
+        },
+        "latestEvidenceDate": "2026-12-07T16:58:35.993Z"
+      },
+      {
+        "id": "cp-fund-1f5251b40961b566ca56",
+        "title": "Connect to Work grant - Greater Lincolnshire",
+        "amount": 23400000,
+        "currency": "GBP",
+        "valueType": "funding-allocation",
+        "status": "allocated",
+        "recipients": [
+          "Lincolnshire County Council"
+        ],
+        "geographies": [
+          "Greater Lincolnshire"
+        ],
+        "period": {
+          "startDate": null,
+          "endDate": "2030-03-31T23:59:59.000Z",
+          "maximumEndDate": null
+        },
+        "latestEvidenceDate": "2026-12-07T16:58:35.993Z"
+      },
+      {
+        "id": "cp-fund-3a01ac8b8ed081d3288a",
+        "title": "Connect to Work grant - Staffordshire and Stoke-on-Trent",
+        "amount": 19000000,
+        "currency": "GBP",
+        "valueType": "funding-allocation",
+        "status": "allocated",
+        "recipients": [
+          "Staffordshire County Council"
+        ],
+        "geographies": [
+          "Staffordshire and Stoke-on-Trent"
+        ],
+        "period": {
+          "startDate": null,
+          "endDate": "2030-03-31T23:59:59.000Z",
+          "maximumEndDate": null
+        },
+        "latestEvidenceDate": "2026-12-07T16:58:35.993Z"
+      },
+      {
+        "id": "cp-fund-4a006806282ee4075e34",
+        "title": "Connect to Work grant - Greater Lancashire",
+        "amount": 38800000,
+        "currency": "GBP",
+        "valueType": "funding-allocation",
+        "status": "allocated",
+        "recipients": [
+          "Lancashire County Council"
+        ],
+        "geographies": [
+          "Greater Lancashire"
+        ],
+        "period": {
+          "startDate": null,
+          "endDate": "2030-03-31T23:59:59.000Z",
+          "maximumEndDate": null
+        },
+        "latestEvidenceDate": "2026-12-07T16:58:35.993Z"
+      },
+      {
+        "id": "cp-fund-62a18844f0dbd04021b6",
+        "title": "Connect to Work grant - Norfolk County Council",
+        "amount": 17000000,
+        "currency": "GBP",
+        "valueType": "funding-allocation",
+        "status": "allocated",
+        "recipients": [
+          "Norfolk County Council"
+        ],
+        "geographies": [
+          "Norfolk County Council"
+        ],
+        "period": {
+          "startDate": null,
+          "endDate": "2030-03-31T23:59:59.000Z",
+          "maximumEndDate": null
+        },
+        "latestEvidenceDate": "2026-12-07T16:58:35.993Z"
+      },
+      {
+        "id": "cp-fund-6a73fbe12c584c42626d",
+        "title": "Connect to Work grant - Solent",
+        "amount": 12600000,
+        "currency": "GBP",
+        "valueType": "funding-allocation",
+        "status": "allocated",
+        "recipients": [
+          "Portsmouth City Council"
+        ],
+        "geographies": [
+          "Solent"
+        ],
+        "period": {
+          "startDate": null,
+          "endDate": "2030-03-31T23:59:59.000Z",
+          "maximumEndDate": null
+        },
+        "latestEvidenceDate": "2026-12-07T16:58:35.993Z"
+      },
+      {
+        "id": "cp-fund-6be83451903708d8ba9f",
+        "title": "Connect to Work grant - Hull and East Yorkshire",
+        "amount": 11700000,
+        "currency": "GBP",
+        "valueType": "funding-allocation",
+        "status": "allocated",
+        "recipients": [
+          "Hull and East Yorkshire Combined Authority"
+        ],
+        "geographies": [
+          "Hull and East Yorkshire"
+        ],
+        "period": {
+          "startDate": null,
+          "endDate": "2030-03-31T23:59:59.000Z",
+          "maximumEndDate": null
+        },
+        "latestEvidenceDate": "2026-12-07T16:58:35.993Z"
+      },
+      {
+        "id": "cp-fund-7dd8035dac8ccf57f506",
+        "title": "Connect to Work grant - Hertfordshire",
+        "amount": 19900000,
+        "currency": "GBP",
+        "valueType": "funding-allocation",
+        "status": "allocated",
+        "recipients": [
+          "Hertfordshire County Council"
+        ],
+        "geographies": [
+          "Hertfordshire"
+        ],
+        "period": {
+          "startDate": null,
+          "endDate": "2030-03-31T23:59:59.000Z",
+          "maximumEndDate": null
+        },
+        "latestEvidenceDate": "2026-12-07T16:58:35.993Z"
+      },
+      {
+        "id": "cp-fund-7ed75f9459ed35453929",
+        "title": "Connect to Work grant - Leicester, Leicestershire, and Rutland",
+        "amount": 17200000,
+        "currency": "GBP",
+        "valueType": "funding-allocation",
+        "status": "allocated",
+        "recipients": [
+          "Leicester City Council"
+        ],
+        "geographies": [
+          "Leicester, Leicestershire, and Rutland"
+        ],
+        "period": {
+          "startDate": null,
+          "endDate": "2030-03-31T23:59:59.000Z",
+          "maximumEndDate": null
+        },
+        "latestEvidenceDate": "2026-12-07T16:58:35.993Z"
+      },
+      {
+        "id": "cp-fund-801207d03f534e0c1213",
+        "title": "Connect to Work grant - Hampshire",
+        "amount": 18700000,
+        "currency": "GBP",
+        "valueType": "funding-allocation",
+        "status": "allocated",
+        "recipients": [
+          "Hampshire County Council"
+        ],
+        "geographies": [
+          "Hampshire"
+        ],
+        "period": {
+          "startDate": null,
+          "endDate": "2030-03-31T23:59:59.000Z",
+          "maximumEndDate": null
+        },
+        "latestEvidenceDate": "2026-12-07T16:58:35.993Z"
+      },
+      {
+        "id": "cp-fund-865eab6cbb3b5971d23f",
+        "title": "Connect to Work grant - Somerset",
+        "amount": 8199999.999999999,
+        "currency": "GBP",
+        "valueType": "funding-allocation",
+        "status": "allocated",
+        "recipients": [
+          "Somerset Council"
+        ],
+        "geographies": [
+          "Somerset"
+        ],
+        "period": {
+          "startDate": null,
+          "endDate": "2030-03-31T23:59:59.000Z",
+          "maximumEndDate": null
+        },
+        "latestEvidenceDate": "2026-12-07T16:58:35.993Z"
+      },
+      {
+        "id": "cp-fund-97ec19cb98edd02d4ab2",
+        "title": "Connect to Work grant - Greater Essex",
+        "amount": 30700000,
+        "currency": "GBP",
+        "valueType": "funding-allocation",
+        "status": "allocated",
+        "recipients": [
+          "Essex County Council"
+        ],
+        "geographies": [
+          "Greater Essex"
+        ],
+        "period": {
+          "startDate": null,
+          "endDate": "2030-03-31T23:59:59.000Z",
+          "maximumEndDate": null
+        },
+        "latestEvidenceDate": "2026-12-07T16:58:35.993Z"
+      },
+      {
+        "id": "cp-fund-ca26f4138a1fc19e3985",
+        "title": "Connect to Work grant - South Midlands",
+        "amount": 32000000,
+        "currency": "GBP",
+        "valueType": "funding-allocation",
+        "status": "allocated",
+        "recipients": [
+          "West Northamptonshire Council"
+        ],
+        "geographies": [
+          "South Midlands"
+        ],
+        "period": {
+          "startDate": null,
+          "endDate": "2030-03-31T23:59:59.000Z",
+          "maximumEndDate": null
+        },
+        "latestEvidenceDate": "2026-12-07T16:58:35.993Z"
+      },
+      {
+        "id": "cp-fund-d20c61a58a05bb7effd1",
+        "title": "Connect to Work grant - Kent and Medway",
+        "amount": 34400000,
+        "currency": "GBP",
+        "valueType": "funding-allocation",
+        "status": "allocated",
+        "recipients": [
+          "Kent County Council"
+        ],
+        "geographies": [
+          "Kent and Medway"
+        ],
+        "period": {
+          "startDate": null,
+          "endDate": "2030-03-31T23:59:59.000Z",
+          "maximumEndDate": null
+        },
+        "latestEvidenceDate": "2026-12-07T16:58:35.993Z"
+      },
+      {
+        "id": "cp-fund-d6eefe67af00e7077642",
+        "title": "Connect to Work grant - Oxfordshire",
+        "amount": 8400000,
+        "currency": "GBP",
+        "valueType": "funding-allocation",
+        "status": "allocated",
+        "recipients": [
+          "Oxfordshire County Council"
+        ],
+        "geographies": [
+          "Oxfordshire"
+        ],
+        "period": {
+          "startDate": null,
+          "endDate": "2030-03-31T23:59:59.000Z",
+          "maximumEndDate": null
+        },
+        "latestEvidenceDate": "2026-12-07T16:58:35.993Z"
       },
       {
         "id": "cp-fund-203fdd1f90250ca3b577",
@@ -1976,27 +1976,7 @@
           "endDate": "2030-03-31T23:59:59.000Z",
           "maximumEndDate": null
         },
-        "latestEvidenceDate": "2026-12-04T05:56:45.712Z"
-      },
-      {
-        "id": "cp-fund-3054e0c9ca3fac255dae",
-        "title": "Connect to Work grant - Buckinghamshire not Milton Keynes",
-        "amount": 6900000,
-        "currency": "GBP",
-        "valueType": "funding-allocation",
-        "status": "allocated",
-        "recipients": [
-          "Buckinghamshire Council"
-        ],
-        "geographies": [
-          "Buckinghamshire not Milton Keynes"
-        ],
-        "period": {
-          "startDate": null,
-          "endDate": "2030-03-31T23:59:59.000Z",
-          "maximumEndDate": null
-        },
-        "latestEvidenceDate": "2026-12-04T05:56:45.712Z"
+        "latestEvidenceDate": "2026-12-07T16:58:35.992Z"
       },
       {
         "id": "cp-fund-451cfe7d538d0444c711",
@@ -2016,7 +1996,7 @@
           "endDate": "2030-03-31T23:59:59.000Z",
           "maximumEndDate": null
         },
-        "latestEvidenceDate": "2026-12-04T05:56:45.712Z"
+        "latestEvidenceDate": "2026-12-07T16:58:35.992Z"
       },
       {
         "id": "cp-fund-7ce5a2ee63f46f43f90b",
@@ -2036,7 +2016,7 @@
           "endDate": "2030-03-31T23:59:59.000Z",
           "maximumEndDate": null
         },
-        "latestEvidenceDate": "2026-12-04T05:56:45.712Z"
+        "latestEvidenceDate": "2026-12-07T16:58:35.992Z"
       },
       {
         "id": "cp-fund-8b68e60590deebc768ab",
@@ -2056,7 +2036,7 @@
           "endDate": "2030-03-31T23:59:59.000Z",
           "maximumEndDate": null
         },
-        "latestEvidenceDate": "2026-12-04T05:56:45.712Z"
+        "latestEvidenceDate": "2026-12-07T16:58:35.992Z"
       },
       {
         "id": "cp-fund-b5c57271448fd74845ad",
@@ -2076,7 +2056,7 @@
           "endDate": "2030-03-31T23:59:59.000Z",
           "maximumEndDate": null
         },
-        "latestEvidenceDate": "2026-12-04T05:56:45.712Z"
+        "latestEvidenceDate": "2026-12-07T16:58:35.992Z"
       },
       {
         "id": "cp-fund-c1655a0001caba6ea76d",
@@ -2096,7 +2076,7 @@
           "endDate": "2030-03-31T23:59:59.000Z",
           "maximumEndDate": null
         },
-        "latestEvidenceDate": "2026-12-04T05:56:45.712Z"
+        "latestEvidenceDate": "2026-12-07T16:58:35.992Z"
       },
       {
         "id": "cp-fund-e729f95992ff72d1ed4e",
@@ -2116,7 +2096,7 @@
           "endDate": "2030-03-31T23:59:59.000Z",
           "maximumEndDate": null
         },
-        "latestEvidenceDate": "2026-12-04T05:56:45.712Z"
+        "latestEvidenceDate": "2026-12-07T16:58:35.992Z"
       },
       {
         "id": "cp-fund-f365bc0f55d6a59678db",
@@ -2136,7 +2116,27 @@
           "endDate": "2030-03-31T23:59:59.000Z",
           "maximumEndDate": null
         },
-        "latestEvidenceDate": "2026-12-04T05:56:45.712Z"
+        "latestEvidenceDate": "2026-12-07T16:58:35.992Z"
+      },
+      {
+        "id": "cp-fund-3054e0c9ca3fac255dae",
+        "title": "Connect to Work grant - Buckinghamshire not Milton Keynes",
+        "amount": 6900000,
+        "currency": "GBP",
+        "valueType": "funding-allocation",
+        "status": "allocated",
+        "recipients": [
+          "Buckinghamshire Council"
+        ],
+        "geographies": [
+          "Buckinghamshire not Milton Keynes"
+        ],
+        "period": {
+          "startDate": null,
+          "endDate": "2030-03-31T23:59:59.000Z",
+          "maximumEndDate": null
+        },
+        "latestEvidenceDate": "2026-12-07T16:58:35.991Z"
       },
       {
         "id": "cp-fund-8ee59dd1f8543b54946e",
@@ -2156,7 +2156,7 @@
           "endDate": "2030-03-31T23:59:59.000Z",
           "maximumEndDate": null
         },
-        "latestEvidenceDate": "2026-12-04T05:56:45.683Z"
+        "latestEvidenceDate": "2026-12-07T16:58:35.969Z"
       }
     ],
     "localAllocationCount": 35,
@@ -2180,7 +2180,7 @@
           "endDate": "2026-06-30T23:59:59.000Z",
           "maximumEndDate": null
         },
-        "latestEvidenceDate": "2026-12-04T05:56:45.714Z",
+        "latestEvidenceDate": "2026-12-07T16:58:35.995Z",
         "sourceIds": [
           "dwp-programme-funding"
         ]
@@ -2199,7 +2199,7 @@
           "endDate": "2026-06-30T23:59:59.000Z",
           "maximumEndDate": null
         },
-        "latestEvidenceDate": "2026-12-04T05:56:45.714Z",
+        "latestEvidenceDate": "2026-12-07T16:58:35.995Z",
         "sourceIds": [
           "dwp-programme-funding"
         ]
@@ -2218,7 +2218,7 @@
           "endDate": "2026-06-30T23:59:59.000Z",
           "maximumEndDate": null
         },
-        "latestEvidenceDate": "2026-12-04T05:56:45.714Z",
+        "latestEvidenceDate": "2026-12-07T16:58:35.995Z",
         "sourceIds": [
           "dwp-programme-funding"
         ]
@@ -2237,7 +2237,7 @@
           "endDate": "2026-06-30T23:59:59.000Z",
           "maximumEndDate": null
         },
-        "latestEvidenceDate": "2026-12-04T05:56:45.714Z",
+        "latestEvidenceDate": "2026-12-07T16:58:35.995Z",
         "sourceIds": [
           "dwp-programme-funding"
         ]
@@ -2256,7 +2256,7 @@
           "endDate": "2026-06-30T23:59:59.000Z",
           "maximumEndDate": null
         },
-        "latestEvidenceDate": "2026-12-04T05:56:45.714Z",
+        "latestEvidenceDate": "2026-12-07T16:58:35.995Z",
         "sourceIds": [
           "dwp-programme-funding"
         ]
@@ -2275,7 +2275,7 @@
           "endDate": "2026-06-30T23:59:59.000Z",
           "maximumEndDate": null
         },
-        "latestEvidenceDate": "2026-12-04T05:56:45.714Z",
+        "latestEvidenceDate": "2026-12-07T16:58:35.995Z",
         "sourceIds": [
           "dwp-programme-funding"
         ]
@@ -2294,7 +2294,7 @@
           "endDate": "2026-06-30T23:59:59.000Z",
           "maximumEndDate": null
         },
-        "latestEvidenceDate": "2026-12-04T05:56:45.714Z",
+        "latestEvidenceDate": "2026-12-07T16:58:35.995Z",
         "sourceIds": [
           "dwp-programme-funding"
         ]
@@ -2313,7 +2313,7 @@
           "endDate": "2026-06-30T23:59:59.000Z",
           "maximumEndDate": null
         },
-        "latestEvidenceDate": "2026-12-04T05:56:45.714Z",
+        "latestEvidenceDate": "2026-12-07T16:58:35.995Z",
         "sourceIds": [
           "dwp-programme-funding"
         ]
@@ -2332,7 +2332,7 @@
           "endDate": "2026-06-30T23:59:59.000Z",
           "maximumEndDate": null
         },
-        "latestEvidenceDate": "2026-12-04T05:56:45.714Z",
+        "latestEvidenceDate": "2026-12-07T16:58:35.995Z",
         "sourceIds": [
           "dwp-programme-funding"
         ]
@@ -2351,7 +2351,7 @@
           "endDate": "2026-06-30T23:59:59.000Z",
           "maximumEndDate": null
         },
-        "latestEvidenceDate": "2026-12-04T05:56:45.714Z",
+        "latestEvidenceDate": "2026-12-07T16:58:35.995Z",
         "sourceIds": [
           "dwp-programme-funding"
         ]
@@ -2373,7 +2373,7 @@
             "endDate": "2026-06-30T23:59:59.000Z",
             "maximumEndDate": null
           },
-          "latestEvidenceDate": "2026-12-04T05:56:45.714Z",
+          "latestEvidenceDate": "2026-12-07T16:58:35.995Z",
           "sourceIds": [
             "dwp-programme-funding"
           ]
@@ -2394,7 +2394,7 @@
             "endDate": "2026-06-30T23:59:59.000Z",
             "maximumEndDate": null
           },
-          "latestEvidenceDate": "2026-12-04T05:56:45.714Z",
+          "latestEvidenceDate": "2026-12-07T16:58:35.995Z",
           "sourceIds": [
             "dwp-programme-funding"
           ]
@@ -2413,7 +2413,7 @@
             "endDate": "2026-06-30T23:59:59.000Z",
             "maximumEndDate": null
           },
-          "latestEvidenceDate": "2026-12-04T05:56:45.714Z",
+          "latestEvidenceDate": "2026-12-07T16:58:35.995Z",
           "sourceIds": [
             "dwp-programme-funding"
           ]
@@ -2432,7 +2432,7 @@
             "endDate": "2026-06-30T23:59:59.000Z",
             "maximumEndDate": null
           },
-          "latestEvidenceDate": "2026-12-04T05:56:45.714Z",
+          "latestEvidenceDate": "2026-12-07T16:58:35.995Z",
           "sourceIds": [
             "dwp-programme-funding"
           ]
@@ -2451,7 +2451,7 @@
             "endDate": "2026-06-30T23:59:59.000Z",
             "maximumEndDate": null
           },
-          "latestEvidenceDate": "2026-12-04T05:56:45.714Z",
+          "latestEvidenceDate": "2026-12-07T16:58:35.995Z",
           "sourceIds": [
             "dwp-programme-funding"
           ]
@@ -2472,7 +2472,7 @@
             "endDate": "2026-06-30T23:59:59.000Z",
             "maximumEndDate": null
           },
-          "latestEvidenceDate": "2026-12-04T05:56:45.714Z",
+          "latestEvidenceDate": "2026-12-07T16:58:35.995Z",
           "sourceIds": [
             "dwp-programme-funding"
           ]
@@ -2491,7 +2491,7 @@
             "endDate": "2026-06-30T23:59:59.000Z",
             "maximumEndDate": null
           },
-          "latestEvidenceDate": "2026-12-04T05:56:45.714Z",
+          "latestEvidenceDate": "2026-12-07T16:58:35.995Z",
           "sourceIds": [
             "dwp-programme-funding"
           ]
@@ -2510,7 +2510,7 @@
             "endDate": "2026-06-30T23:59:59.000Z",
             "maximumEndDate": null
           },
-          "latestEvidenceDate": "2026-12-04T05:56:45.714Z",
+          "latestEvidenceDate": "2026-12-07T16:58:35.995Z",
           "sourceIds": [
             "dwp-programme-funding"
           ]
@@ -2529,7 +2529,7 @@
             "endDate": "2026-06-30T23:59:59.000Z",
             "maximumEndDate": null
           },
-          "latestEvidenceDate": "2026-12-04T05:56:45.714Z",
+          "latestEvidenceDate": "2026-12-07T16:58:35.995Z",
           "sourceIds": [
             "dwp-programme-funding"
           ]
@@ -2548,7 +2548,7 @@
             "endDate": "2026-06-30T23:59:59.000Z",
             "maximumEndDate": null
           },
-          "latestEvidenceDate": "2026-12-04T05:56:45.714Z",
+          "latestEvidenceDate": "2026-12-07T16:58:35.995Z",
           "sourceIds": [
             "dwp-programme-funding"
           ]
@@ -2567,7 +2567,7 @@
             "endDate": "2026-06-30T23:59:59.000Z",
             "maximumEndDate": null
           },
-          "latestEvidenceDate": "2026-12-04T05:56:45.714Z",
+          "latestEvidenceDate": "2026-12-07T16:58:35.995Z",
           "sourceIds": [
             "dwp-programme-funding"
           ]
@@ -2586,7 +2586,7 @@
             "endDate": "2026-06-30T23:59:59.000Z",
             "maximumEndDate": null
           },
-          "latestEvidenceDate": "2026-12-04T05:56:45.714Z",
+          "latestEvidenceDate": "2026-12-07T16:58:35.995Z",
           "sourceIds": [
             "dwp-programme-funding"
           ]
@@ -2605,7 +2605,7 @@
             "endDate": "2026-06-30T23:59:59.000Z",
             "maximumEndDate": null
           },
-          "latestEvidenceDate": "2026-12-04T05:56:45.714Z",
+          "latestEvidenceDate": "2026-12-07T16:58:35.995Z",
           "sourceIds": [
             "dwp-programme-funding"
           ]
@@ -2624,7 +2624,7 @@
             "endDate": "2026-06-30T23:59:59.000Z",
             "maximumEndDate": null
           },
-          "latestEvidenceDate": "2026-12-04T05:56:45.714Z",
+          "latestEvidenceDate": "2026-12-07T16:58:35.995Z",
           "sourceIds": [
             "dwp-programme-funding"
           ]
@@ -2645,7 +2645,7 @@
             "endDate": "2026-06-30T23:59:59.000Z",
             "maximumEndDate": null
           },
-          "latestEvidenceDate": "2026-12-04T05:56:45.714Z",
+          "latestEvidenceDate": "2026-12-07T16:58:35.995Z",
           "sourceIds": [
             "dwp-programme-funding"
           ]
@@ -2664,7 +2664,7 @@
             "endDate": "2026-06-30T23:59:59.000Z",
             "maximumEndDate": null
           },
-          "latestEvidenceDate": "2026-12-04T05:56:45.714Z",
+          "latestEvidenceDate": "2026-12-07T16:58:35.995Z",
           "sourceIds": [
             "dwp-programme-funding"
           ]
@@ -2683,7 +2683,7 @@
             "endDate": "2026-06-30T23:59:59.000Z",
             "maximumEndDate": null
           },
-          "latestEvidenceDate": "2026-12-04T05:56:45.714Z",
+          "latestEvidenceDate": "2026-12-07T16:58:35.995Z",
           "sourceIds": [
             "dwp-programme-funding"
           ]
@@ -2706,7 +2706,7 @@
             "endDate": "2026-06-30T23:59:59.000Z",
             "maximumEndDate": null
           },
-          "latestEvidenceDate": "2026-12-04T05:56:45.714Z",
+          "latestEvidenceDate": "2026-12-07T16:58:35.995Z",
           "sourceIds": [
             "dwp-programme-funding"
           ]
@@ -2725,7 +2725,7 @@
             "endDate": "2026-06-30T23:59:59.000Z",
             "maximumEndDate": null
           },
-          "latestEvidenceDate": "2026-12-04T05:56:45.714Z",
+          "latestEvidenceDate": "2026-12-07T16:58:35.995Z",
           "sourceIds": [
             "dwp-programme-funding"
           ]
@@ -2744,7 +2744,7 @@
             "endDate": "2026-06-30T23:59:59.000Z",
             "maximumEndDate": null
           },
-          "latestEvidenceDate": "2026-12-04T05:56:45.714Z",
+          "latestEvidenceDate": "2026-12-07T16:58:35.995Z",
           "sourceIds": [
             "dwp-programme-funding"
           ]
@@ -2763,7 +2763,7 @@
             "endDate": "2026-06-30T23:59:59.000Z",
             "maximumEndDate": null
           },
-          "latestEvidenceDate": "2026-12-04T05:56:45.714Z",
+          "latestEvidenceDate": "2026-12-07T16:58:35.995Z",
           "sourceIds": [
             "dwp-programme-funding"
           ]
@@ -2782,7 +2782,7 @@
             "endDate": "2026-06-30T23:59:59.000Z",
             "maximumEndDate": null
           },
-          "latestEvidenceDate": "2026-12-04T05:56:45.714Z",
+          "latestEvidenceDate": "2026-12-07T16:58:35.995Z",
           "sourceIds": [
             "dwp-programme-funding"
           ]
@@ -2801,7 +2801,7 @@
             "endDate": "2026-06-30T23:59:59.000Z",
             "maximumEndDate": null
           },
-          "latestEvidenceDate": "2026-12-04T05:56:45.714Z",
+          "latestEvidenceDate": "2026-12-07T16:58:35.995Z",
           "sourceIds": [
             "dwp-programme-funding"
           ]
@@ -2820,7 +2820,7 @@
             "endDate": "2026-06-30T23:59:59.000Z",
             "maximumEndDate": null
           },
-          "latestEvidenceDate": "2026-12-04T05:56:45.714Z",
+          "latestEvidenceDate": "2026-12-07T16:58:35.995Z",
           "sourceIds": [
             "dwp-programme-funding"
           ]
@@ -2839,7 +2839,7 @@
             "endDate": "2026-06-30T23:59:59.000Z",
             "maximumEndDate": null
           },
-          "latestEvidenceDate": "2026-12-04T05:56:45.714Z",
+          "latestEvidenceDate": "2026-12-07T16:58:35.995Z",
           "sourceIds": [
             "dwp-programme-funding"
           ]
@@ -2858,7 +2858,7 @@
             "endDate": "2026-06-30T23:59:59.000Z",
             "maximumEndDate": null
           },
-          "latestEvidenceDate": "2026-12-04T05:56:45.714Z",
+          "latestEvidenceDate": "2026-12-07T16:58:35.995Z",
           "sourceIds": [
             "dwp-programme-funding"
           ]
@@ -2877,7 +2877,7 @@
             "endDate": "2026-06-30T23:59:59.000Z",
             "maximumEndDate": null
           },
-          "latestEvidenceDate": "2026-12-04T05:56:45.714Z",
+          "latestEvidenceDate": "2026-12-07T16:58:35.995Z",
           "sourceIds": [
             "dwp-programme-funding"
           ]
@@ -4522,16 +4522,6 @@
         ]
       },
       {
-        "id": "gloucestershire",
-        "name": "Gloucestershire",
-        "type": "delivery area",
-        "providerRefs": [],
-        "providerNames": [],
-        "recipients": [
-          "Gloucestershire County Council"
-        ]
-      },
-      {
         "id": "surrey",
         "name": "Surrey",
         "type": "delivery area",
@@ -4549,16 +4539,6 @@
         "providerNames": [],
         "recipients": [
           "Warwickshire County Council"
-        ]
-      },
-      {
-        "id": "greater lincolnshire",
-        "name": "Greater Lincolnshire",
-        "type": "delivery area",
-        "providerRefs": [],
-        "providerNames": [],
-        "recipients": [
-          "Lincolnshire County Council"
         ]
       },
       {
@@ -4592,16 +4572,6 @@
         ]
       },
       {
-        "id": "staffordshire and stoke on trent",
-        "name": "Staffordshire and Stoke-on-Trent",
-        "type": "delivery area",
-        "providerRefs": [],
-        "providerNames": [],
-        "recipients": [
-          "Staffordshire County Council"
-        ]
-      },
-      {
         "id": "west sussex and brighton",
         "name": "West Sussex and Brighton",
         "type": "delivery area",
@@ -4609,6 +4579,66 @@
         "providerNames": [],
         "recipients": [
           "West Sussex County Council"
+        ]
+      },
+      {
+        "id": "tees valley combined authority",
+        "name": "Tees Valley Combined Authority",
+        "type": "delivery area",
+        "providerRefs": [],
+        "providerNames": [],
+        "recipients": [
+          "Tees Valley Combined Authority"
+        ]
+      },
+      {
+        "id": "west of england including north somerset",
+        "name": "West of England (including North Somerset)",
+        "type": "delivery area",
+        "providerRefs": [],
+        "providerNames": [],
+        "recipients": [
+          "West of England Mayoral Combined Authority"
+        ]
+      },
+      {
+        "id": "swindon and wiltshire",
+        "name": "Swindon and Wiltshire",
+        "type": "delivery area",
+        "providerRefs": [],
+        "providerNames": [],
+        "recipients": [
+          "Wiltshire Council"
+        ]
+      },
+      {
+        "id": "gloucestershire",
+        "name": "Gloucestershire",
+        "type": "delivery area",
+        "providerRefs": [],
+        "providerNames": [],
+        "recipients": [
+          "Gloucestershire County Council"
+        ]
+      },
+      {
+        "id": "greater lincolnshire",
+        "name": "Greater Lincolnshire",
+        "type": "delivery area",
+        "providerRefs": [],
+        "providerNames": [],
+        "recipients": [
+          "Lincolnshire County Council"
+        ]
+      },
+      {
+        "id": "staffordshire and stoke on trent",
+        "name": "Staffordshire and Stoke-on-Trent",
+        "type": "delivery area",
+        "providerRefs": [],
+        "providerNames": [],
+        "recipients": [
+          "Staffordshire County Council"
         ]
       },
       {
@@ -4649,26 +4679,6 @@
         "providerNames": [],
         "recipients": [
           "Hull and East Yorkshire Combined Authority"
-        ]
-      },
-      {
-        "id": "tees valley combined authority",
-        "name": "Tees Valley Combined Authority",
-        "type": "delivery area",
-        "providerRefs": [],
-        "providerNames": [],
-        "recipients": [
-          "Tees Valley Combined Authority"
-        ]
-      },
-      {
-        "id": "west of england including north somerset",
-        "name": "West of England (including North Somerset)",
-        "type": "delivery area",
-        "providerRefs": [],
-        "providerNames": [],
-        "recipients": [
-          "West of England Mayoral Combined Authority"
         ]
       },
       {
@@ -4752,16 +4762,6 @@
         ]
       },
       {
-        "id": "swindon and wiltshire",
-        "name": "Swindon and Wiltshire",
-        "type": "delivery area",
-        "providerRefs": [],
-        "providerNames": [],
-        "recipients": [
-          "Wiltshire Council"
-        ]
-      },
-      {
         "id": "cambridgeshire and peterborough combined authority",
         "name": "Cambridgeshire and Peterborough Combined Authority",
         "type": "delivery area",
@@ -4769,16 +4769,6 @@
         "providerNames": [],
         "recipients": [
           "Cambridgeshire and Peterborough Combined Authority"
-        ]
-      },
-      {
-        "id": "buckinghamshire not milton keynes",
-        "name": "Buckinghamshire not Milton Keynes",
-        "type": "delivery area",
-        "providerRefs": [],
-        "providerNames": [],
-        "recipients": [
-          "Buckinghamshire Council"
         ]
       },
       {
@@ -4849,6 +4839,16 @@
         "providerNames": [],
         "recipients": [
           "Cumberland Council"
+        ]
+      },
+      {
+        "id": "buckinghamshire not milton keynes",
+        "name": "Buckinghamshire not Milton Keynes",
+        "type": "delivery area",
+        "providerRefs": [],
+        "providerNames": [],
+        "recipients": [
+          "Buckinghamshire Council"
         ]
       },
       {
@@ -6563,7 +6563,7 @@
           "endDate": "2026-06-30T23:59:59.000Z",
           "maximumEndDate": null
         },
-        "latestEvidenceDate": "2026-12-04T05:56:45.714Z",
+        "latestEvidenceDate": "2026-12-07T16:58:35.995Z",
         "sourceIds": [
           "dwp-programme-funding"
         ]
@@ -6582,7 +6582,7 @@
           "endDate": "2026-06-30T23:59:59.000Z",
           "maximumEndDate": null
         },
-        "latestEvidenceDate": "2026-12-04T05:56:45.714Z",
+        "latestEvidenceDate": "2026-12-07T16:58:35.995Z",
         "sourceIds": [
           "dwp-programme-funding"
         ]
@@ -6601,7 +6601,7 @@
           "endDate": "2026-06-30T23:59:59.000Z",
           "maximumEndDate": null
         },
-        "latestEvidenceDate": "2026-12-04T05:56:45.714Z",
+        "latestEvidenceDate": "2026-12-07T16:58:35.995Z",
         "sourceIds": [
           "dwp-programme-funding"
         ]
@@ -6620,7 +6620,7 @@
           "endDate": "2026-06-30T23:59:59.000Z",
           "maximumEndDate": null
         },
-        "latestEvidenceDate": "2026-12-04T05:56:45.714Z",
+        "latestEvidenceDate": "2026-12-07T16:58:35.995Z",
         "sourceIds": [
           "dwp-programme-funding"
         ]
@@ -6639,7 +6639,7 @@
           "endDate": "2026-06-30T23:59:59.000Z",
           "maximumEndDate": null
         },
-        "latestEvidenceDate": "2026-12-04T05:56:45.714Z",
+        "latestEvidenceDate": "2026-12-07T16:58:35.995Z",
         "sourceIds": [
           "dwp-programme-funding"
         ]
@@ -6658,7 +6658,7 @@
           "endDate": "2026-06-30T23:59:59.000Z",
           "maximumEndDate": null
         },
-        "latestEvidenceDate": "2026-12-04T05:56:45.714Z",
+        "latestEvidenceDate": "2026-12-07T16:58:35.995Z",
         "sourceIds": [
           "dwp-programme-funding"
         ]
@@ -6677,7 +6677,7 @@
           "endDate": "2026-06-30T23:59:59.000Z",
           "maximumEndDate": null
         },
-        "latestEvidenceDate": "2026-12-04T05:56:45.714Z",
+        "latestEvidenceDate": "2026-12-07T16:58:35.995Z",
         "sourceIds": [
           "dwp-programme-funding"
         ]
@@ -6696,7 +6696,7 @@
           "endDate": "2026-06-30T23:59:59.000Z",
           "maximumEndDate": null
         },
-        "latestEvidenceDate": "2026-12-04T05:56:45.714Z",
+        "latestEvidenceDate": "2026-12-07T16:58:35.995Z",
         "sourceIds": [
           "dwp-programme-funding"
         ]
@@ -6715,7 +6715,7 @@
           "endDate": "2026-06-30T23:59:59.000Z",
           "maximumEndDate": null
         },
-        "latestEvidenceDate": "2026-12-04T05:56:45.714Z",
+        "latestEvidenceDate": "2026-12-07T16:58:35.995Z",
         "sourceIds": [
           "dwp-programme-funding"
         ]
@@ -6738,7 +6738,7 @@
           "endDate": "2026-06-30T23:59:59.000Z",
           "maximumEndDate": null
         },
-        "latestEvidenceDate": "2026-12-04T05:56:45.714Z",
+        "latestEvidenceDate": "2026-12-07T16:58:35.995Z",
         "sourceIds": [
           "dwp-programme-funding"
         ]
@@ -6757,7 +6757,7 @@
           "endDate": "2026-06-30T23:59:59.000Z",
           "maximumEndDate": null
         },
-        "latestEvidenceDate": "2026-12-04T05:56:45.714Z",
+        "latestEvidenceDate": "2026-12-07T16:58:35.995Z",
         "sourceIds": [
           "dwp-programme-funding"
         ]
@@ -6776,7 +6776,7 @@
           "endDate": "2026-06-30T23:59:59.000Z",
           "maximumEndDate": null
         },
-        "latestEvidenceDate": "2026-12-04T05:56:45.714Z",
+        "latestEvidenceDate": "2026-12-07T16:58:35.995Z",
         "sourceIds": [
           "dwp-programme-funding"
         ]
@@ -9160,34 +9160,34 @@
     ]
   },
   "workforce": {
-    "generatedAt": "2026-12-04T05:56:46.189Z",
+    "generatedAt": "2026-12-07T16:58:34.803Z",
     "status": "passed",
     "roleFamilies": [
       {
         "id": "employment-adviser",
         "name": "Employment Adviser / Coach",
         "careerArea": "Employment Advice & Support",
-        "returnedUniqueVacancies": 225,
+        "returnedUniqueVacancies": 237,
         "salary": {
           "sampleSize": 182,
           "sufficientSample": true,
-          "median": 31000,
-          "mean": 33822,
-          "lowerQuartile": 28814,
-          "upperQuartile": 35266,
+          "median": 30556,
+          "mean": 32837,
+          "lowerQuartile": 28575,
+          "upperQuartile": 35000,
           "currency": "GBP",
           "basis": "advertised annual salary midpoint; missing salaries excluded"
         },
         "sourceBreakdown": {
           "adzuna": {
             "returnedUniqueVacancies": 100,
-            "salarySampleSize": 96,
-            "medianAdvertisedSalary": 30904
+            "salarySampleSize": 99,
+            "medianAdvertisedSalary": 30612
           },
           "reed": {
-            "returnedUniqueVacancies": 125,
-            "salarySampleSize": 86,
-            "medianAdvertisedSalary": 31000
+            "returnedUniqueVacancies": 137,
+            "salarySampleSize": 83,
+            "medianAdvertisedSalary": 30200
           }
         }
       },
@@ -9195,26 +9195,26 @@
         "id": "ips-employment-specialist",
         "name": "IPS / Supported Employment Specialist",
         "careerArea": "Employment Advice & Support",
-        "returnedUniqueVacancies": 154,
+        "returnedUniqueVacancies": 159,
         "salary": {
-          "sampleSize": 122,
+          "sampleSize": 128,
           "sufficientSample": true,
-          "median": 31049,
-          "mean": 33445,
-          "lowerQuartile": 29815,
-          "upperQuartile": 35625,
+          "median": 31294,
+          "mean": 34010,
+          "lowerQuartile": 29046,
+          "upperQuartile": 36813,
           "currency": "GBP",
           "basis": "advertised annual salary midpoint; missing salaries excluded"
         },
         "sourceBreakdown": {
           "adzuna": {
-            "returnedUniqueVacancies": 91,
-            "salarySampleSize": 87,
-            "medianAdvertisedSalary": 31049
+            "returnedUniqueVacancies": 95,
+            "salarySampleSize": 92,
+            "medianAdvertisedSalary": 31555
           },
           "reed": {
-            "returnedUniqueVacancies": 63,
-            "salarySampleSize": 35,
+            "returnedUniqueVacancies": 64,
+            "salarySampleSize": 36,
             "medianAdvertisedSalary": 30000
           }
         }
@@ -9223,12 +9223,12 @@
         "id": "employer-engagement",
         "name": "Employer Engagement",
         "careerArea": "Employer Engagement & Recruitment",
-        "returnedUniqueVacancies": 180,
+        "returnedUniqueVacancies": 181,
         "salary": {
-          "sampleSize": 133,
+          "sampleSize": 134,
           "sufficientSample": true,
-          "median": 36762,
-          "mean": 47170,
+          "median": 36025,
+          "mean": 45298,
           "lowerQuartile": 30200,
           "upperQuartile": 50000,
           "currency": "GBP",
@@ -9236,14 +9236,14 @@
         },
         "sourceBreakdown": {
           "adzuna": {
-            "returnedUniqueVacancies": 81,
-            "salarySampleSize": 70,
+            "returnedUniqueVacancies": 82,
+            "salarySampleSize": 72,
             "medianAdvertisedSalary": 34967
           },
           "reed": {
             "returnedUniqueVacancies": 99,
-            "salarySampleSize": 63,
-            "medianAdvertisedSalary": 37500
+            "salarySampleSize": 62,
+            "medianAdvertisedSalary": 37131
           }
         }
       },
@@ -9251,27 +9251,27 @@
         "id": "team-leadership",
         "name": "Team Leader / Team Manager",
         "careerArea": "Team Leadership",
-        "returnedUniqueVacancies": 141,
+        "returnedUniqueVacancies": 148,
         "salary": {
-          "sampleSize": 87,
+          "sampleSize": 93,
           "sufficientSample": true,
-          "median": 38000,
-          "mean": 40549,
-          "lowerQuartile": 29675,
-          "upperQuartile": 43656,
+          "median": 36784,
+          "mean": 38771,
+          "lowerQuartile": 28500,
+          "upperQuartile": 42500,
           "currency": "GBP",
           "basis": "advertised annual salary midpoint; missing salaries excluded"
         },
         "sourceBreakdown": {
           "adzuna": {
             "returnedUniqueVacancies": 54,
-            "salarySampleSize": 53,
-            "medianAdvertisedSalary": 39631
+            "salarySampleSize": 51,
+            "medianAdvertisedSalary": 38828
           },
           "reed": {
-            "returnedUniqueVacancies": 87,
-            "salarySampleSize": 34,
-            "medianAdvertisedSalary": 28375
+            "returnedUniqueVacancies": 94,
+            "salarySampleSize": 42,
+            "medianAdvertisedSalary": 28750
           }
         }
       },
@@ -9279,27 +9279,27 @@
         "id": "operations-management",
         "name": "Operations / Service Delivery Manager",
         "careerArea": "Operations, Service & Contract Management",
-        "returnedUniqueVacancies": 278,
+        "returnedUniqueVacancies": 274,
         "salary": {
-          "sampleSize": 243,
+          "sampleSize": 235,
           "sufficientSample": true,
           "median": 40000,
-          "mean": 41822,
-          "lowerQuartile": 32120,
-          "upperQuartile": 47018,
+          "mean": 42019,
+          "lowerQuartile": 32922,
+          "upperQuartile": 46636,
           "currency": "GBP",
           "basis": "advertised annual salary midpoint; missing salaries excluded"
         },
         "sourceBreakdown": {
           "adzuna": {
-            "returnedUniqueVacancies": 148,
-            "salarySampleSize": 146,
+            "returnedUniqueVacancies": 146,
+            "salarySampleSize": 142,
             "medianAdvertisedSalary": 43250
           },
           "reed": {
-            "returnedUniqueVacancies": 130,
-            "salarySampleSize": 97,
-            "medianAdvertisedSalary": 33000
+            "returnedUniqueVacancies": 128,
+            "salarySampleSize": 93,
+            "medianAdvertisedSalary": 33487
           }
         }
       },
@@ -9307,27 +9307,27 @@
         "id": "skills-training",
         "name": "Skills / Training",
         "careerArea": "Skills, Training & Careers",
-        "returnedUniqueVacancies": 209,
+        "returnedUniqueVacancies": 212,
         "salary": {
-          "sampleSize": 188,
+          "sampleSize": 191,
           "sufficientSample": true,
-          "median": 30350,
-          "mean": 32716,
-          "lowerQuartile": 28024,
-          "upperQuartile": 34625,
+          "median": 32500,
+          "mean": 34554,
+          "lowerQuartile": 29000,
+          "upperQuartile": 39500,
           "currency": "GBP",
           "basis": "advertised annual salary midpoint; missing salaries excluded"
         },
         "sourceBreakdown": {
           "adzuna": {
-            "returnedUniqueVacancies": 83,
-            "salarySampleSize": 82,
-            "medianAdvertisedSalary": 28461
+            "returnedUniqueVacancies": 88,
+            "salarySampleSize": 88,
+            "medianAdvertisedSalary": 34387
           },
           "reed": {
-            "returnedUniqueVacancies": 126,
-            "salarySampleSize": 106,
-            "medianAdvertisedSalary": 32500
+            "returnedUniqueVacancies": 124,
+            "salarySampleSize": 103,
+            "medianAdvertisedSalary": 32000
           }
         }
       },
@@ -9335,26 +9335,26 @@
         "id": "careers-advice",
         "name": "Careers Adviser",
         "careerArea": "Skills, Training & Careers",
-        "returnedUniqueVacancies": 161,
+        "returnedUniqueVacancies": 164,
         "salary": {
-          "sampleSize": 133,
+          "sampleSize": 134,
           "sufficientSample": true,
-          "median": 31200,
-          "mean": 34127,
-          "lowerQuartile": 28250,
+          "median": 31191,
+          "mean": 34121,
+          "lowerQuartile": 28178,
           "upperQuartile": 35000,
           "currency": "GBP",
           "basis": "advertised annual salary midpoint; missing salaries excluded"
         },
         "sourceBreakdown": {
           "adzuna": {
-            "returnedUniqueVacancies": 65,
-            "salarySampleSize": 58,
-            "medianAdvertisedSalary": 29999
+            "returnedUniqueVacancies": 68,
+            "salarySampleSize": 62,
+            "medianAdvertisedSalary": 30000
           },
           "reed": {
             "returnedUniqueVacancies": 96,
-            "salarySampleSize": 75,
+            "salarySampleSize": 72,
             "medianAdvertisedSalary": 31500
           }
         }
@@ -9365,24 +9365,24 @@
         "careerArea": "Business, Partnerships & Growth",
         "returnedUniqueVacancies": 149,
         "salary": {
-          "sampleSize": 140,
+          "sampleSize": 141,
           "sufficientSample": true,
-          "median": 33000,
-          "mean": 37032,
-          "lowerQuartile": 30375,
+          "median": 34999,
+          "mean": 37518,
+          "lowerQuartile": 30500,
           "upperQuartile": 40000,
           "currency": "GBP",
           "basis": "advertised annual salary midpoint; missing salaries excluded"
         },
         "sourceBreakdown": {
           "adzuna": {
-            "returnedUniqueVacancies": 78,
-            "salarySampleSize": 74,
+            "returnedUniqueVacancies": 79,
+            "salarySampleSize": 76,
             "medianAdvertisedSalary": 37500
           },
           "reed": {
-            "returnedUniqueVacancies": 71,
-            "salarySampleSize": 66,
+            "returnedUniqueVacancies": 70,
+            "salarySampleSize": 65,
             "medianAdvertisedSalary": 33000
           }
         }
@@ -9391,26 +9391,26 @@
         "id": "quality-performance",
         "name": "Quality / Performance",
         "careerArea": "Operations, Service & Contract Management",
-        "returnedUniqueVacancies": 143,
+        "returnedUniqueVacancies": 138,
         "salary": {
-          "sampleSize": 133,
+          "sampleSize": 128,
           "sufficientSample": true,
-          "median": 34900,
-          "mean": 40359,
-          "lowerQuartile": 32500,
-          "upperQuartile": 45000,
+          "median": 35169,
+          "mean": 40730,
+          "lowerQuartile": 33000,
+          "upperQuartile": 45020,
           "currency": "GBP",
           "basis": "advertised annual salary midpoint; missing salaries excluded"
         },
         "sourceBreakdown": {
           "adzuna": {
-            "returnedUniqueVacancies": 69,
-            "salarySampleSize": 69,
+            "returnedUniqueVacancies": 68,
+            "salarySampleSize": 67,
             "medianAdvertisedSalary": 42000
           },
           "reed": {
-            "returnedUniqueVacancies": 74,
-            "salarySampleSize": 64,
+            "returnedUniqueVacancies": 70,
+            "salarySampleSize": 61,
             "medianAdvertisedSalary": 33000
           }
         }
@@ -9419,13 +9419,13 @@
         "id": "senior-leadership",
         "name": "Senior Leadership",
         "careerArea": "Senior Leadership",
-        "returnedUniqueVacancies": 112,
+        "returnedUniqueVacancies": 113,
         "salary": {
-          "sampleSize": 109,
+          "sampleSize": 110,
           "sufficientSample": true,
-          "median": 64979,
-          "mean": 74175,
-          "lowerQuartile": 52012,
+          "median": 64409,
+          "mean": 73004,
+          "lowerQuartile": 50347,
           "upperQuartile": 90000,
           "currency": "GBP",
           "basis": "advertised annual salary midpoint; missing salaries excluded"
@@ -9434,12 +9434,12 @@
           "adzuna": {
             "returnedUniqueVacancies": 97,
             "salarySampleSize": 96,
-            "medianAdvertisedSalary": 69748
+            "medianAdvertisedSalary": 69119
           },
           "reed": {
-            "returnedUniqueVacancies": 15,
-            "salarySampleSize": 13,
-            "medianAdvertisedSalary": 55643
+            "returnedUniqueVacancies": 16,
+            "salarySampleSize": 14,
+            "medianAdvertisedSalary": 55321
           }
         }
       }
@@ -9448,32 +9448,32 @@
       {
         "id": "operations-management",
         "name": "Operations / Service Delivery Manager",
-        "returnedUniqueVacancies": 278
+        "returnedUniqueVacancies": 274
       },
       {
         "id": "employment-adviser",
         "name": "Employment Adviser / Coach",
-        "returnedUniqueVacancies": 225
+        "returnedUniqueVacancies": 237
       },
       {
         "id": "skills-training",
         "name": "Skills / Training",
-        "returnedUniqueVacancies": 209
+        "returnedUniqueVacancies": 212
       },
       {
         "id": "employer-engagement",
         "name": "Employer Engagement",
-        "returnedUniqueVacancies": 180
+        "returnedUniqueVacancies": 181
       },
       {
         "id": "careers-advice",
         "name": "Careers Adviser",
-        "returnedUniqueVacancies": 161
+        "returnedUniqueVacancies": 164
       },
       {
         "id": "ips-employment-specialist",
         "name": "IPS / Supported Employment Specialist",
-        "returnedUniqueVacancies": 154
+        "returnedUniqueVacancies": 159
       },
       {
         "id": "business-partnerships",
@@ -9481,108 +9481,64 @@
         "returnedUniqueVacancies": 149
       },
       {
-        "id": "quality-performance",
-        "name": "Quality / Performance",
-        "returnedUniqueVacancies": 143
-      },
-      {
         "id": "team-leadership",
         "name": "Team Leader / Team Manager",
-        "returnedUniqueVacancies": 141
+        "returnedUniqueVacancies": 148
+      },
+      {
+        "id": "quality-performance",
+        "name": "Quality / Performance",
+        "returnedUniqueVacancies": 138
       },
       {
         "id": "senior-leadership",
         "name": "Senior Leadership",
-        "returnedUniqueVacancies": 112
+        "returnedUniqueVacancies": 113
       }
     ],
     "latestEvents": [
       {
-        "id": "cp-event-b08515de72ef3903ba00",
+        "id": "cp-event-212a0114a67df29f2e40",
         "eventType": "advertised-salary-increase",
         "severity": "medium",
-        "effectiveAt": "2026-12-04T05:56:46.189Z",
-        "roleFamilyId": "employer-engagement",
-        "roleFamilyName": "Employer Engagement",
-        "title": "Employer Engagement advertised salary increased",
-        "summary": "Median advertised salary increased from £35,000 to £36,762 (5%).",
-        "previous": {
-          "medianAdvertisedSalary": 35000,
-          "salarySampleSize": 135
-        },
-        "current": {
-          "medianAdvertisedSalary": 36762,
-          "salarySampleSize": 133
-        },
-        "change": {
-          "percent": 5,
-          "absolute": 1762
-        }
-      },
-      {
-        "id": "cp-event-771b4bd6785f71c60684",
-        "eventType": "advertised-salary-decrease",
-        "severity": "medium",
-        "effectiveAt": "2026-12-04T05:56:46.189Z",
+        "effectiveAt": "2026-12-07T16:58:34.803Z",
         "roleFamilyId": "skills-training",
         "roleFamilyName": "Skills / Training",
-        "title": "Skills / Training advertised salary decreased",
-        "summary": "Median advertised salary decreased from £33,125 to £30,350 (-8.4%).",
+        "title": "Skills / Training advertised salary increased",
+        "summary": "Median advertised salary increased from £30,350 to £32,500 (7.1%).",
         "previous": {
-          "medianAdvertisedSalary": 33125,
-          "salarySampleSize": 186
-        },
-        "current": {
           "medianAdvertisedSalary": 30350,
           "salarySampleSize": 188
         },
+        "current": {
+          "medianAdvertisedSalary": 32500,
+          "salarySampleSize": 191
+        },
         "change": {
-          "percent": -8.4,
-          "absolute": -2775
+          "percent": 7.1,
+          "absolute": 2150
         }
       },
       {
-        "id": "cp-event-86ce66a51573c73da313",
-        "eventType": "advertised-salary-decrease",
+        "id": "cp-event-334f092f03c7abed7e82",
+        "eventType": "advertised-salary-increase",
         "severity": "medium",
-        "effectiveAt": "2026-12-04T05:56:46.189Z",
+        "effectiveAt": "2026-12-07T16:58:34.803Z",
         "roleFamilyId": "business-partnerships",
         "roleFamilyName": "Business Development / Partnerships",
-        "title": "Business Development / Partnerships advertised salary decreased",
-        "summary": "Median advertised salary decreased from £34,900 to £33,000 (-5.4%).",
+        "title": "Business Development / Partnerships advertised salary increased",
+        "summary": "Median advertised salary increased from £33,000 to £34,999 (6.1%).",
         "previous": {
-          "medianAdvertisedSalary": 34900,
-          "salarySampleSize": 139
-        },
-        "current": {
           "medianAdvertisedSalary": 33000,
           "salarySampleSize": 140
         },
-        "change": {
-          "percent": -5.4,
-          "absolute": -1900
-        }
-      },
-      {
-        "id": "cp-event-4c60ca8356a562eabf01",
-        "eventType": "advertised-salary-decrease",
-        "severity": "high",
-        "effectiveAt": "2026-12-04T05:56:46.189Z",
-        "roleFamilyId": "quality-performance",
-        "roleFamilyName": "Quality / Performance",
-        "title": "Quality / Performance advertised salary decreased",
-        "summary": "Median advertised salary decreased from £42,050 to £34,900 (-17%).",
-        "previous": {
-          "medianAdvertisedSalary": 42050,
-          "salarySampleSize": 130
-        },
         "current": {
-          "medianAdvertisedSalary": 34900,
-          "salarySampleSize": 133
+          "medianAdvertisedSalary": 34999,
+          "salarySampleSize": 141
         },
         "change": {
-          "percent": -17,
-          "absolute": -7150
+          "percent": 6.1,
+          "absolute": 1999
         }
       }
     ],
@@ -9614,7 +9570,7 @@
         "sourceIds": [
           "nomis"
         ],
-        "latestEvidenceDate": "2026-12-04T05:56:21.688977Z"
+        "latestEvidenceDate": "2026-12-07T16:58:09.787142Z"
       },
       {
         "id": "cp-perf-77525be0c821dff9c81c",
@@ -9634,7 +9590,7 @@
         "sourceIds": [
           "nomis"
         ],
-        "latestEvidenceDate": "2026-12-04T05:56:21.688524Z"
+        "latestEvidenceDate": "2026-12-07T16:58:09.786715Z"
       },
       {
         "id": "cp-perf-87c2b4c06dd2f9d35407",
@@ -9654,7 +9610,7 @@
         "sourceIds": [
           "nomis"
         ],
-        "latestEvidenceDate": "2026-12-04T05:56:21.689231Z"
+        "latestEvidenceDate": "2026-12-07T16:58:09.787459Z"
       },
       {
         "id": "cp-perf-938ce978317b8fb27f34",
@@ -9674,7 +9630,7 @@
         "sourceIds": [
           "nomis"
         ],
-        "latestEvidenceDate": "2026-12-04T05:56:21.689478Z"
+        "latestEvidenceDate": "2026-12-07T16:58:09.787740Z"
       },
       {
         "id": "cp-perf-eda3768be1ca26c5c502",
@@ -9694,7 +9650,7 @@
         "sourceIds": [
           "nomis"
         ],
-        "latestEvidenceDate": "2026-12-04T05:56:21.689808Z"
+        "latestEvidenceDate": "2026-12-07T16:58:09.788002Z"
       },
       {
         "id": "cp-perf-2662d88cf3ac4b436bee",
@@ -9714,7 +9670,7 @@
         "sourceIds": [
           "nomis"
         ],
-        "latestEvidenceDate": "2026-12-04T05:56:21.275762Z"
+        "latestEvidenceDate": "2026-12-07T16:58:09.203160Z"
       },
       {
         "id": "cp-perf-369b4fffa9f9ffe03747",
@@ -9734,7 +9690,7 @@
         "sourceIds": [
           "nomis"
         ],
-        "latestEvidenceDate": "2026-12-04T05:56:21.276474Z"
+        "latestEvidenceDate": "2026-12-07T16:58:09.203972Z"
       },
       {
         "id": "cp-perf-453a7e54ee62c25438da",
@@ -9754,7 +9710,7 @@
         "sourceIds": [
           "nomis"
         ],
-        "latestEvidenceDate": "2026-12-04T05:56:21.275462Z"
+        "latestEvidenceDate": "2026-12-07T16:58:09.202889Z"
       },
       {
         "id": "cp-perf-50d839eded6d50dad87b",
@@ -9774,7 +9730,7 @@
         "sourceIds": [
           "nomis"
         ],
-        "latestEvidenceDate": "2026-12-04T05:56:21.276243Z"
+        "latestEvidenceDate": "2026-12-07T16:58:09.203720Z"
       },
       {
         "id": "cp-perf-8f2451819c292d493519",
@@ -9794,7 +9750,7 @@
         "sourceIds": [
           "nomis"
         ],
-        "latestEvidenceDate": "2026-12-04T05:56:21.276968Z"
+        "latestEvidenceDate": "2026-12-07T16:58:09.204502Z"
       },
       {
         "id": "cp-perf-ddc91ea2c5282d9143b7",
@@ -9814,7 +9770,7 @@
         "sourceIds": [
           "nomis"
         ],
-        "latestEvidenceDate": "2026-12-04T05:56:21.276733Z"
+        "latestEvidenceDate": "2026-12-07T16:58:09.204218Z"
       },
       {
         "id": "cp-perf-e3adde533dffab3705b6",
@@ -9834,7 +9790,7 @@
         "sourceIds": [
           "nomis"
         ],
-        "latestEvidenceDate": "2026-12-04T05:56:21.276006Z"
+        "latestEvidenceDate": "2026-12-07T16:58:09.203454Z"
       },
       {
         "id": "cp-perf-f0e6ce6bd1e917365001",
@@ -9854,7 +9810,7 @@
         "sourceIds": [
           "nomis"
         ],
-        "latestEvidenceDate": "2026-12-04T05:56:21.275052Z"
+        "latestEvidenceDate": "2026-12-07T16:58:09.202458Z"
       },
       {
         "id": "cp-perf-0d451b62cc618615b6ed",
@@ -9874,7 +9830,7 @@
         "sourceIds": [
           "nomis"
         ],
-        "latestEvidenceDate": "2026-12-04T05:56:20.162007Z"
+        "latestEvidenceDate": "2026-12-07T16:58:08.140031Z"
       },
       {
         "id": "cp-perf-16b9858dfb88a90e40e5",
@@ -9894,7 +9850,7 @@
         "sourceIds": [
           "nomis"
         ],
-        "latestEvidenceDate": "2026-12-04T05:56:20.162755Z"
+        "latestEvidenceDate": "2026-12-07T16:58:08.140866Z"
       },
       {
         "id": "cp-perf-34fa98874dff9d2cec19",
@@ -9914,7 +9870,7 @@
         "sourceIds": [
           "nomis"
         ],
-        "latestEvidenceDate": "2026-12-04T05:56:20.163214Z"
+        "latestEvidenceDate": "2026-12-07T16:58:08.141373Z"
       },
       {
         "id": "cp-perf-4bc44467cf8039900490",
@@ -9934,7 +9890,7 @@
         "sourceIds": [
           "nomis"
         ],
-        "latestEvidenceDate": "2026-12-04T05:56:20.162484Z"
+        "latestEvidenceDate": "2026-12-07T16:58:08.140616Z"
       },
       {
         "id": "cp-perf-64dc7e870b4ecf748431",
@@ -9954,7 +9910,7 @@
         "sourceIds": [
           "nomis"
         ],
-        "latestEvidenceDate": "2026-12-04T05:56:20.161230Z"
+        "latestEvidenceDate": "2026-12-07T16:58:08.139260Z"
       },
       {
         "id": "cp-perf-79335d3b242ad60df3e6",
@@ -9974,7 +9930,7 @@
         "sourceIds": [
           "nomis"
         ],
-        "latestEvidenceDate": "2026-12-04T05:56:20.162985Z"
+        "latestEvidenceDate": "2026-12-07T16:58:08.141108Z"
       },
       {
         "id": "cp-perf-b1b1aab98a0456411d73",
@@ -9994,7 +9950,7 @@
         "sourceIds": [
           "nomis"
         ],
-        "latestEvidenceDate": "2026-12-04T05:56:20.161726Z"
+        "latestEvidenceDate": "2026-12-07T16:58:08.139752Z"
       },
       {
         "id": "cp-perf-de8b61626c5b1b6c7238",
@@ -10014,7 +9970,7 @@
         "sourceIds": [
           "nomis"
         ],
-        "latestEvidenceDate": "2026-12-04T05:56:20.162252Z"
+        "latestEvidenceDate": "2026-12-07T16:58:08.140315Z"
       },
       {
         "id": "cp-perf-155290ec9e0f5a86af83",
@@ -10034,7 +9990,7 @@
         "sourceIds": [
           "nomis"
         ],
-        "latestEvidenceDate": "2026-12-04T05:56:20.723975Z"
+        "latestEvidenceDate": "2026-12-07T16:58:08.754677Z"
       },
       {
         "id": "cp-perf-1b858d67834ee76c3b4d",
@@ -10054,7 +10010,7 @@
         "sourceIds": [
           "nomis"
         ],
-        "latestEvidenceDate": "2026-12-04T05:56:20.721985Z"
+        "latestEvidenceDate": "2026-12-07T16:58:08.752522Z"
       },
       {
         "id": "cp-perf-5a41d1d7dcd389a41e9b",
@@ -10074,7 +10030,7 @@
         "sourceIds": [
           "nomis"
         ],
-        "latestEvidenceDate": "2026-12-04T05:56:20.723639Z"
+        "latestEvidenceDate": "2026-12-07T16:58:08.754249Z"
       },
       {
         "id": "cp-perf-a5d0de3e0c05490c12ef",
@@ -10094,7 +10050,7 @@
         "sourceIds": [
           "nomis"
         ],
-        "latestEvidenceDate": "2026-12-04T05:56:20.723178Z"
+        "latestEvidenceDate": "2026-12-07T16:58:08.753750Z"
       },
       {
         "id": "cp-perf-ccc50dad587e5f4e762e",
@@ -10114,7 +10070,7 @@
         "sourceIds": [
           "nomis"
         ],
-        "latestEvidenceDate": "2026-12-04T05:56:20.722392Z"
+        "latestEvidenceDate": "2026-12-07T16:58:08.752919Z"
       },
       {
         "id": "cp-perf-d373621ab6ce6ed73365",
@@ -10134,7 +10090,7 @@
         "sourceIds": [
           "nomis"
         ],
-        "latestEvidenceDate": "2026-12-04T05:56:20.722952Z"
+        "latestEvidenceDate": "2026-12-07T16:58:08.753498Z"
       },
       {
         "id": "cp-perf-db4266a3ff11760ffa1d",
@@ -10154,7 +10110,7 @@
         "sourceIds": [
           "nomis"
         ],
-        "latestEvidenceDate": "2026-12-04T05:56:20.722698Z"
+        "latestEvidenceDate": "2026-12-07T16:58:08.753203Z"
       },
       {
         "id": "cp-perf-dc23d454fc52bef16922",
@@ -10174,7 +10130,7 @@
         "sourceIds": [
           "nomis"
         ],
-        "latestEvidenceDate": "2026-12-04T05:56:20.723397Z"
+        "latestEvidenceDate": "2026-12-07T16:58:08.754002Z"
       },
       {
         "id": "cp-perf-0d75ceaae3aee5ff7f15",
@@ -10194,7 +10150,7 @@
         "sourceIds": [
           "nomis"
         ],
-        "latestEvidenceDate": "2026-12-04T05:56:23.516149Z"
+        "latestEvidenceDate": "2026-12-07T16:58:11.870978Z"
       },
       {
         "id": "cp-perf-abdccf4cd1c5cd0bcd38",
@@ -10214,7 +10170,7 @@
         "sourceIds": [
           "nomis"
         ],
-        "latestEvidenceDate": "2026-12-04T05:56:23.515732Z"
+        "latestEvidenceDate": "2026-12-07T16:58:11.870529Z"
       },
       {
         "id": "cp-perf-bcd33cfb62e3691cecf2",
@@ -10234,7 +10190,7 @@
         "sourceIds": [
           "nomis"
         ],
-        "latestEvidenceDate": "2026-12-04T05:56:23.516708Z"
+        "latestEvidenceDate": "2026-12-07T16:58:11.871547Z"
       },
       {
         "id": "cp-perf-e035b140dfad8fe912d6",
@@ -10254,7 +10210,7 @@
         "sourceIds": [
           "nomis"
         ],
-        "latestEvidenceDate": "2026-12-04T05:56:23.516419Z"
+        "latestEvidenceDate": "2026-12-07T16:58:11.871250Z"
       },
       {
         "id": "cp-perf-eec26df193260a70bb28",
@@ -10274,7 +10230,7 @@
         "sourceIds": [
           "nomis"
         ],
-        "latestEvidenceDate": "2026-12-04T05:56:23.516980Z"
+        "latestEvidenceDate": "2026-12-07T16:58:11.871810Z"
       },
       {
         "id": "cp-perf-0c637e33f1be9d403f00",
@@ -10294,7 +10250,7 @@
         "sourceIds": [
           "nomis"
         ],
-        "latestEvidenceDate": "2026-12-04T05:56:22.952092Z"
+        "latestEvidenceDate": "2026-12-07T16:58:11.368214Z"
       },
       {
         "id": "cp-perf-19f33b2de28046a7687a",
@@ -10314,7 +10270,7 @@
         "sourceIds": [
           "nomis"
         ],
-        "latestEvidenceDate": "2026-12-04T05:56:22.951379Z"
+        "latestEvidenceDate": "2026-12-07T16:58:11.367447Z"
       },
       {
         "id": "cp-perf-1ab316447f59f652b198",
@@ -10334,7 +10290,7 @@
         "sourceIds": [
           "nomis"
         ],
-        "latestEvidenceDate": "2026-12-04T05:56:22.951139Z"
+        "latestEvidenceDate": "2026-12-07T16:58:11.367135Z"
       },
       {
         "id": "cp-perf-37a5ed3248eaf3bf1a03",
@@ -10354,7 +10310,7 @@
         "sourceIds": [
           "nomis"
         ],
-        "latestEvidenceDate": "2026-12-04T05:56:22.950418Z"
+        "latestEvidenceDate": "2026-12-07T16:58:11.366477Z"
       },
       {
         "id": "cp-perf-4fc237b0bdc88350923c",
@@ -10374,7 +10330,7 @@
         "sourceIds": [
           "nomis"
         ],
-        "latestEvidenceDate": "2026-12-04T05:56:22.952313Z"
+        "latestEvidenceDate": "2026-12-07T16:58:11.368525Z"
       },
       {
         "id": "cp-perf-6866c630f4c4f56b8c6b",
@@ -10394,7 +10350,7 @@
         "sourceIds": [
           "nomis"
         ],
-        "latestEvidenceDate": "2026-12-04T05:56:22.950887Z"
+        "latestEvidenceDate": "2026-12-07T16:58:11.366875Z"
       },
       {
         "id": "cp-perf-842b69267ce04fc26910",
@@ -10414,7 +10370,7 @@
         "sourceIds": [
           "nomis"
         ],
-        "latestEvidenceDate": "2026-12-04T05:56:22.951866Z"
+        "latestEvidenceDate": "2026-12-07T16:58:11.367976Z"
       },
       {
         "id": "cp-perf-fb1288f9c124ecb2bf68",
@@ -10434,7 +10390,7 @@
         "sourceIds": [
           "nomis"
         ],
-        "latestEvidenceDate": "2026-12-04T05:56:22.951603Z"
+        "latestEvidenceDate": "2026-12-07T16:58:11.367731Z"
       },
       {
         "id": "cp-perf-0641159b6be28e203a40",
@@ -10454,7 +10410,7 @@
         "sourceIds": [
           "nomis"
         ],
-        "latestEvidenceDate": "2026-12-04T05:56:22.235594Z"
+        "latestEvidenceDate": "2026-12-07T16:58:10.400470Z"
       },
       {
         "id": "cp-perf-197d3e80a08cce4399e8",
@@ -10474,7 +10430,7 @@
         "sourceIds": [
           "nomis"
         ],
-        "latestEvidenceDate": "2026-12-04T05:56:22.235860Z"
+        "latestEvidenceDate": "2026-12-07T16:58:10.400725Z"
       },
       {
         "id": "cp-perf-1e1d37258d0dd437bf2c",
@@ -10494,7 +10450,7 @@
         "sourceIds": [
           "nomis"
         ],
-        "latestEvidenceDate": "2026-12-04T05:56:22.234580Z"
+        "latestEvidenceDate": "2026-12-07T16:58:10.399379Z"
       },
       {
         "id": "cp-perf-5e4acec563a7e04dfb65",
@@ -10514,7 +10470,7 @@
         "sourceIds": [
           "nomis"
         ],
-        "latestEvidenceDate": "2026-12-04T05:56:22.235370Z"
+        "latestEvidenceDate": "2026-12-07T16:58:10.400187Z"
       },
       {
         "id": "cp-perf-867e4fc01ea8d0a965cd",
@@ -10534,7 +10490,7 @@
         "sourceIds": [
           "nomis"
         ],
-        "latestEvidenceDate": "2026-12-04T05:56:22.234881Z"
+        "latestEvidenceDate": "2026-12-07T16:58:10.399675Z"
       },
       {
         "id": "cp-perf-9c9ca7a144eb583990ac",
@@ -10554,7 +10510,7 @@
         "sourceIds": [
           "nomis"
         ],
-        "latestEvidenceDate": "2026-12-04T05:56:22.235138Z"
+        "latestEvidenceDate": "2026-12-07T16:58:10.399931Z"
       },
       {
         "id": "cp-perf-a739b27d36ef21857bfe",
@@ -10574,7 +10530,7 @@
         "sourceIds": [
           "nomis"
         ],
-        "latestEvidenceDate": "2026-12-04T05:56:22.236200Z"
+        "latestEvidenceDate": "2026-12-07T16:58:10.401119Z"
       },
       {
         "id": "cp-perf-ceba44f3f8aa3aa15093",
@@ -10594,7 +10550,7 @@
         "sourceIds": [
           "nomis"
         ],
-        "latestEvidenceDate": "2026-12-04T05:56:22.234100Z"
+        "latestEvidenceDate": "2026-12-07T16:58:10.398927Z"
       },
       {
         "id": "cp-perf-2ba8bb121ae2fa54e2b8",
@@ -10614,7 +10570,7 @@
         "sourceIds": [
           "nomis"
         ],
-        "latestEvidenceDate": "2026-12-04T05:56:22.591673Z"
+        "latestEvidenceDate": "2026-12-07T16:58:10.951362Z"
       },
       {
         "id": "cp-perf-39c68709b853a2b657d5",
@@ -10634,7 +10590,7 @@
         "sourceIds": [
           "nomis"
         ],
-        "latestEvidenceDate": "2026-12-04T05:56:22.590929Z"
+        "latestEvidenceDate": "2026-12-07T16:58:10.950531Z"
       },
       {
         "id": "cp-perf-5fd0d93153be24ff0ee4",
@@ -10654,7 +10610,7 @@
         "sourceIds": [
           "nomis"
         ],
-        "latestEvidenceDate": "2026-12-04T05:56:22.591417Z"
+        "latestEvidenceDate": "2026-12-07T16:58:10.951085Z"
       },
       {
         "id": "cp-perf-67adbb1bc94de2d534f7",
@@ -10674,7 +10630,7 @@
         "sourceIds": [
           "nomis"
         ],
-        "latestEvidenceDate": "2026-12-04T05:56:22.591909Z"
+        "latestEvidenceDate": "2026-12-07T16:58:10.951628Z"
       },
       {
         "id": "cp-perf-6d41087ec978d6080fb8",
@@ -10694,7 +10650,7 @@
         "sourceIds": [
           "nomis"
         ],
-        "latestEvidenceDate": "2026-12-04T05:56:22.591188Z"
+        "latestEvidenceDate": "2026-12-07T16:58:10.950811Z"
       },
       {
         "id": "cp-perf-70ef671fe594f31eaa32",
@@ -10714,7 +10670,7 @@
         "sourceIds": [
           "nomis"
         ],
-        "latestEvidenceDate": "2026-12-04T05:56:22.590469Z"
+        "latestEvidenceDate": "2026-12-07T16:58:10.950087Z"
       },
       {
         "id": "cp-perf-789a88cc7ba34aff36dd",
@@ -10734,7 +10690,7 @@
         "sourceIds": [
           "nomis"
         ],
-        "latestEvidenceDate": "2026-12-04T05:56:22.592373Z"
+        "latestEvidenceDate": "2026-12-07T16:58:10.952119Z"
       },
       {
         "id": "cp-perf-dc575499c2c243411910",
@@ -10754,7 +10710,7 @@
         "sourceIds": [
           "nomis"
         ],
-        "latestEvidenceDate": "2026-12-04T05:56:22.592132Z"
+        "latestEvidenceDate": "2026-12-07T16:58:10.951873Z"
       },
       {
         "id": "cp-perf-05de427234347de06fdb",
@@ -10774,7 +10730,7 @@
         "sourceIds": [
           "nomis"
         ],
-        "latestEvidenceDate": "2026-12-04T05:56:25.918417Z"
+        "latestEvidenceDate": "2026-12-07T16:58:14.033938Z"
       },
       {
         "id": "cp-perf-41aba708bcfab9b939ef",
@@ -10794,7 +10750,7 @@
         "sourceIds": [
           "nomis"
         ],
-        "latestEvidenceDate": "2026-12-04T05:56:25.918688Z"
+        "latestEvidenceDate": "2026-12-07T16:58:14.034199Z"
       },
       {
         "id": "cp-perf-9ccafeced27a709df241",
@@ -10814,7 +10770,7 @@
         "sourceIds": [
           "nomis"
         ],
-        "latestEvidenceDate": "2026-12-04T05:56:25.917450Z"
+        "latestEvidenceDate": "2026-12-07T16:58:14.032843Z"
       },
       {
         "id": "cp-perf-a8d4880d47bdc4711cdf",
@@ -10834,7 +10790,7 @@
         "sourceIds": [
           "nomis"
         ],
-        "latestEvidenceDate": "2026-12-04T05:56:25.917920Z"
+        "latestEvidenceDate": "2026-12-07T16:58:14.033269Z"
       },
       {
         "id": "cp-perf-f9a56a4d637957bcfa01",
@@ -10854,7 +10810,7 @@
         "sourceIds": [
           "nomis"
         ],
-        "latestEvidenceDate": "2026-12-04T05:56:25.918179Z"
+        "latestEvidenceDate": "2026-12-07T16:58:14.033641Z"
       },
       {
         "id": "cp-perf-0373a91d0cf13650beba",
@@ -10874,7 +10830,7 @@
         "sourceIds": [
           "nomis"
         ],
-        "latestEvidenceDate": "2026-12-04T05:56:25.334001Z"
+        "latestEvidenceDate": "2026-12-07T16:58:13.553087Z"
       },
       {
         "id": "cp-perf-090c10cba2f194c34937",
@@ -10894,7 +10850,7 @@
         "sourceIds": [
           "nomis"
         ],
-        "latestEvidenceDate": "2026-12-04T05:56:25.333434Z"
+        "latestEvidenceDate": "2026-12-07T16:58:13.552565Z"
       },
       {
         "id": "cp-perf-150848a2f6ec6581c5dc",
@@ -10914,7 +10870,7 @@
         "sourceIds": [
           "nomis"
         ],
-        "latestEvidenceDate": "2026-12-04T05:56:25.333753Z"
+        "latestEvidenceDate": "2026-12-07T16:58:13.552836Z"
       },
       {
         "id": "cp-perf-1cd710c515a9fd11db46",
@@ -10934,7 +10890,7 @@
         "sourceIds": [
           "nomis"
         ],
-        "latestEvidenceDate": "2026-12-04T05:56:25.334872Z"
+        "latestEvidenceDate": "2026-12-07T16:58:13.554013Z"
       },
       {
         "id": "cp-perf-45cd991d1600a90034f5",
@@ -10954,7 +10910,7 @@
         "sourceIds": [
           "nomis"
         ],
-        "latestEvidenceDate": "2026-12-04T05:56:25.335107Z"
+        "latestEvidenceDate": "2026-12-07T16:58:13.554257Z"
       },
       {
         "id": "cp-perf-95cb149cb8d0bdc4f7b9",
@@ -10974,7 +10930,7 @@
         "sourceIds": [
           "nomis"
         ],
-        "latestEvidenceDate": "2026-12-04T05:56:25.334239Z"
+        "latestEvidenceDate": "2026-12-07T16:58:13.553391Z"
       },
       {
         "id": "cp-perf-af9e0e2c9ed9f4b17b74",
@@ -10994,7 +10950,7 @@
         "sourceIds": [
           "nomis"
         ],
-        "latestEvidenceDate": "2026-12-04T05:56:25.333018Z"
+        "latestEvidenceDate": "2026-12-07T16:58:13.552132Z"
       },
       {
         "id": "cp-perf-e1d8f6cd96f7a0de991e",
@@ -11014,7 +10970,7 @@
         "sourceIds": [
           "nomis"
         ],
-        "latestEvidenceDate": "2026-12-04T05:56:25.334465Z"
+        "latestEvidenceDate": "2026-12-07T16:58:13.553649Z"
       },
       {
         "id": "cp-perf-21973086a20294dc2ad2",
@@ -11034,7 +10990,7 @@
         "sourceIds": [
           "nomis"
         ],
-        "latestEvidenceDate": "2026-12-04T05:56:24.094144Z"
+        "latestEvidenceDate": "2026-12-07T16:58:12.481900Z"
       },
       {
         "id": "cp-perf-302eee7e298beb1efe7d",
@@ -11054,7 +11010,7 @@
         "sourceIds": [
           "nomis"
         ],
-        "latestEvidenceDate": "2026-12-04T05:56:24.093750Z"
+        "latestEvidenceDate": "2026-12-07T16:58:12.481502Z"
       },
       {
         "id": "cp-perf-3329c480af1f955f279c",
@@ -11074,7 +11030,7 @@
         "sourceIds": [
           "nomis"
         ],
-        "latestEvidenceDate": "2026-12-04T05:56:24.094911Z"
+        "latestEvidenceDate": "2026-12-07T16:58:12.482723Z"
       },
       {
         "id": "cp-perf-82099bedf8200ee44fd2",
@@ -11094,7 +11050,7 @@
         "sourceIds": [
           "nomis"
         ],
-        "latestEvidenceDate": "2026-12-04T05:56:24.094401Z"
+        "latestEvidenceDate": "2026-12-07T16:58:12.482174Z"
       },
       {
         "id": "cp-perf-b5aab139e52acd086c57",
@@ -11114,7 +11070,7 @@
         "sourceIds": [
           "nomis"
         ],
-        "latestEvidenceDate": "2026-12-04T05:56:24.095146Z"
+        "latestEvidenceDate": "2026-12-07T16:58:12.482980Z"
       },
       {
         "id": "cp-perf-bc7964bb56461cbe6bde",
@@ -11134,7 +11090,7 @@
         "sourceIds": [
           "nomis"
         ],
-        "latestEvidenceDate": "2026-12-04T05:56:24.095603Z"
+        "latestEvidenceDate": "2026-12-07T16:58:12.483521Z"
       },
       {
         "id": "cp-perf-d8cc26e084ef405740d9",
@@ -11154,7 +11110,7 @@
         "sourceIds": [
           "nomis"
         ],
-        "latestEvidenceDate": "2026-12-04T05:56:24.094667Z"
+        "latestEvidenceDate": "2026-12-07T16:58:12.482467Z"
       },
       {
         "id": "cp-perf-efabbb53b0aa0d5e8194",
@@ -11174,7 +11130,7 @@
         "sourceIds": [
           "nomis"
         ],
-        "latestEvidenceDate": "2026-12-04T05:56:24.095385Z"
+        "latestEvidenceDate": "2026-12-07T16:58:12.483229Z"
       },
       {
         "id": "cp-perf-4a7810212891cd8e9d31",
@@ -11194,7 +11150,7 @@
         "sourceIds": [
           "nomis"
         ],
-        "latestEvidenceDate": "2026-12-04T05:56:24.679707Z"
+        "latestEvidenceDate": "2026-12-07T16:58:12.906101Z"
       },
       {
         "id": "cp-perf-55e8e1ff3098eefe7dbf",
@@ -11214,7 +11170,7 @@
         "sourceIds": [
           "nomis"
         ],
-        "latestEvidenceDate": "2026-12-04T05:56:24.678724Z"
+        "latestEvidenceDate": "2026-12-07T16:58:12.905035Z"
       },
       {
         "id": "cp-perf-641e0200c9efd17f2a6a",
@@ -11234,7 +11190,7 @@
         "sourceIds": [
           "nomis"
         ],
-        "latestEvidenceDate": "2026-12-04T05:56:24.680184Z"
+        "latestEvidenceDate": "2026-12-07T16:58:12.906647Z"
       },
       {
         "id": "cp-perf-73526f0fd041df9f7ed0",
@@ -11254,7 +11210,7 @@
         "sourceIds": [
           "nomis"
         ],
-        "latestEvidenceDate": "2026-12-04T05:56:24.679442Z"
+        "latestEvidenceDate": "2026-12-07T16:58:12.905856Z"
       },
       {
         "id": "cp-perf-789089ff0481b3b675a8",
@@ -11274,7 +11230,7 @@
         "sourceIds": [
           "nomis"
         ],
-        "latestEvidenceDate": "2026-12-04T05:56:24.679957Z"
+        "latestEvidenceDate": "2026-12-07T16:58:12.906376Z"
       },
       {
         "id": "cp-perf-9c3183461eea764e169a",
@@ -11294,7 +11250,7 @@
         "sourceIds": [
           "nomis"
         ],
-        "latestEvidenceDate": "2026-12-04T05:56:24.679222Z"
+        "latestEvidenceDate": "2026-12-07T16:58:12.905600Z"
       },
       {
         "id": "cp-perf-bfb77def3ba87cfb7ee7",
@@ -11314,7 +11270,7 @@
         "sourceIds": [
           "nomis"
         ],
-        "latestEvidenceDate": "2026-12-04T05:56:24.678287Z"
+        "latestEvidenceDate": "2026-12-07T16:58:12.904541Z"
       },
       {
         "id": "cp-perf-f8a327a0b6c112d979c7",
@@ -11334,7 +11290,7 @@
         "sourceIds": [
           "nomis"
         ],
-        "latestEvidenceDate": "2026-12-04T05:56:24.678987Z"
+        "latestEvidenceDate": "2026-12-07T16:58:12.905305Z"
       },
       {
         "id": "cp-perf-6b2fd74218c873bc8652",
@@ -11354,7 +11310,7 @@
         "sourceIds": [
           "nomis"
         ],
-        "latestEvidenceDate": "2026-12-04T05:56:27.502363Z"
+        "latestEvidenceDate": "2026-12-07T16:58:15.877746Z"
       },
       {
         "id": "cp-perf-70ef5e1f8f7f107b8104",
@@ -11374,7 +11330,7 @@
         "sourceIds": [
           "nomis"
         ],
-        "latestEvidenceDate": "2026-12-04T05:56:27.502836Z"
+        "latestEvidenceDate": "2026-12-07T16:58:15.878164Z"
       },
       {
         "id": "cp-perf-7c48a3d105a6a15a19f3",
@@ -11394,7 +11350,7 @@
         "sourceIds": [
           "nomis"
         ],
-        "latestEvidenceDate": "2026-12-04T05:56:27.503583Z"
+        "latestEvidenceDate": "2026-12-07T16:58:15.879007Z"
       },
       {
         "id": "cp-perf-973db1e10fd118b9cbc5",
@@ -11414,7 +11370,7 @@
         "sourceIds": [
           "nomis"
         ],
-        "latestEvidenceDate": "2026-12-04T05:56:27.503104Z"
+        "latestEvidenceDate": "2026-12-07T16:58:15.878482Z"
       },
       {
         "id": "cp-perf-99faed84f8a3fc638350",
@@ -11434,7 +11390,7 @@
         "sourceIds": [
           "nomis"
         ],
-        "latestEvidenceDate": "2026-12-04T05:56:27.503349Z"
+        "latestEvidenceDate": "2026-12-07T16:58:15.878744Z"
       },
       {
         "id": "cp-perf-28c81b8453a5dafc5be5",
@@ -11454,7 +11410,7 @@
         "sourceIds": [
           "nomis"
         ],
-        "latestEvidenceDate": "2026-12-04T05:56:27.102998Z"
+        "latestEvidenceDate": "2026-12-07T16:58:15.455887Z"
       },
       {
         "id": "cp-perf-4c9a8db27c8d751d930c",
@@ -11474,7 +11430,7 @@
         "sourceIds": [
           "nomis"
         ],
-        "latestEvidenceDate": "2026-12-04T05:56:27.104449Z"
+        "latestEvidenceDate": "2026-12-07T16:58:15.457454Z"
       },
       {
         "id": "cp-perf-55188f6fa358b03c57bf",
@@ -11494,7 +11450,7 @@
         "sourceIds": [
           "nomis"
         ],
-        "latestEvidenceDate": "2026-12-04T05:56:27.103401Z"
+        "latestEvidenceDate": "2026-12-07T16:58:15.456311Z"
       },
       {
         "id": "cp-perf-726cbd55b112bf904094",
@@ -11514,7 +11470,7 @@
         "sourceIds": [
           "nomis"
         ],
-        "latestEvidenceDate": "2026-12-04T05:56:27.104953Z"
+        "latestEvidenceDate": "2026-12-07T16:58:15.457956Z"
       },
       {
         "id": "cp-perf-9d7d4afe958a3c29417f",
@@ -11534,7 +11490,7 @@
         "sourceIds": [
           "nomis"
         ],
-        "latestEvidenceDate": "2026-12-04T05:56:27.103958Z"
+        "latestEvidenceDate": "2026-12-07T16:58:15.456917Z"
       },
       {
         "id": "cp-perf-e28bc9cf6a182d8b768e",
@@ -11554,7 +11510,7 @@
         "sourceIds": [
           "nomis"
         ],
-        "latestEvidenceDate": "2026-12-04T05:56:27.104707Z"
+        "latestEvidenceDate": "2026-12-07T16:58:15.457712Z"
       },
       {
         "id": "cp-perf-e79f728f694962d27f66",
@@ -11574,7 +11530,7 @@
         "sourceIds": [
           "nomis"
         ],
-        "latestEvidenceDate": "2026-12-04T05:56:27.103694Z"
+        "latestEvidenceDate": "2026-12-07T16:58:15.456654Z"
       },
       {
         "id": "cp-perf-ea64b37de2675f90a7ce",
@@ -11594,7 +11550,7 @@
         "sourceIds": [
           "nomis"
         ],
-        "latestEvidenceDate": "2026-12-04T05:56:27.104210Z"
+        "latestEvidenceDate": "2026-12-07T16:58:15.457171Z"
       },
       {
         "id": "cp-perf-025081ac9e42d68c6655",
@@ -11614,7 +11570,7 @@
         "sourceIds": [
           "nomis"
         ],
-        "latestEvidenceDate": "2026-12-04T05:56:26.311313Z"
+        "latestEvidenceDate": "2026-12-07T16:58:14.436951Z"
       },
       {
         "id": "cp-perf-15f55b4f9f9386798ea4",
@@ -11634,7 +11590,7 @@
         "sourceIds": [
           "nomis"
         ],
-        "latestEvidenceDate": "2026-12-04T05:56:26.311834Z"
+        "latestEvidenceDate": "2026-12-07T16:58:14.437525Z"
       },
       {
         "id": "cp-perf-332418ff265be946f991",
@@ -11654,7 +11610,7 @@
         "sourceIds": [
           "nomis"
         ],
-        "latestEvidenceDate": "2026-12-04T05:56:26.310577Z"
+        "latestEvidenceDate": "2026-12-07T16:58:14.436185Z"
       },
       {
         "id": "cp-perf-86bf376029d9d34d5cc6",
@@ -11674,7 +11630,7 @@
         "sourceIds": [
           "nomis"
         ],
-        "latestEvidenceDate": "2026-12-04T05:56:26.311552Z"
+        "latestEvidenceDate": "2026-12-07T16:58:14.437220Z"
       },
       {
         "id": "cp-perf-8c890b1330f33b859594",
@@ -11694,7 +11650,7 @@
         "sourceIds": [
           "nomis"
         ],
-        "latestEvidenceDate": "2026-12-04T05:56:26.311050Z"
+        "latestEvidenceDate": "2026-12-07T16:58:14.436664Z"
       },
       {
         "id": "cp-perf-a8363e361be9e7a9bb92",
@@ -11714,7 +11670,7 @@
         "sourceIds": [
           "nomis"
         ],
-        "latestEvidenceDate": "2026-12-04T05:56:26.312647Z"
+        "latestEvidenceDate": "2026-12-07T16:58:14.438329Z"
       },
       {
         "id": "cp-perf-a844f9f8732c8c892a9d",
@@ -11734,7 +11690,7 @@
         "sourceIds": [
           "nomis"
         ],
-        "latestEvidenceDate": "2026-12-04T05:56:26.312077Z"
+        "latestEvidenceDate": "2026-12-07T16:58:14.437778Z"
       },
       {
         "id": "cp-perf-bb0d550ae095a5db1736",
@@ -11754,7 +11710,7 @@
         "sourceIds": [
           "nomis"
         ],
-        "latestEvidenceDate": "2026-12-04T05:56:26.312385Z"
+        "latestEvidenceDate": "2026-12-07T16:58:14.438078Z"
       },
       {
         "id": "cp-perf-0109808f07275e2235f5",
@@ -11774,7 +11730,7 @@
         "sourceIds": [
           "nomis"
         ],
-        "latestEvidenceDate": "2026-12-04T05:56:26.710867Z"
+        "latestEvidenceDate": "2026-12-07T16:58:15.054690Z"
       },
       {
         "id": "cp-perf-16a104db760331d70d22",
@@ -11794,7 +11750,7 @@
         "sourceIds": [
           "nomis"
         ],
-        "latestEvidenceDate": "2026-12-04T05:56:26.710594Z"
+        "latestEvidenceDate": "2026-12-07T16:58:15.054429Z"
       },
       {
         "id": "cp-perf-1d393dc820bd2efb79e8",
@@ -11814,7 +11770,7 @@
         "sourceIds": [
           "nomis"
         ],
-        "latestEvidenceDate": "2026-12-04T05:56:26.709670Z"
+        "latestEvidenceDate": "2026-12-07T16:58:15.053442Z"
       },
       {
         "id": "cp-perf-340012d54aa56e831391",
@@ -11834,7 +11790,7 @@
         "sourceIds": [
           "nomis"
         ],
-        "latestEvidenceDate": "2026-12-04T05:56:26.710102Z"
+        "latestEvidenceDate": "2026-12-07T16:58:15.053856Z"
       },
       {
         "id": "cp-perf-42c1ac8e1b3116129558",
@@ -11854,7 +11810,7 @@
         "sourceIds": [
           "nomis"
         ],
-        "latestEvidenceDate": "2026-12-04T05:56:26.711327Z"
+        "latestEvidenceDate": "2026-12-07T16:58:15.055189Z"
       },
       {
         "id": "cp-perf-6574abe25304a5c3422a",
@@ -11874,7 +11830,7 @@
         "sourceIds": [
           "nomis"
         ],
-        "latestEvidenceDate": "2026-12-04T05:56:26.711727Z"
+        "latestEvidenceDate": "2026-12-07T16:58:15.055601Z"
       },
       {
         "id": "cp-perf-889872f8a17873f20447",
@@ -11894,7 +11850,7 @@
         "sourceIds": [
           "nomis"
         ],
-        "latestEvidenceDate": "2026-12-04T05:56:26.710354Z"
+        "latestEvidenceDate": "2026-12-07T16:58:15.054137Z"
       },
       {
         "id": "cp-perf-b34cfe5ed00b54b57d68",
@@ -11914,7 +11870,7 @@
         "sourceIds": [
           "nomis"
         ],
-        "latestEvidenceDate": "2026-12-04T05:56:26.711095Z"
+        "latestEvidenceDate": "2026-12-07T16:58:15.054944Z"
       },
       {
         "id": "cp-perf-488be65eb03e1d7438f9",
@@ -11934,7 +11890,7 @@
         "sourceIds": [
           "nomis"
         ],
-        "latestEvidenceDate": "2026-12-04T05:56:29.307663Z"
+        "latestEvidenceDate": "2026-12-07T16:58:17.787014Z"
       },
       {
         "id": "cp-perf-629eaf4a49d067636bb5",
@@ -11954,7 +11910,7 @@
         "sourceIds": [
           "nomis"
         ],
-        "latestEvidenceDate": "2026-12-04T05:56:29.307365Z"
+        "latestEvidenceDate": "2026-12-07T16:58:17.786713Z"
       },
       {
         "id": "cp-perf-754c8af52440b7edd280",
@@ -11974,7 +11930,7 @@
         "sourceIds": [
           "nomis"
         ],
-        "latestEvidenceDate": "2026-12-04T05:56:29.307931Z"
+        "latestEvidenceDate": "2026-12-07T16:58:17.787274Z"
       },
       {
         "id": "cp-perf-a7344388da98b6011cd6",
@@ -11994,7 +11950,7 @@
         "sourceIds": [
           "nomis"
         ],
-        "latestEvidenceDate": "2026-12-04T05:56:29.306947Z"
+        "latestEvidenceDate": "2026-12-07T16:58:17.786261Z"
       }
     ],
     "regionalTimeSeries": [
@@ -13797,7 +13753,7 @@
       "name": "DWP Employment Programme and Funding Publications",
       "official": true,
       "latestPublicationDate": "2026-09-10T08:30:00.000Z",
-      "latestRetrievedAt": "2026-12-04T05:56:47.815Z",
+      "latestRetrievedAt": "2026-12-07T16:58:38.124Z",
       "urls": [
         "https://www.gov.uk/government/statistics/restart-scheme-statistics-to-april-2026/restart-scheme-statistics-to-april-2026",
         "https://www.gov.uk/government/publications/get-britain-working-trailblazers-theories-of-change-and-system-mapping/get-britain-working-trailblazers-theories-of-change-and-system-mapping",
