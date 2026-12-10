@@ -1,7 +1,7 @@
 {
   "feedVersion": 1,
-  "releaseId": "c179d1379e4acf02e23ffbcbb4ecb08ba9d1dd9369e9273de6a51866950c7a7d",
-  "publishedAt": "2026-12-09T22:36:07Z",
+  "releaseId": "88906bbdfff2f44ac56e71d952b3e12eb73bf6c25531597690a3623b9a2de666",
+  "publishedAt": "2026-12-10T20:43:28.863Z",
   "monitoring": {
     "staleAfterHours": 48,
     "scope": "33 reviewed evidence sources plus 14 supporting endpoints. Local delivery examples cover selected areas only; not a census of contracts or open referrals.",
@@ -14,9 +14,9 @@
         "sourcesMonitored": 6,
         "changedSources": [],
         "failedSourceCount": 0,
-        "reviewedAt": "2026-11-01T18:49:12Z",
-        "updateSummary": "Reviewed Restart provider guidance version 6.0 (29 October): updated the version label, retained the verified eight-week/ten-working-day standards, and added the Youth Jobs Grant handover and in-work support requirements. Existing April 2026 figures and CPA windows are retained against unchanged statistical-source fingerprints.",
-        "releaseId": "health-repair-20261101-restart-scheme"
+        "reviewedAt": "2026-12-10T20:43:28.863Z",
+        "updateSummary": "Published verified October national figures; historical contract comparisons retain April periods.",
+        "releaseId": "verified-national-20261210-restart-scheme"
       },
       "connect-to-work": {
         "status": "updates-pending-review",
@@ -32,9 +32,9 @@
           }
         ],
         "failedSourceCount": 0,
-        "reviewedAt": "2026-09-20T19:29:28Z",
-        "updateSummary": "Quantified model-specific specialist capacity, separated starts from active workload and highlighted uneven monthly intake. National rollout figures are not local staffing targets.",
-        "releaseId": "provider-decisions-20260920-connect-to-work"
+        "reviewedAt": "2026-12-10T20:43:28.863Z",
+        "updateSummary": "Published national September data; detailed local tables delayed.",
+        "releaseId": "verified-national-20261210-connect-to-work"
       },
       "workwell": {
         "status": "updates-pending-review",
@@ -50,9 +50,9 @@
           }
         ],
         "failedSourceCount": 0,
-        "reviewedAt": "2026-11-01T18:49:12Z",
-        "updateSummary": "Reviewed the WorkWell evaluation and publisher change history: the October update is a higher-resolution Figure 22, not a new outcome release. Retained the verified pilot starts, coverage and referral profiles from unchanged MI, and removed the outdated September workload reference.",
-        "releaseId": "health-repair-20261101-workwell"
+        "reviewedAt": "2026-12-10T20:43:28.863Z",
+        "updateSummary": "Published August headline; historical March local and referral charts retained.",
+        "releaseId": "verified-national-20261210-workwell"
       },
       "skills-bootcamps": {
         "status": "updates-pending-review",
@@ -96,9 +96,9 @@
           }
         ],
         "failedSourceCount": 0,
-        "reviewedAt": "2026-11-01T18:49:12Z",
-        "updateSummary": "Resolved the funding-collection monitoring change against the current version 3 attachment and unchanged summary of changes. No new funding-rule version or statistical release was found in the registered sources. Preserved all activity/QAR values, periods and suppression, and retained the existing limitation on full PDF clause coverage.",
-        "releaseId": "health-repair-20261101-apprenticeships-growth-skills-levy"
+        "reviewedAt": "2026-12-10T20:43:28.863Z",
+        "updateSummary": "Published the final academic-year starts and retained separately dated QAR.",
+        "releaseId": "verified-national-20261210-apprenticeships-growth-skills-levy"
       },
       "adult-skills-fund": {
         "status": "checked",
@@ -194,12 +194,12 @@
       "ctw": {
         "id": "ctw",
         "title": "Connect to Work statistics",
-        "url": "https://www.gov.uk/government/statistics/connect-to-work-to-june-2026/connect-to-work-to-june-2026",
-        "period": "April 2025–June 2026",
-        "published": "2026-09-10",
+        "url": "https://www.gov.uk/government/statistics/connect-to-work-to-september-2026/connect-to-work-to-september-2026",
+        "period": "April 2025–September 2026",
+        "published": "2026-12-10",
         "kind": "Official publication",
-        "review": "Reviewed relevant definitions and tables",
-        "checked": "2026-09-20"
+        "review": "National reporting and outcomes checked. Local Stat-Xplore breakdown postponed; no local figures inferred.",
+        "checked": "2026-12-10"
       },
       "ctw-manual": {
         "id": "ctw-manual",
@@ -275,11 +275,11 @@
         "id": "apps",
         "title": "Apprenticeships: national activity and achievement rates",
         "url": "https://explore-education-statistics.service.gov.uk/find-statistics/apprenticeships/2025-26",
-        "period": "Activity Aug 2025–Apr 2026; QAR 2024/25",
-        "published": "2026-07-16",
+        "period": "Activity August 2025–July 2026; QAR 2024/25",
+        "published": "2026-12-10",
         "kind": "Official publication",
-        "review": "National activity release plus complete published provider-overall QAR table (three years) and national standard/framework benchmarks. Provider-by-standard cross-tabs are not imported.",
-        "checked": "2026-09-20"
+        "review": "Final annual starts matched across full academic years. Provider-overall QAR kept separate and unchanged.",
+        "checked": "2026-12-10"
       },
       "apps-manual": {
         "id": "apps-manual",
@@ -499,7 +499,7 @@
         "short": "Restart",
         "group": "Employment & health",
         "scope": "England & Wales · 12 contract package areas",
-        "period": "To April 2026",
+        "period": "Contract comparisons to April 2026; national update to October 2026",
         "kind": "Performance benchmark",
         "sources": [
           "restart",
@@ -509,17 +509,17 @@
         "kpis": [
           {
             "label": "National job outcomes",
-            "value": "280,000",
-            "note": "July 2021–April 2026"
+            "value": "320,000",
+            "note": "July 2021–October 2026"
           },
           {
             "label": "Against expected TPL",
-            "value": "88%",
+            "value": "89%",
             "note": "National cumulative, DWP published"
           },
           {
             "label": "Against expected MPL",
-            "value": "118%",
+            "value": "119%",
             "note": "National cumulative, DWP published"
           },
           {
@@ -581,11 +581,17 @@
             "title": "Review update · 1 November 2026",
             "text": "Reviewed version 6.0 service standards and the new Youth Jobs Grant process. The statistics and all CPA comparison windows still cover April 2026; their monitored source files are unchanged.",
             "source": "restart-manual"
+          },
+          {
+            "title": "October national release: contract rankings held",
+            "text": "DWP reports 1.3 million individuals referred, 1.2 million starts, 490,000 with first earnings and 320,000 job outcomes since launch. The October workbook and bulletin disagree on how many areas reached tender performance level. The contract comparisons stay on the April release; no unpublished classification is inferred.",
+            "source": "restart"
           }
         ],
         "gaps": [
           "CPA-specific cohort outcomes and monthly starts are not available in the reviewed tables.",
-          "Customer Service Standard performance, active caseload and staffing require provider data."
+          "Customer Service Standard performance, active caseload and staffing require provider data.",
+          "DWP’s October bulletin and linked workbook do not reconcile on how many contract areas reached TPL. The contract comparisons below retain their April 2026 reporting period."
         ],
         "cpas": [
           {
@@ -596,108 +602,108 @@
             "cumulativeMPL": 101,
             "source": "restart",
             "six": {
-              "actual": 3960.0,
-              "expectedTPL": 4570.0,
-              "expectedMPL": 3450.0,
+              "actual": 3960,
+              "expectedTPL": 4570,
+              "expectedMPL": 3450,
               "tpl": 86.652,
               "mpl": 114.783
             },
             "twelve": {
-              "actual": 7050.0,
-              "expectedTPL": 9140.0,
-              "expectedMPL": 6900.0,
+              "actual": 7050,
+              "expectedTPL": 9140,
+              "expectedMPL": 6900,
               "tpl": 77.133,
               "mpl": 102.174
             },
             "previous": {
-              "actual": 3090.0,
-              "expectedTPL": 4570.0,
-              "expectedMPL": 3450.0,
+              "actual": 3090,
+              "expectedTPL": 4570,
+              "expectedMPL": 3450,
               "tpl": 67.615,
               "mpl": 89.565
             },
             "yearAgo": {
-              "actual": 2740.0,
-              "expectedTPL": 4010.0,
-              "expectedMPL": 3020.0,
+              "actual": 2740,
+              "expectedTPL": 4010,
+              "expectedMPL": 3020,
               "tpl": 68.329,
               "mpl": 90.728
             },
             "monthly": [
               {
                 "month": "May-25",
-                "actual": 380.0,
-                "tpl": 740.0,
-                "mpl": 560.0
+                "actual": 380,
+                "tpl": 740,
+                "mpl": 560
               },
               {
                 "month": "Jun-25",
-                "actual": 500.0,
-                "tpl": 760.0,
-                "mpl": 570.0
+                "actual": 500,
+                "tpl": 760,
+                "mpl": 570
               },
               {
                 "month": "Jul-25",
-                "actual": 510.0,
-                "tpl": 760.0,
-                "mpl": 580.0
+                "actual": 510,
+                "tpl": 760,
+                "mpl": 580
               },
               {
                 "month": "Aug-25",
-                "actual": 540.0,
-                "tpl": 770.0,
-                "mpl": 580.0
+                "actual": 540,
+                "tpl": 770,
+                "mpl": 580
               },
               {
                 "month": "Sep-25",
-                "actual": 510.0,
-                "tpl": 770.0,
-                "mpl": 580.0
+                "actual": 510,
+                "tpl": 770,
+                "mpl": 580
               },
               {
                 "month": "Oct-25",
-                "actual": 650.0,
-                "tpl": 770.0,
-                "mpl": 580.0
+                "actual": 650,
+                "tpl": 770,
+                "mpl": 580
               },
               {
                 "month": "Nov-25",
-                "actual": 800.0,
-                "tpl": 770.0,
-                "mpl": 580.0
+                "actual": 800,
+                "tpl": 770,
+                "mpl": 580
               },
               {
                 "month": "Dec-25",
-                "actual": 760.0,
-                "tpl": 770.0,
-                "mpl": 580.0
+                "actual": 760,
+                "tpl": 770,
+                "mpl": 580
               },
               {
                 "month": "Jan-26",
-                "actual": 630.0,
-                "tpl": 770.0,
-                "mpl": 580.0
+                "actual": 630,
+                "tpl": 770,
+                "mpl": 580
               },
               {
                 "month": "Feb-26",
-                "actual": 560.0,
-                "tpl": 770.0,
-                "mpl": 580.0
+                "actual": 560,
+                "tpl": 770,
+                "mpl": 580
               },
               {
                 "month": "Mar-26",
-                "actual": 680.0,
-                "tpl": 750.0,
-                "mpl": 570.0
+                "actual": 680,
+                "tpl": 750,
+                "mpl": 570
               },
               {
                 "month": "Apr-26",
-                "actual": 530.0,
-                "tpl": 740.0,
-                "mpl": 560.0
+                "actual": 530,
+                "tpl": 740,
+                "mpl": 560
               }
             ],
-            "starts": 110000.0,
+            "starts": 110000,
             "startRate": 85.56638340999454
           },
           {
@@ -708,108 +714,108 @@
             "cumulativeMPL": 115,
             "source": "restart",
             "six": {
-              "actual": 3600.0,
-              "expectedTPL": 3660.0,
-              "expectedMPL": 2770.0,
+              "actual": 3600,
+              "expectedTPL": 3660,
+              "expectedMPL": 2770,
               "tpl": 98.361,
               "mpl": 129.964
             },
             "twelve": {
-              "actual": 6420.0,
-              "expectedTPL": 7220.0,
-              "expectedMPL": 5450.0,
+              "actual": 6420,
+              "expectedTPL": 7220,
+              "expectedMPL": 5450,
               "tpl": 88.92,
               "mpl": 117.798
             },
             "previous": {
-              "actual": 2820.0,
-              "expectedTPL": 3560.0,
-              "expectedMPL": 2680.0,
+              "actual": 2820,
+              "expectedTPL": 3560,
+              "expectedMPL": 2680,
               "tpl": 79.213,
               "mpl": 105.224
             },
             "yearAgo": {
-              "actual": 2400.0,
-              "expectedTPL": 3200.0,
-              "expectedMPL": 2420.0,
-              "tpl": 75.0,
+              "actual": 2400,
+              "expectedTPL": 3200,
+              "expectedMPL": 2420,
+              "tpl": 75,
               "mpl": 99.174
             },
             "monthly": [
               {
                 "month": "May-25",
-                "actual": 390.0,
-                "tpl": 570.0,
-                "mpl": 430.0
+                "actual": 390,
+                "tpl": 570,
+                "mpl": 430
               },
               {
                 "month": "Jun-25",
-                "actual": 450.0,
-                "tpl": 580.0,
-                "mpl": 440.0
+                "actual": 450,
+                "tpl": 580,
+                "mpl": 440
               },
               {
                 "month": "Jul-25",
-                "actual": 440.0,
-                "tpl": 590.0,
-                "mpl": 440.0
+                "actual": 440,
+                "tpl": 590,
+                "mpl": 440
               },
               {
                 "month": "Aug-25",
-                "actual": 540.0,
-                "tpl": 600.0,
-                "mpl": 450.0
+                "actual": 540,
+                "tpl": 600,
+                "mpl": 450
               },
               {
                 "month": "Sep-25",
-                "actual": 450.0,
-                "tpl": 610.0,
-                "mpl": 460.0
+                "actual": 450,
+                "tpl": 610,
+                "mpl": 460
               },
               {
                 "month": "Oct-25",
-                "actual": 550.0,
-                "tpl": 610.0,
-                "mpl": 460.0
+                "actual": 550,
+                "tpl": 610,
+                "mpl": 460
               },
               {
                 "month": "Nov-25",
-                "actual": 670.0,
-                "tpl": 610.0,
-                "mpl": 460.0
+                "actual": 670,
+                "tpl": 610,
+                "mpl": 460
               },
               {
                 "month": "Dec-25",
-                "actual": 740.0,
-                "tpl": 610.0,
-                "mpl": 460.0
+                "actual": 740,
+                "tpl": 610,
+                "mpl": 460
               },
               {
                 "month": "Jan-26",
-                "actual": 560.0,
-                "tpl": 620.0,
-                "mpl": 470.0
+                "actual": 560,
+                "tpl": 620,
+                "mpl": 470
               },
               {
                 "month": "Feb-26",
-                "actual": 510.0,
-                "tpl": 610.0,
-                "mpl": 470.0
+                "actual": 510,
+                "tpl": 610,
+                "mpl": 470
               },
               {
                 "month": "Mar-26",
-                "actual": 620.0,
-                "tpl": 610.0,
-                "mpl": 460.0
+                "actual": 620,
+                "tpl": 610,
+                "mpl": 460
               },
               {
                 "month": "Apr-26",
-                "actual": 500.0,
-                "tpl": 600.0,
-                "mpl": 450.0
+                "actual": 500,
+                "tpl": 600,
+                "mpl": 450
               }
             ],
-            "starts": 90000.0,
+            "starts": 90000,
             "startRate": 87.94550600863835
           },
           {
@@ -820,108 +826,108 @@
             "cumulativeMPL": 133,
             "source": "restart",
             "six": {
-              "actual": 3080.0,
-              "expectedTPL": 2670.0,
-              "expectedMPL": 2020.0,
+              "actual": 3080,
+              "expectedTPL": 2670,
+              "expectedMPL": 2020,
               "tpl": 115.356,
               "mpl": 152.475
             },
             "twelve": {
-              "actual": 5660.0,
-              "expectedTPL": 5330.0,
-              "expectedMPL": 4040.0,
+              "actual": 5660,
+              "expectedTPL": 5330,
+              "expectedMPL": 4040,
               "tpl": 106.191,
               "mpl": 140.099
             },
             "previous": {
-              "actual": 2580.0,
-              "expectedTPL": 2660.0,
-              "expectedMPL": 2020.0,
+              "actual": 2580,
+              "expectedTPL": 2660,
+              "expectedMPL": 2020,
               "tpl": 96.992,
               "mpl": 127.723
             },
             "yearAgo": {
-              "actual": 2150.0,
-              "expectedTPL": 2430.0,
-              "expectedMPL": 1830.0,
+              "actual": 2150,
+              "expectedTPL": 2430,
+              "expectedMPL": 1830,
               "tpl": 88.477,
               "mpl": 117.486
             },
             "monthly": [
               {
                 "month": "May-25",
-                "actual": 310.0,
-                "tpl": 430.0,
-                "mpl": 330.0
+                "actual": 310,
+                "tpl": 430,
+                "mpl": 330
               },
               {
                 "month": "Jun-25",
-                "actual": 440.0,
-                "tpl": 440.0,
-                "mpl": 330.0
+                "actual": 440,
+                "tpl": 440,
+                "mpl": 330
               },
               {
                 "month": "Jul-25",
-                "actual": 450.0,
-                "tpl": 440.0,
-                "mpl": 340.0
+                "actual": 450,
+                "tpl": 440,
+                "mpl": 340
               },
               {
                 "month": "Aug-25",
-                "actual": 500.0,
-                "tpl": 450.0,
-                "mpl": 340.0
+                "actual": 500,
+                "tpl": 450,
+                "mpl": 340
               },
               {
                 "month": "Sep-25",
-                "actual": 400.0,
-                "tpl": 450.0,
-                "mpl": 340.0
+                "actual": 400,
+                "tpl": 450,
+                "mpl": 340
               },
               {
                 "month": "Oct-25",
-                "actual": 480.0,
-                "tpl": 450.0,
-                "mpl": 340.0
+                "actual": 480,
+                "tpl": 450,
+                "mpl": 340
               },
               {
                 "month": "Nov-25",
-                "actual": 620.0,
-                "tpl": 450.0,
-                "mpl": 340.0
+                "actual": 620,
+                "tpl": 450,
+                "mpl": 340
               },
               {
                 "month": "Dec-25",
-                "actual": 670.0,
-                "tpl": 450.0,
-                "mpl": 340.0
+                "actual": 670,
+                "tpl": 450,
+                "mpl": 340
               },
               {
                 "month": "Jan-26",
-                "actual": 500.0,
-                "tpl": 450.0,
-                "mpl": 340.0
+                "actual": 500,
+                "tpl": 450,
+                "mpl": 340
               },
               {
                 "month": "Feb-26",
-                "actual": 420.0,
-                "tpl": 450.0,
-                "mpl": 340.0
+                "actual": 420,
+                "tpl": 450,
+                "mpl": 340
               },
               {
                 "month": "Mar-26",
-                "actual": 520.0,
-                "tpl": 440.0,
-                "mpl": 330.0
+                "actual": 520,
+                "tpl": 440,
+                "mpl": 330
               },
               {
                 "month": "Apr-26",
-                "actual": 350.0,
-                "tpl": 430.0,
-                "mpl": 330.0
+                "actual": 350,
+                "tpl": 430,
+                "mpl": 330
               }
             ],
-            "starts": 71000.0,
+            "starts": 71000,
             "startRate": 88.3211404989683
           },
           {
@@ -932,108 +938,108 @@
             "cumulativeMPL": 110,
             "source": "restart",
             "six": {
-              "actual": 4650.0,
-              "expectedTPL": 4790.0,
-              "expectedMPL": 3620.0,
+              "actual": 4650,
+              "expectedTPL": 4790,
+              "expectedMPL": 3620,
               "tpl": 97.077,
               "mpl": 128.453
             },
             "twelve": {
-              "actual": 8560.0,
-              "expectedTPL": 9550.0,
-              "expectedMPL": 7230.0,
+              "actual": 8560,
+              "expectedTPL": 9550,
+              "expectedMPL": 7230,
               "tpl": 89.634,
               "mpl": 118.396
             },
             "previous": {
-              "actual": 3910.0,
-              "expectedTPL": 4760.0,
-              "expectedMPL": 3610.0,
+              "actual": 3910,
+              "expectedTPL": 4760,
+              "expectedMPL": 3610,
               "tpl": 82.143,
               "mpl": 108.31
             },
             "yearAgo": {
-              "actual": 3250.0,
-              "expectedTPL": 4290.0,
-              "expectedMPL": 3230.0,
+              "actual": 3250,
+              "expectedTPL": 4290,
+              "expectedMPL": 3230,
               "tpl": 75.758,
               "mpl": 100.619
             },
             "monthly": [
               {
                 "month": "May-25",
-                "actual": 500.0,
-                "tpl": 760.0,
-                "mpl": 580.0
+                "actual": 500,
+                "tpl": 760,
+                "mpl": 580
               },
               {
                 "month": "Jun-25",
-                "actual": 620.0,
-                "tpl": 780.0,
-                "mpl": 590.0
+                "actual": 620,
+                "tpl": 780,
+                "mpl": 590
               },
               {
                 "month": "Jul-25",
-                "actual": 650.0,
-                "tpl": 790.0,
-                "mpl": 600.0
+                "actual": 650,
+                "tpl": 790,
+                "mpl": 600
               },
               {
                 "month": "Aug-25",
-                "actual": 670.0,
-                "tpl": 800.0,
-                "mpl": 610.0
+                "actual": 670,
+                "tpl": 800,
+                "mpl": 610
               },
               {
                 "month": "Sep-25",
-                "actual": 650.0,
-                "tpl": 810.0,
-                "mpl": 610.0
+                "actual": 650,
+                "tpl": 810,
+                "mpl": 610
               },
               {
                 "month": "Oct-25",
-                "actual": 820.0,
-                "tpl": 820.0,
-                "mpl": 620.0
+                "actual": 820,
+                "tpl": 820,
+                "mpl": 620
               },
               {
                 "month": "Nov-25",
-                "actual": 950.0,
-                "tpl": 810.0,
-                "mpl": 620.0
+                "actual": 950,
+                "tpl": 810,
+                "mpl": 620
               },
               {
                 "month": "Dec-25",
-                "actual": 960.0,
-                "tpl": 810.0,
-                "mpl": 610.0
+                "actual": 960,
+                "tpl": 810,
+                "mpl": 610
               },
               {
                 "month": "Jan-26",
-                "actual": 750.0,
-                "tpl": 810.0,
-                "mpl": 610.0
+                "actual": 750,
+                "tpl": 810,
+                "mpl": 610
               },
               {
                 "month": "Feb-26",
-                "actual": 680.0,
-                "tpl": 800.0,
-                "mpl": 610.0
+                "actual": 680,
+                "tpl": 800,
+                "mpl": 610
               },
               {
                 "month": "Mar-26",
-                "actual": 740.0,
-                "tpl": 790.0,
-                "mpl": 590.0
+                "actual": 740,
+                "tpl": 790,
+                "mpl": 590
               },
               {
                 "month": "Apr-26",
-                "actual": 570.0,
-                "tpl": 770.0,
-                "mpl": 580.0
+                "actual": 570,
+                "tpl": 770,
+                "mpl": 580
               }
             ],
-            "starts": 120000.0,
+            "starts": 120000,
             "startRate": 85.13787228441689
           },
           {
@@ -1044,108 +1050,108 @@
             "cumulativeMPL": 117,
             "source": "restart",
             "six": {
-              "actual": 2590.0,
-              "expectedTPL": 2660.0,
-              "expectedMPL": 2020.0,
+              "actual": 2590,
+              "expectedTPL": 2660,
+              "expectedMPL": 2020,
               "tpl": 97.368,
               "mpl": 128.218
             },
             "twelve": {
-              "actual": 4760.0,
-              "expectedTPL": 5170.0,
-              "expectedMPL": 3920.0,
+              "actual": 4760,
+              "expectedTPL": 5170,
+              "expectedMPL": 3920,
               "tpl": 92.07,
               "mpl": 121.429
             },
             "previous": {
-              "actual": 2170.0,
-              "expectedTPL": 2510.0,
-              "expectedMPL": 1900.0,
+              "actual": 2170,
+              "expectedTPL": 2510,
+              "expectedMPL": 1900,
               "tpl": 86.454,
               "mpl": 114.211
             },
             "yearAgo": {
-              "actual": 1880.0,
-              "expectedTPL": 2340.0,
-              "expectedMPL": 1760.0,
+              "actual": 1880,
+              "expectedTPL": 2340,
+              "expectedMPL": 1760,
               "tpl": 80.342,
               "mpl": 106.818
             },
             "monthly": [
               {
                 "month": "May-25",
-                "actual": 280.0,
-                "tpl": 410.0,
-                "mpl": 310.0
+                "actual": 280,
+                "tpl": 410,
+                "mpl": 310
               },
               {
                 "month": "Jun-25",
-                "actual": 350.0,
-                "tpl": 410.0,
-                "mpl": 310.0
+                "actual": 350,
+                "tpl": 410,
+                "mpl": 310
               },
               {
                 "month": "Jul-25",
-                "actual": 340.0,
-                "tpl": 420.0,
-                "mpl": 310.0
+                "actual": 340,
+                "tpl": 420,
+                "mpl": 310
               },
               {
                 "month": "Aug-25",
-                "actual": 400.0,
-                "tpl": 420.0,
-                "mpl": 320.0
+                "actual": 400,
+                "tpl": 420,
+                "mpl": 320
               },
               {
                 "month": "Sep-25",
-                "actual": 360.0,
-                "tpl": 420.0,
-                "mpl": 320.0
+                "actual": 360,
+                "tpl": 420,
+                "mpl": 320
               },
               {
                 "month": "Oct-25",
-                "actual": 440.0,
-                "tpl": 430.0,
-                "mpl": 330.0
+                "actual": 440,
+                "tpl": 430,
+                "mpl": 330
               },
               {
                 "month": "Nov-25",
-                "actual": 460.0,
-                "tpl": 440.0,
-                "mpl": 330.0
+                "actual": 460,
+                "tpl": 440,
+                "mpl": 330
               },
               {
                 "month": "Dec-25",
-                "actual": 490.0,
-                "tpl": 440.0,
-                "mpl": 330.0
+                "actual": 490,
+                "tpl": 440,
+                "mpl": 330
               },
               {
                 "month": "Jan-26",
-                "actual": 430.0,
-                "tpl": 440.0,
-                "mpl": 340.0
+                "actual": 430,
+                "tpl": 440,
+                "mpl": 340
               },
               {
                 "month": "Feb-26",
-                "actual": 380.0,
-                "tpl": 450.0,
-                "mpl": 340.0
+                "actual": 380,
+                "tpl": 450,
+                "mpl": 340
               },
               {
                 "month": "Mar-26",
-                "actual": 460.0,
-                "tpl": 450.0,
-                "mpl": 340.0
+                "actual": 460,
+                "tpl": 450,
+                "mpl": 340
               },
               {
                 "month": "Apr-26",
-                "actual": 370.0,
-                "tpl": 440.0,
-                "mpl": 340.0
+                "actual": 370,
+                "tpl": 440,
+                "mpl": 340
               }
             ],
-            "starts": 67000.0,
+            "starts": 67000,
             "startRate": 85.30903267624966
           },
           {
@@ -1156,108 +1162,108 @@
             "cumulativeMPL": 121,
             "source": "restart",
             "six": {
-              "actual": 2920.0,
-              "expectedTPL": 2930.0,
-              "expectedMPL": 2220.0,
+              "actual": 2920,
+              "expectedTPL": 2930,
+              "expectedMPL": 2220,
               "tpl": 99.659,
               "mpl": 131.532
             },
             "twelve": {
-              "actual": 5270.0,
-              "expectedTPL": 5870.0,
-              "expectedMPL": 4440.0,
+              "actual": 5270,
+              "expectedTPL": 5870,
+              "expectedMPL": 4440,
               "tpl": 89.779,
               "mpl": 118.694
             },
             "previous": {
-              "actual": 2350.0,
-              "expectedTPL": 2940.0,
-              "expectedMPL": 2220.0,
+              "actual": 2350,
+              "expectedTPL": 2940,
+              "expectedMPL": 2220,
               "tpl": 79.932,
               "mpl": 105.856
             },
             "yearAgo": {
-              "actual": 2120.0,
-              "expectedTPL": 2660.0,
-              "expectedMPL": 2010.0,
+              "actual": 2120,
+              "expectedTPL": 2660,
+              "expectedMPL": 2010,
               "tpl": 79.699,
               "mpl": 105.473
             },
             "monthly": [
               {
                 "month": "May-25",
-                "actual": 310.0,
-                "tpl": 480.0,
-                "mpl": 360.0
+                "actual": 310,
+                "tpl": 480,
+                "mpl": 360
               },
               {
                 "month": "Jun-25",
-                "actual": 390.0,
-                "tpl": 480.0,
-                "mpl": 360.0
+                "actual": 390,
+                "tpl": 480,
+                "mpl": 360
               },
               {
                 "month": "Jul-25",
-                "actual": 370.0,
-                "tpl": 490.0,
-                "mpl": 370.0
+                "actual": 370,
+                "tpl": 490,
+                "mpl": 370
               },
               {
                 "month": "Aug-25",
-                "actual": 400.0,
-                "tpl": 490.0,
-                "mpl": 370.0
+                "actual": 400,
+                "tpl": 490,
+                "mpl": 370
               },
               {
                 "month": "Sep-25",
-                "actual": 370.0,
-                "tpl": 500.0,
-                "mpl": 380.0
+                "actual": 370,
+                "tpl": 500,
+                "mpl": 380
               },
               {
                 "month": "Oct-25",
-                "actual": 510.0,
-                "tpl": 500.0,
-                "mpl": 380.0
+                "actual": 510,
+                "tpl": 500,
+                "mpl": 380
               },
               {
                 "month": "Nov-25",
-                "actual": 640.0,
-                "tpl": 500.0,
-                "mpl": 380.0
+                "actual": 640,
+                "tpl": 500,
+                "mpl": 380
               },
               {
                 "month": "Dec-25",
-                "actual": 600.0,
-                "tpl": 500.0,
-                "mpl": 380.0
+                "actual": 600,
+                "tpl": 500,
+                "mpl": 380
               },
               {
                 "month": "Jan-26",
-                "actual": 480.0,
-                "tpl": 500.0,
-                "mpl": 380.0
+                "actual": 480,
+                "tpl": 500,
+                "mpl": 380
               },
               {
                 "month": "Feb-26",
-                "actual": 370.0,
-                "tpl": 490.0,
-                "mpl": 370.0
+                "actual": 370,
+                "tpl": 490,
+                "mpl": 370
               },
               {
                 "month": "Mar-26",
-                "actual": 460.0,
-                "tpl": 480.0,
-                "mpl": 360.0
+                "actual": 460,
+                "tpl": 480,
+                "mpl": 360
               },
               {
                 "month": "Apr-26",
-                "actual": 370.0,
-                "tpl": 460.0,
-                "mpl": 350.0
+                "actual": 370,
+                "tpl": 460,
+                "mpl": 350
               }
             ],
-            "starts": 70000.0,
+            "starts": 70000,
             "startRate": 89.50534079348932
           },
           {
@@ -1268,108 +1274,108 @@
             "cumulativeMPL": 120,
             "source": "restart",
             "six": {
-              "actual": 2240.0,
-              "expectedTPL": 2470.0,
-              "expectedMPL": 1880.0,
+              "actual": 2240,
+              "expectedTPL": 2470,
+              "expectedMPL": 1880,
               "tpl": 90.688,
               "mpl": 119.149
             },
             "twelve": {
-              "actual": 4150.0,
-              "expectedTPL": 4750.0,
-              "expectedMPL": 3610.0,
+              "actual": 4150,
+              "expectedTPL": 4750,
+              "expectedMPL": 3610,
               "tpl": 87.368,
               "mpl": 114.958
             },
             "previous": {
-              "actual": 1910.0,
-              "expectedTPL": 2280.0,
-              "expectedMPL": 1730.0,
+              "actual": 1910,
+              "expectedTPL": 2280,
+              "expectedMPL": 1730,
               "tpl": 83.772,
               "mpl": 110.405
             },
             "yearAgo": {
-              "actual": 1390.0,
-              "expectedTPL": 1940.0,
-              "expectedMPL": 1470.0,
+              "actual": 1390,
+              "expectedTPL": 1940,
+              "expectedMPL": 1470,
               "tpl": 71.649,
               "mpl": 94.558
             },
             "monthly": [
               {
                 "month": "May-25",
-                "actual": 250.0,
-                "tpl": 350.0,
-                "mpl": 270.0
+                "actual": 250,
+                "tpl": 350,
+                "mpl": 270
               },
               {
                 "month": "Jun-25",
-                "actual": 300.0,
-                "tpl": 370.0,
-                "mpl": 280.0
+                "actual": 300,
+                "tpl": 370,
+                "mpl": 280
               },
               {
                 "month": "Jul-25",
-                "actual": 320.0,
-                "tpl": 380.0,
-                "mpl": 290.0
+                "actual": 320,
+                "tpl": 380,
+                "mpl": 290
               },
               {
                 "month": "Aug-25",
-                "actual": 360.0,
-                "tpl": 390.0,
-                "mpl": 290.0
+                "actual": 360,
+                "tpl": 390,
+                "mpl": 290
               },
               {
                 "month": "Sep-25",
-                "actual": 290.0,
-                "tpl": 390.0,
-                "mpl": 300.0
+                "actual": 290,
+                "tpl": 390,
+                "mpl": 300
               },
               {
                 "month": "Oct-25",
-                "actual": 390.0,
-                "tpl": 400.0,
-                "mpl": 300.0
+                "actual": 390,
+                "tpl": 400,
+                "mpl": 300
               },
               {
                 "month": "Nov-25",
-                "actual": 420.0,
-                "tpl": 400.0,
-                "mpl": 300.0
+                "actual": 420,
+                "tpl": 400,
+                "mpl": 300
               },
               {
                 "month": "Dec-25",
-                "actual": 390.0,
-                "tpl": 400.0,
-                "mpl": 310.0
+                "actual": 390,
+                "tpl": 400,
+                "mpl": 310
               },
               {
                 "month": "Jan-26",
-                "actual": 350.0,
-                "tpl": 410.0,
-                "mpl": 310.0
+                "actual": 350,
+                "tpl": 410,
+                "mpl": 310
               },
               {
                 "month": "Feb-26",
-                "actual": 330.0,
-                "tpl": 420.0,
-                "mpl": 320.0
+                "actual": 330,
+                "tpl": 420,
+                "mpl": 320
               },
               {
                 "month": "Mar-26",
-                "actual": 450.0,
-                "tpl": 420.0,
-                "mpl": 320.0
+                "actual": 450,
+                "tpl": 420,
+                "mpl": 320
               },
               {
                 "month": "Apr-26",
-                "actual": 300.0,
-                "tpl": 420.0,
-                "mpl": 320.0
+                "actual": 300,
+                "tpl": 420,
+                "mpl": 320
               }
             ],
-            "starts": 59000.0,
+            "starts": 59000,
             "startRate": 85.05302234564526
           },
           {
@@ -1380,108 +1386,108 @@
             "cumulativeMPL": 131,
             "source": "restart",
             "six": {
-              "actual": 2860.0,
-              "expectedTPL": 2940.0,
-              "expectedMPL": 2210.0,
+              "actual": 2860,
+              "expectedTPL": 2940,
+              "expectedMPL": 2210,
               "tpl": 97.279,
               "mpl": 129.412
             },
             "twelve": {
-              "actual": 5280.0,
-              "expectedTPL": 5650.0,
-              "expectedMPL": 4250.0,
+              "actual": 5280,
+              "expectedTPL": 5650,
+              "expectedMPL": 4250,
               "tpl": 93.451,
               "mpl": 124.235
             },
             "previous": {
-              "actual": 2420.0,
-              "expectedTPL": 2710.0,
-              "expectedMPL": 2040.0,
+              "actual": 2420,
+              "expectedTPL": 2710,
+              "expectedMPL": 2040,
               "tpl": 89.299,
               "mpl": 118.627
             },
             "yearAgo": {
-              "actual": 1940.0,
-              "expectedTPL": 2300.0,
-              "expectedMPL": 1730.0,
+              "actual": 1940,
+              "expectedTPL": 2300,
+              "expectedMPL": 1730,
               "tpl": 84.348,
               "mpl": 112.139
             },
             "monthly": [
               {
                 "month": "May-25",
-                "actual": 290.0,
-                "tpl": 430.0,
-                "mpl": 320.0
+                "actual": 290,
+                "tpl": 430,
+                "mpl": 320
               },
               {
                 "month": "Jun-25",
-                "actual": 420.0,
-                "tpl": 440.0,
-                "mpl": 330.0
+                "actual": 420,
+                "tpl": 440,
+                "mpl": 330
               },
               {
                 "month": "Jul-25",
-                "actual": 420.0,
-                "tpl": 450.0,
-                "mpl": 340.0
+                "actual": 420,
+                "tpl": 450,
+                "mpl": 340
               },
               {
                 "month": "Aug-25",
-                "actual": 470.0,
-                "tpl": 460.0,
-                "mpl": 340.0
+                "actual": 470,
+                "tpl": 460,
+                "mpl": 340
               },
               {
                 "month": "Sep-25",
-                "actual": 380.0,
-                "tpl": 460.0,
-                "mpl": 350.0
+                "actual": 380,
+                "tpl": 460,
+                "mpl": 350
               },
               {
                 "month": "Oct-25",
-                "actual": 440.0,
-                "tpl": 470.0,
-                "mpl": 360.0
+                "actual": 440,
+                "tpl": 470,
+                "mpl": 360
               },
               {
                 "month": "Nov-25",
-                "actual": 530.0,
-                "tpl": 480.0,
-                "mpl": 360.0
+                "actual": 530,
+                "tpl": 480,
+                "mpl": 360
               },
               {
                 "month": "Dec-25",
-                "actual": 480.0,
-                "tpl": 480.0,
-                "mpl": 360.0
+                "actual": 480,
+                "tpl": 480,
+                "mpl": 360
               },
               {
                 "month": "Jan-26",
-                "actual": 480.0,
-                "tpl": 490.0,
-                "mpl": 370.0
+                "actual": 480,
+                "tpl": 490,
+                "mpl": 370
               },
               {
                 "month": "Feb-26",
-                "actual": 450.0,
-                "tpl": 490.0,
-                "mpl": 370.0
+                "actual": 450,
+                "tpl": 490,
+                "mpl": 370
               },
               {
                 "month": "Mar-26",
-                "actual": 480.0,
-                "tpl": 500.0,
-                "mpl": 370.0
+                "actual": 480,
+                "tpl": 500,
+                "mpl": 370
               },
               {
                 "month": "Apr-26",
-                "actual": 440.0,
-                "tpl": 500.0,
-                "mpl": 380.0
+                "actual": 440,
+                "tpl": 500,
+                "mpl": 380
               }
             ],
-            "starts": 67000.0,
+            "starts": 67000,
             "startRate": 86.07224836819225
           },
           {
@@ -1492,108 +1498,108 @@
             "cumulativeMPL": 116,
             "source": "restart",
             "six": {
-              "actual": 5870.0,
-              "expectedTPL": 6600.0,
-              "expectedMPL": 4970.0,
+              "actual": 5870,
+              "expectedTPL": 6600,
+              "expectedMPL": 4970,
               "tpl": 88.939,
               "mpl": 118.109
             },
             "twelve": {
-              "actual": 10610.0,
-              "expectedTPL": 12900.0,
-              "expectedMPL": 9690.0,
+              "actual": 10610,
+              "expectedTPL": 12900,
+              "expectedMPL": 9690,
               "tpl": 82.248,
               "mpl": 109.494
             },
             "previous": {
-              "actual": 4740.0,
-              "expectedTPL": 6300.0,
-              "expectedMPL": 4720.0,
+              "actual": 4740,
+              "expectedTPL": 6300,
+              "expectedMPL": 4720,
               "tpl": 75.238,
               "mpl": 100.424
             },
             "yearAgo": {
-              "actual": 4170.0,
-              "expectedTPL": 5620.0,
-              "expectedMPL": 4240.0,
+              "actual": 4170,
+              "expectedTPL": 5620,
+              "expectedMPL": 4240,
               "tpl": 74.199,
               "mpl": 98.349
             },
             "monthly": [
               {
                 "month": "May-25",
-                "actual": 630.0,
-                "tpl": 1000.0,
-                "mpl": 760.0
+                "actual": 630,
+                "tpl": 1000,
+                "mpl": 760
               },
               {
                 "month": "Jun-25",
-                "actual": 760.0,
-                "tpl": 1000.0,
-                "mpl": 770.0
+                "actual": 760,
+                "tpl": 1000,
+                "mpl": 770
               },
               {
                 "month": "Jul-25",
-                "actual": 800.0,
-                "tpl": 1000.0,
-                "mpl": 790.0
+                "actual": 800,
+                "tpl": 1000,
+                "mpl": 790
               },
               {
                 "month": "Aug-25",
-                "actual": 870.0,
-                "tpl": 1100.0,
-                "mpl": 790.0
+                "actual": 870,
+                "tpl": 1100,
+                "mpl": 790
               },
               {
                 "month": "Sep-25",
-                "actual": 750.0,
-                "tpl": 1100.0,
-                "mpl": 800.0
+                "actual": 750,
+                "tpl": 1100,
+                "mpl": 800
               },
               {
                 "month": "Oct-25",
-                "actual": 930.0,
-                "tpl": 1100.0,
-                "mpl": 810.0
+                "actual": 930,
+                "tpl": 1100,
+                "mpl": 810
               },
               {
                 "month": "Nov-25",
-                "actual": 1000.0,
-                "tpl": 1100.0,
-                "mpl": 820.0
+                "actual": 1000,
+                "tpl": 1100,
+                "mpl": 820
               },
               {
                 "month": "Dec-25",
-                "actual": 1100.0,
-                "tpl": 1100.0,
-                "mpl": 820.0
+                "actual": 1100,
+                "tpl": 1100,
+                "mpl": 820
               },
               {
                 "month": "Jan-26",
-                "actual": 910.0,
-                "tpl": 1100.0,
-                "mpl": 840.0
+                "actual": 910,
+                "tpl": 1100,
+                "mpl": 840
               },
               {
                 "month": "Feb-26",
-                "actual": 890.0,
-                "tpl": 1100.0,
-                "mpl": 840.0
+                "actual": 890,
+                "tpl": 1100,
+                "mpl": 840
               },
               {
                 "month": "Mar-26",
-                "actual": 1100.0,
-                "tpl": 1100.0,
-                "mpl": 830.0
+                "actual": 1100,
+                "tpl": 1100,
+                "mpl": 830
               },
               {
                 "month": "Apr-26",
-                "actual": 870.0,
-                "tpl": 1100.0,
-                "mpl": 820.0
+                "actual": 870,
+                "tpl": 1100,
+                "mpl": 820
               }
             ],
-            "starts": 150000.0,
+            "starts": 150000,
             "startRate": 88.37028896502683
           },
           {
@@ -1604,108 +1610,108 @@
             "cumulativeMPL": 117,
             "source": "restart",
             "six": {
-              "actual": 4200.0,
-              "expectedTPL": 4490.0,
-              "expectedMPL": 3400.0,
+              "actual": 4200,
+              "expectedTPL": 4490,
+              "expectedMPL": 3400,
               "tpl": 93.541,
               "mpl": 123.529
             },
             "twelve": {
-              "actual": 7480.0,
-              "expectedTPL": 8820.0,
-              "expectedMPL": 6670.0,
+              "actual": 7480,
+              "expectedTPL": 8820,
+              "expectedMPL": 6670,
               "tpl": 84.807,
               "mpl": 112.144
             },
             "previous": {
-              "actual": 3280.0,
-              "expectedTPL": 4330.0,
-              "expectedMPL": 3270.0,
+              "actual": 3280,
+              "expectedTPL": 4330,
+              "expectedMPL": 3270,
               "tpl": 75.751,
               "mpl": 100.306
             },
             "yearAgo": {
-              "actual": 2780.0,
-              "expectedTPL": 3690.0,
-              "expectedMPL": 2780.0,
+              "actual": 2780,
+              "expectedTPL": 3690,
+              "expectedMPL": 2780,
               "tpl": 75.339,
-              "mpl": 100.0
+              "mpl": 100
             },
             "monthly": [
               {
                 "month": "May-25",
-                "actual": 400.0,
-                "tpl": 680.0,
-                "mpl": 510.0
+                "actual": 400,
+                "tpl": 680,
+                "mpl": 510
               },
               {
                 "month": "Jun-25",
-                "actual": 540.0,
-                "tpl": 700.0,
-                "mpl": 530.0
+                "actual": 540,
+                "tpl": 700,
+                "mpl": 530
               },
               {
                 "month": "Jul-25",
-                "actual": 510.0,
-                "tpl": 720.0,
-                "mpl": 540.0
+                "actual": 510,
+                "tpl": 720,
+                "mpl": 540
               },
               {
                 "month": "Aug-25",
-                "actual": 620.0,
-                "tpl": 740.0,
-                "mpl": 560.0
+                "actual": 620,
+                "tpl": 740,
+                "mpl": 560
               },
               {
                 "month": "Sep-25",
-                "actual": 570.0,
-                "tpl": 740.0,
-                "mpl": 560.0
+                "actual": 570,
+                "tpl": 740,
+                "mpl": 560
               },
               {
                 "month": "Oct-25",
-                "actual": 640.0,
-                "tpl": 750.0,
-                "mpl": 570.0
+                "actual": 640,
+                "tpl": 750,
+                "mpl": 570
               },
               {
                 "month": "Nov-25",
-                "actual": 720.0,
-                "tpl": 750.0,
-                "mpl": 570.0
+                "actual": 720,
+                "tpl": 750,
+                "mpl": 570
               },
               {
                 "month": "Dec-25",
-                "actual": 770.0,
-                "tpl": 750.0,
-                "mpl": 570.0
+                "actual": 770,
+                "tpl": 750,
+                "mpl": 570
               },
               {
                 "month": "Jan-26",
-                "actual": 690.0,
-                "tpl": 760.0,
-                "mpl": 580.0
+                "actual": 690,
+                "tpl": 760,
+                "mpl": 580
               },
               {
                 "month": "Feb-26",
-                "actual": 640.0,
-                "tpl": 760.0,
-                "mpl": 570.0
+                "actual": 640,
+                "tpl": 760,
+                "mpl": 570
               },
               {
                 "month": "Mar-26",
-                "actual": 770.0,
-                "tpl": 740.0,
-                "mpl": 560.0
+                "actual": 770,
+                "tpl": 740,
+                "mpl": 560
               },
               {
                 "month": "Apr-26",
-                "actual": 610.0,
-                "tpl": 730.0,
-                "mpl": 550.0
+                "actual": 610,
+                "tpl": 730,
+                "mpl": 550
               }
             ],
-            "starts": 99000.0,
+            "starts": 99000,
             "startRate": 86.49763944745585
           },
           {
@@ -1716,108 +1722,108 @@
             "cumulativeMPL": 125,
             "source": "restart",
             "six": {
-              "actual": 4450.0,
-              "expectedTPL": 4630.0,
-              "expectedMPL": 3490.0,
+              "actual": 4450,
+              "expectedTPL": 4630,
+              "expectedMPL": 3490,
               "tpl": 96.112,
               "mpl": 127.507
             },
             "twelve": {
-              "actual": 8530.0,
-              "expectedTPL": 9190.0,
-              "expectedMPL": 6930.0,
+              "actual": 8530,
+              "expectedTPL": 9190,
+              "expectedMPL": 6930,
               "tpl": 92.818,
               "mpl": 123.088
             },
             "previous": {
-              "actual": 4080.0,
-              "expectedTPL": 4560.0,
-              "expectedMPL": 3440.0,
+              "actual": 4080,
+              "expectedTPL": 4560,
+              "expectedMPL": 3440,
               "tpl": 89.474,
               "mpl": 118.605
             },
             "yearAgo": {
-              "actual": 3470.0,
-              "expectedTPL": 4240.0,
-              "expectedMPL": 3190.0,
+              "actual": 3470,
+              "expectedTPL": 4240,
+              "expectedMPL": 3190,
               "tpl": 81.84,
               "mpl": 108.777
             },
             "monthly": [
               {
                 "month": "May-25",
-                "actual": 560.0,
-                "tpl": 750.0,
-                "mpl": 560.0
+                "actual": 560,
+                "tpl": 750,
+                "mpl": 560
               },
               {
                 "month": "Jun-25",
-                "actual": 720.0,
-                "tpl": 760.0,
-                "mpl": 570.0
+                "actual": 720,
+                "tpl": 760,
+                "mpl": 570
               },
               {
                 "month": "Jul-25",
-                "actual": 670.0,
-                "tpl": 760.0,
-                "mpl": 570.0
+                "actual": 670,
+                "tpl": 760,
+                "mpl": 570
               },
               {
                 "month": "Aug-25",
-                "actual": 710.0,
-                "tpl": 760.0,
-                "mpl": 580.0
+                "actual": 710,
+                "tpl": 760,
+                "mpl": 580
               },
               {
                 "month": "Sep-25",
-                "actual": 650.0,
-                "tpl": 760.0,
-                "mpl": 580.0
+                "actual": 650,
+                "tpl": 760,
+                "mpl": 580
               },
               {
                 "month": "Oct-25",
-                "actual": 770.0,
-                "tpl": 770.0,
-                "mpl": 580.0
+                "actual": 770,
+                "tpl": 770,
+                "mpl": 580
               },
               {
                 "month": "Nov-25",
-                "actual": 820.0,
-                "tpl": 770.0,
-                "mpl": 580.0
+                "actual": 820,
+                "tpl": 770,
+                "mpl": 580
               },
               {
                 "month": "Dec-25",
-                "actual": 780.0,
-                "tpl": 770.0,
-                "mpl": 580.0
+                "actual": 780,
+                "tpl": 770,
+                "mpl": 580
               },
               {
                 "month": "Jan-26",
-                "actual": 770.0,
-                "tpl": 780.0,
-                "mpl": 590.0
+                "actual": 770,
+                "tpl": 780,
+                "mpl": 590
               },
               {
                 "month": "Feb-26",
-                "actual": 690.0,
-                "tpl": 780.0,
-                "mpl": 590.0
+                "actual": 690,
+                "tpl": 780,
+                "mpl": 590
               },
               {
                 "month": "Mar-26",
-                "actual": 760.0,
-                "tpl": 770.0,
-                "mpl": 580.0
+                "actual": 760,
+                "tpl": 770,
+                "mpl": 580
               },
               {
                 "month": "Apr-26",
-                "actual": 630.0,
-                "tpl": 760.0,
-                "mpl": 570.0
+                "actual": 630,
+                "tpl": 760,
+                "mpl": 570
               }
             ],
-            "starts": 120000.0,
+            "starts": 120000,
             "startRate": 87.87336333878886
           },
           {
@@ -1828,108 +1834,108 @@
             "cumulativeMPL": 113,
             "source": "restart",
             "six": {
-              "actual": 1490.0,
-              "expectedTPL": 1740.0,
-              "expectedMPL": 1310.0,
+              "actual": 1490,
+              "expectedTPL": 1740,
+              "expectedMPL": 1310,
               "tpl": 85.632,
               "mpl": 113.74
             },
             "twelve": {
-              "actual": 2850.0,
-              "expectedTPL": 3400.0,
-              "expectedMPL": 2560.0,
+              "actual": 2850,
+              "expectedTPL": 3400,
+              "expectedMPL": 2560,
               "tpl": 83.824,
               "mpl": 111.328
             },
             "previous": {
-              "actual": 1360.0,
-              "expectedTPL": 1660.0,
-              "expectedMPL": 1250.0,
+              "actual": 1360,
+              "expectedTPL": 1660,
+              "expectedMPL": 1250,
               "tpl": 81.928,
               "mpl": 108.8
             },
             "yearAgo": {
-              "actual": 1140.0,
-              "expectedTPL": 1500.0,
-              "expectedMPL": 1130.0,
-              "tpl": 76.0,
+              "actual": 1140,
+              "expectedTPL": 1500,
+              "expectedMPL": 1130,
+              "tpl": 76,
               "mpl": 100.885
             },
             "monthly": [
               {
                 "month": "May-25",
-                "actual": 160.0,
-                "tpl": 270.0,
-                "mpl": 200.0
+                "actual": 160,
+                "tpl": 270,
+                "mpl": 200
               },
               {
                 "month": "Jun-25",
-                "actual": 230.0,
-                "tpl": 270.0,
-                "mpl": 210.0
+                "actual": 230,
+                "tpl": 270,
+                "mpl": 210
               },
               {
                 "month": "Jul-25",
-                "actual": 240.0,
-                "tpl": 280.0,
-                "mpl": 210.0
+                "actual": 240,
+                "tpl": 280,
+                "mpl": 210
               },
               {
                 "month": "Aug-25",
-                "actual": 280.0,
-                "tpl": 280.0,
-                "mpl": 210.0
+                "actual": 280,
+                "tpl": 280,
+                "mpl": 210
               },
               {
                 "month": "Sep-25",
-                "actual": 210.0,
-                "tpl": 280.0,
-                "mpl": 210.0
+                "actual": 210,
+                "tpl": 280,
+                "mpl": 210
               },
               {
                 "month": "Oct-25",
-                "actual": 240.0,
-                "tpl": 280.0,
-                "mpl": 210.0
+                "actual": 240,
+                "tpl": 280,
+                "mpl": 210
               },
               {
                 "month": "Nov-25",
-                "actual": 240.0,
-                "tpl": 280.0,
-                "mpl": 210.0
+                "actual": 240,
+                "tpl": 280,
+                "mpl": 210
               },
               {
                 "month": "Dec-25",
-                "actual": 290.0,
-                "tpl": 290.0,
-                "mpl": 220.0
+                "actual": 290,
+                "tpl": 290,
+                "mpl": 220
               },
               {
                 "month": "Jan-26",
-                "actual": 230.0,
-                "tpl": 290.0,
-                "mpl": 220.0
+                "actual": 230,
+                "tpl": 290,
+                "mpl": 220
               },
               {
                 "month": "Feb-26",
-                "actual": 230.0,
-                "tpl": 300.0,
-                "mpl": 220.0
+                "actual": 230,
+                "tpl": 300,
+                "mpl": 220
               },
               {
                 "month": "Mar-26",
-                "actual": 290.0,
-                "tpl": 290.0,
-                "mpl": 220.0
+                "actual": 290,
+                "tpl": 290,
+                "mpl": 220
               },
               {
                 "month": "Apr-26",
-                "actual": 210.0,
-                "tpl": 290.0,
-                "mpl": 220.0
+                "actual": 210,
+                "tpl": 290,
+                "mpl": 220
               }
             ],
-            "starts": 44000.0,
+            "starts": 44000,
             "startRate": 86.35962070793333
           }
         ],
@@ -1977,7 +1983,7 @@
         "short": "Connect to Work",
         "group": "Employment & health",
         "scope": "England & Wales · Greater Manchester pilot excluded",
-        "period": "April 2025–June 2026",
+        "period": "April 2025–September 2026",
         "kind": "Rollout & delivery",
         "sources": [
           "ctw",
@@ -1986,7 +1992,7 @@
         "kpis": [
           {
             "label": "Starts",
-            "value": "25,000",
+            "value": "38,000",
             "note": "Rounded national total"
           },
           {
@@ -1995,14 +2001,14 @@
             "note": "Published matched measure"
           },
           {
-            "label": "Areas opened",
-            "value": "46 / 48",
-            "note": "At end June 2026"
+            "label": "Areas open for referrals",
+            "value": "48 / 48",
+            "note": "By end July 2026"
           },
           {
             "label": "IPS share of starts",
-            "value": "71%",
-            "note": "SEQF: 29%"
+            "value": "72%",
+            "note": "SEQF: 28%"
           }
         ],
         "insights": [
@@ -2015,14 +2021,14 @@
           },
           {
             "title": "An 87% start share is not an 87% staffing allocation",
-            "evidence": "National starts · Apr 2025–Jun 2026: 87% entered out-of-work support and 13% in-work retention. The published definitions allow different support durations for the two journeys.",
+            "evidence": "National starts · April 2025–September 2026: 87% entered out-of-work support and 13% in-work retention. The published definitions allow different support durations for the two journeys.",
             "meaning": "Active workload depends on time in support and contact demand as well as intake. Applying the start split directly to staffing can misstate the retention capacity needed.",
             "action": "Review active participants, time in support and contact demand separately for each journey. Assign retention cover from that local workload, using the national split as context rather than a target.",
             "source": "ctw"
           },
           {
             "title": "Plan for uneven intake, not a straight growth line",
-            "evidence": "National monthly starts · 2026: 4,200 in March, 3,100 in April and 4,300 in June. Intake recovered after April rather than increasing steadily.",
+            "evidence": "National monthly starts: 4,300 in July, 3,800 in August and 4,600 in September 2026. DWP also reports 46,000 referrals from 43,000 distinct individuals since launch.",
             "meaning": "These rounded counts span a staggered rollout. They cannot establish demand in a particular area, but show why one month is a weak basis for a staffing forecast.",
             "action": "Use a rolling local forecast of accepted referrals, expected starts and exits. Reconcile it with active caseload and available specialist capacity before bringing forward recruitment or new cohorts.",
             "source": "ctw"
@@ -2058,10 +2064,15 @@
             "title": "Review update · 20 September 2026",
             "text": "Quantified model-specific specialist capacity, separated starts from active workload and highlighted uneven monthly intake. National rollout figures are not local staffing targets.",
             "source": "ctw"
+          },
+          {
+            "title": "All 48 areas open by late July",
+            "text": "South East Wales opened for referrals on 3 July and Hull and East Riding of Yorkshire on 20 July. Openings can be phased within areas. Greater Manchester’s separate Prevention Demonstrator is excluded.",
+            "source": "ctw"
           }
         ],
         "gaps": [
-          "Comparable delivery-area outcome rates are not supplied in the reviewed release.",
+          "DWP says the detailed September local breakdown is delayed. Do not infer local counts from the national release.",
           "Local grant agreements, actual active caseloads and fidelity scores require separate evidence."
         ],
         "journeys": [
@@ -2077,29 +2088,29 @@
         "models": [
           [
             "IPS",
-            71
+            72
           ],
           [
             "SEQF",
-            29
+            28
           ]
         ],
         "outcomes": [
           [
             "Out-of-work: first earnings",
-            4100
+            7900
           ],
           [
             "Out-of-work: lower threshold",
-            2700
+            5500
           ],
           [
             "Out-of-work: higher threshold",
-            970
+            2400
           ],
           [
             "In-work retention: higher threshold",
-            820
+            1700
           ]
         ],
         "planning": {
@@ -2122,24 +2133,24 @@
         ],
         "kpis": [
           {
-            "label": "Pilot starts",
-            "value": "34,210",
-            "note": "Published total; rounded cells"
+            "label": "Recorded starts",
+            "value": "43,670",
+            "note": "October 2024–August 2026"
           },
           {
-            "label": "Reporting coverage",
-            "value": "14 / 15",
-            "note": "Frimley not available"
+            "label": "Latest reporting coverage",
+            "value": "11 sites",
+            "note": "August 2026; March charts below"
           },
           {
             "label": "In work at entry",
             "value": "43%",
-            "note": "Includes sickness absence"
+            "note": "Historical pilot: to March 2026"
           },
           {
             "label": "GP / primary care",
             "value": "29%",
-            "note": "Recorded referral route"
+            "note": "Historical pilot: to March 2026"
           }
         ],
         "insights": [
@@ -2185,10 +2196,15 @@
             "title": "Review update · 1 November 2026",
             "text": "The publisher’s 23 October update replaced Figure 22 with a higher-resolution image. The displayed implementation findings and October 2024–March 2026 pilot figures remain unchanged; the August correction to the Coventry and Warwickshire lead organisation is retained.",
             "source": "ww-evaluation"
+          },
+          {
+            "title": "August release: reporting coverage fell",
+            "text": "DWP reports 43,670 recorded starts since October 2024. Only 11 sites supplied data after February 2026, so do not compare later monthly counts as if coverage were constant. The area and referral charts are still the original March pilot snapshot.",
+            "source": "ww"
           }
         ],
         "gaps": [
-          "No published employment or health outcomes in this pilot release.",
+          "The August release adds linked employment outcomes, not a causal impact estimate. The detail charts and downloads below retain the March pilot edition.",
           "Frimley is missing, not zero; area starts are not adjusted for population or launch date.",
           "Early implementation learning is included, but a longitudinal causal impact estimate is not available in the reviewed evaluation."
         ],
@@ -2745,7 +2761,7 @@
         "short": "Apprenticeships",
         "group": "Skills & training",
         "scope": "England · activity and QAR have separate periods",
-        "period": "Activity Aug–Apr 2025/26; QAR 2024/25",
+        "period": "Full-year activity 2025/26; QAR 2024/25",
         "kind": "Market activity & achievement",
         "sources": [
           "apps",
@@ -2756,14 +2772,14 @@
         ],
         "kpis": [
           {
-            "label": "Starts, Aug–Apr",
-            "value": "308,770",
-            "note": "2025/26 provisional"
+            "label": "Starts, Aug–Jul",
+            "value": "378,420",
+            "note": "England · 2025/26 final"
           },
           {
             "label": "Starts growth",
-            "value": "+8.7%",
-            "note": "Same nine months a year earlier"
+            "value": "+7.0%",
+            "note": "Compared with full-year 2024/25"
           },
           {
             "label": "Achievement rate",
@@ -2824,6 +2840,11 @@
             "title": "Review update · 1 November 2026",
             "text": "Rechecked the funding collection and version 3 summary of changes. The current linked rules are still version 3; the monitored activity and QAR sources are unchanged. August 2026 employer co-investment guidance remains applicable as described, subject to the full rules.",
             "source": "apps-manual"
+          },
+          {
+            "title": "Final full-year activity, separate from achievement rates",
+            "text": "England recorded 794,290 participants and 221,290 achievements in 2025/26. These are counts, not the provider achievement rate or the share of this year’s starts completing.",
+            "source": "apps"
           }
         ],
         "gaps": [
@@ -2832,12 +2853,12 @@
         ],
         "activity": [
           [
-            "2024/25 Aug–Apr",
-            284190
+            "2024/25 Aug–Jul",
+            353500
           ],
           [
-            "2025/26 Aug–Apr",
-            308770
+            "2025/26 Aug–Jul",
+            378420
           ]
         ],
         "qar": [
